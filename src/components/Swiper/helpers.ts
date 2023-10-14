@@ -45,7 +45,7 @@ export function useIndexSwitch(
     isNext
   }: {
     current: Ref<number>
-    count: Ref<number>
+    count: number
     isNext: Ref<boolean>
   },
   resetPlay: () => void
@@ -54,18 +54,18 @@ export function useIndexSwitch(
     clearTimer && resetPlay()
 
     isNext.value = true
-    current.value = (current.value + 1) % count.value
+    current.value = (current.value + 1) % count
   }
 
   function toPrev(clearTimer = true) {
     clearTimer && resetPlay()
 
     isNext.value = false
-    current.value = (current.value - 1 + count.value) % count.value
+    current.value = (current.value - 1 + count) % count
   }
 
   function goTo(index: number) {
-    if (index < 0 || index > count.value - 1) return
+    if (index < 0 || index > count - 1) return
     resetPlay()
 
     isNext.value = index > current.value

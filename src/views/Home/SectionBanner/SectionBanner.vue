@@ -2,7 +2,7 @@
 import Button from '@/components/Button/Button.vue'
 import Grid from '@/components/Grid/Grid.vue'
 import XIcon from '@/components/Icons/X.vue'
-import * as Swiper from '@/components/Swiper'
+import Swiper from '@/components/Swiper'
 import { ref } from 'vue'
 import cars from './cars.ts'
 
@@ -13,7 +13,7 @@ const videoRefs = ref(Array(cars.length))
 
 <template>
   <div>
-    <Swiper.Container
+    <Swiper
       ref="swiperRef"
       :interval="8000"
       :pause-on-hover="false"
@@ -28,7 +28,7 @@ const videoRefs = ref(Array(cars.length))
         }
       "
     >
-      <Swiper.Item v-for="(item, index) in cars" :key="item.name">
+      <template v-for="(item, index) in cars" :key="item.name">
         <img
           v-if="item.pictureUrl"
           :src="item.pictureUrl"
@@ -56,8 +56,8 @@ const videoRefs = ref(Array(cars.length))
             <Button class="btn-right" color="#fff" arrow>预约试驾</Button>
           </div>
         </div>
-      </Swiper.Item>
-    </Swiper.Container>
+      </template>
+    </Swiper>
 
     <Grid :columns="cars.length" gap="0.4rem" class="dots">
       <div

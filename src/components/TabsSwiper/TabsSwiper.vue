@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import * as Swiper from '@/components/Swiper'
+import Swiper from '@/components/Swiper'
 import TabsBar from '@/components/TabsBar/TabsBar.vue'
 import { ref } from 'vue'
 
@@ -26,8 +26,8 @@ function handleChange(index: number) {
       <slot name="title" />
     </div>
 
-    <Swiper.Container ref="swiperRef" :autoplay="false" @change="handleChange">
-      <Swiper.Item v-for="item in options" :key="item.title">
+    <Swiper ref="swiperRef" :autoplay="false" @change="handleChange">
+      <template v-for="item in options" :key="item.title">
         <video
           v-if="item.src.endsWith('.mp4')"
           :src="item.src"
@@ -36,8 +36,8 @@ function handleChange(index: number) {
           loop
         />
         <img v-else :src="item.src" alt="" />
-      </Swiper.Item>
-    </Swiper.Container>
+      </template>
+    </Swiper>
 
     <TabsBar
       class="tabs-bar"

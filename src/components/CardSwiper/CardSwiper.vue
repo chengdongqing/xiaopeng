@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import NameValueGroup from '@/components/NameValueGroup/NameValueGroup.vue'
-import * as Swiper from '@/components/Swiper'
+import Swiper, { SwiperButtons } from '@/components/Swiper'
 import { ref } from 'vue'
 
 defineProps<{
@@ -29,7 +29,7 @@ const current = ref(0)
 <template>
   <div class="card-swiper">
     <div>
-      <Swiper.Container
+      <Swiper
         card
         ref="swiperRef"
         :duration="1000"
@@ -41,7 +41,7 @@ const current = ref(0)
           }
         "
       >
-        <Swiper.Item v-for="(item, index) in options" :key="item.title">
+        <template v-for="(item, index) in options" :key="item.title">
           <video
             v-if="item.videoUrl && index === current"
             :src="item.videoUrl"
@@ -73,11 +73,11 @@ const current = ref(0)
               </div>
             </div>
           </div>
-        </Swiper.Item>
-      </Swiper.Container>
-      <Swiper.ButtonGroup
-        :swiper-ref="swiperRef"
+        </template>
+      </Swiper>
+      <SwiperButtons
         offset="14%"
+        :swiper-ref="swiperRef"
         :left-visible="current > 0"
         :right-visible="current < options.length - 1"
       />

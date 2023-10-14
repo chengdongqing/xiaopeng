@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Button from '@/components/Button/Button.vue'
-import * as Swiper from '@/components/Swiper'
+import Swiper, { SwiperButtons } from '@/components/Swiper'
 import { computed, ref } from 'vue'
 import Car from './Car.vue'
 import cars from './cars.ts'
@@ -26,22 +26,22 @@ const car = computed(() => cars[current.value])
     </div>
 
     <div>
-      <Swiper.Container
+      <Swiper
         ref="swiperRef"
         style="height: 56rem"
         :autoplay="false"
         :duration="200"
         @change="(index) => (current = index)"
       >
-        <Swiper.Item v-for="item in cars" :key="item.name">
-          <Car
-            :name="item.name"
-            :sprite-url="item.spriteUrl"
-            :current="current"
-          />
-        </Swiper.Item>
-      </Swiper.Container>
-      <Swiper.ButtonGroup :swiper-ref="swiperRef" />
+        <Car
+          v-for="item in cars"
+          :key="item.name"
+          :name="item.name"
+          :sprite-url="item.spriteUrl"
+          :current="current"
+        />
+      </Swiper>
+      <SwiperButtons :swiper-ref="swiperRef" />
     </div>
 
     <div class="content-wrapper">

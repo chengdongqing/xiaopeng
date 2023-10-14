@@ -1,7 +1,5 @@
-import { InjectionKey, Ref } from 'vue'
-import Container from './Swiper.vue'
-import ButtonGroup from './SwiperButtons.vue'
-import Item from './SwiperItem.vue'
+import Swiper from './Swiper.vue'
+import SwiperButtons from './SwiperButtons.vue'
 
 export interface SwiperProps {
   autoplay?: boolean
@@ -12,20 +10,6 @@ export interface SwiperProps {
   pauseOnHover?: boolean
 }
 
-export interface SwiperInjectionProps {
-  current: Ref<number>
-  card: boolean
-  scale: number
+export default Swiper
 
-  register(): number
-
-  goTo(index: number): void
-
-  toNext(): void
-
-  toPrev(): void
-}
-
-export const SwiperInjectionKey = Symbol() as InjectionKey<SwiperInjectionProps>
-
-export { Container, Item, ButtonGroup }
+export { SwiperButtons }
