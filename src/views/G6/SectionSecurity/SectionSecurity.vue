@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import NameDescriptionGroup from '@/components/NameDescriptionGroup/NameDescriptionGroup.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
-import SlideSwiper from '@/components/SlideSwiper/SlideSwiper.vue'
-import TabsSwiper from '@/components/TabsSwiper/TabsSwiper.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import { options2, options3, options4 } from './resources.ts'
+import NameDescriptionGroup from "@/components/NameDescriptionGroup/NameDescriptionGroup.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
+import SlideSwiper from "@/components/SlideSwiper/SlideSwiper.vue";
+import TabsSwiper from "@/components/TabsSwiper/TabsSwiper.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import { options2, options3, options4 } from "./resources.ts";
 </script>
 
 <template>
@@ -19,16 +19,16 @@ import { options2, options3, options4 } from './resources.ts'
         :options="[
           {
             name: 'C-NCAP&E-NCAP',
-            description: '中欧双五星评价体系标准<sup>9</sup>'
-          }
+            description: '中欧双五星评价体系标准<sup>9</sup>',
+          },
         ]"
       />
       <NameDescriptionGroup
         :options="[
           {
             name: 'C-IASI',
-            description: '中保研安全标准<sup>9</sup>'
-          }
+            description: '中保研安全标准<sup>9</sup>',
+          },
         ]"
         style="margin-left: 7.2rem"
       />
@@ -37,8 +37,8 @@ import { options2, options3, options4 } from './resources.ts'
         :options="[
           {
             name: '51%',
-            description: '车身铝材占比'
-          }
+            description: '车身铝材占比',
+          },
         ]"
       />
     </div>

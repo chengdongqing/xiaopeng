@@ -1,20 +1,20 @@
 export interface ModelItemProps {
-  subModelName: string
-  price: number
+  subModelName: string;
+  price: number;
   children: {
-    title: string
+    title: string;
     children: {
-      title?: string
+      title?: string;
       children: {
-        name: string
-        value: string | boolean
-        optional?: boolean | number
-      }[]
-    }[]
-  }[]
+        name: string;
+        value: string | boolean;
+        optional?: boolean | number;
+      }[];
+    }[];
+  }[];
 }
 
 export interface ConfigurationProps {
-  modelName: string
-  children: ModelItemProps[]
+  modelName: string;
+  children: ModelItemProps[];
 }

@@ -1,14 +1,14 @@
 <script setup lang="ts">
 withDefaults(
   defineProps<{
-    src: string
-    alt?: string
-    scale?: number
+    src: string;
+    alt?: string;
+    scale?: number;
   }>(),
   {
-    scale: 1.2
-  }
-)
+    scale: 1.2,
+  },
+);
 </script>
 
 <template>

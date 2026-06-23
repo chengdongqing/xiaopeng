@@ -1,39 +1,39 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed } from "vue";
 
 const props = defineProps<{
-  storeName: string
-  pictureUrl: string
-  address: string
-  telephone: string
-  serviceTelephone: string
-  businessHours: string
-  weekendBusinessHours: string
-  types: number[]
-  status: number
-  infoWindow: any
-}>()
+  storeName: string;
+  pictureUrl: string;
+  address: string;
+  telephone: string;
+  serviceTelephone: string;
+  businessHours: string;
+  weekendBusinessHours: string;
+  types: number[];
+  status: number;
+  infoWindow: any;
+}>();
 
-const isOpeningSoon = computed(() => props.status === 3)
+const isOpeningSoon = computed(() => props.status === 3);
 const pictureUrl = computed(() =>
   isOpeningSoon.value
-    ? 'https://xps01.xiaopeng.com/cms/material/pic/2022/05-10/pic_20220510150014_75108.jpg'
-    : props.pictureUrl
-)
+    ? "https://xps01.xiaopeng.com/cms/material/pic/2022/05-10/pic_20220510150014_75108.jpg"
+    : props.pictureUrl,
+);
 const types = computed(() => {
   const typesMap: Record<number, string> = {
-    1: 'experience-center',
-    2: 'service-center',
-    3: 'delivery-center'
-  }
-  return props.types.map((item) => typesMap[item])
-})
+    1: "experience-center",
+    2: "service-center",
+    3: "delivery-center",
+  };
+  return props.types.map((item) => typesMap[item]);
+});
 
 function formatTime(value: string) {
   return value
-    .split('-')
+    .split("-")
     .map((item) => item.slice(0, -3))
-    .join('-')
+    .join("-");
 }
 </script>
 
@@ -55,19 +55,12 @@ function formatTime(value: string) {
             销售热线：<a :href="`tel:${telephone}`">{{ telephone }}</a>
           </span>
           <span v-if="serviceTelephone">
-            服务热线：<a :href="`tel:${serviceTelephone}`">{{
-              serviceTelephone
-            }}</a>
+            服务热线：<a :href="`tel:${serviceTelephone}`">{{ serviceTelephone }}</a>
           </span>
         </div>
         <div class="labels">
           <div class="label opening-soon" v-if="isOpeningSoon" />
-          <div
-            class="label"
-            :class="[item]"
-            v-for="item in types"
-            :key="item"
-          />
+          <div class="label" :class="[item]" v-for="item in types" :key="item" />
         </div>
       </div>
     </div>
@@ -85,7 +78,7 @@ function formatTime(value: string) {
   &::after {
     width: 1.5rem;
     height: 1.5rem;
-    content: '';
+    content: "";
     position: absolute;
     bottom: 0;
     left: 50%;
@@ -178,7 +171,7 @@ function formatTime(value: string) {
       }
 
       &.delivery-center {
-        background-image: url('https://xps01.xiaopeng.com/www/public/img/icon-type-3.ff93b18c.png');
+        background-image: url("https://xps01.xiaopeng.com/www/public/img/icon-type-3.ff93b18c.png");
       }
     }
   }

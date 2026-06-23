@@ -1,14 +1,14 @@
 <script setup lang="ts">
-import { formatAmount } from '@/utils'
+import { formatAmount } from "@/utils";
 
 defineProps<{
   options: {
-    name: string
-    value: number
-    unit?: string
-  }[]
-  darkTheme?: boolean
-}>()
+    name: string;
+    value: number;
+    unit?: string;
+  }[];
+  darkTheme?: boolean;
+}>();
 </script>
 
 <template>

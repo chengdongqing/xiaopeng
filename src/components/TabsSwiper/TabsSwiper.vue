@@ -1,22 +1,22 @@
 <script setup lang="ts">
-import Swiper from '@/components/Swiper'
-import TabsBar from '@/components/TabsBar/TabsBar.vue'
-import { ref } from 'vue'
+import Swiper from "@/components/Swiper";
+import TabsBar from "@/components/TabsBar/TabsBar.vue";
+import { ref } from "vue";
 
 defineProps<{
   options: {
-    title: string
-    description: string
-    src: string
-  }[]
-}>()
+    title: string;
+    description: string;
+    src: string;
+  }[];
+}>();
 
-const current = ref(0)
-const swiperRef = ref()
+const current = ref(0);
+const swiperRef = ref();
 
 function handleChange(index: number) {
-  current.value = index
-  swiperRef.value.goTo(index)
+  current.value = index;
+  swiperRef.value.goTo(index);
 }
 </script>
 
@@ -28,13 +28,7 @@ function handleChange(index: number) {
 
     <Swiper ref="swiperRef" :autoplay="false" @change="handleChange">
       <template v-for="item in options" :key="item.title">
-        <video
-          v-if="item.src.endsWith('.mp4')"
-          :src="item.src"
-          autoplay
-          muted
-          loop
-        />
+        <video v-if="item.src.endsWith('.mp4')" :src="item.src" autoplay muted loop />
         <img v-else :src="item.src" alt="" />
       </template>
     </Swiper>

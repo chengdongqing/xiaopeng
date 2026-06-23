@@ -1,27 +1,21 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import Logo from '@/components/Icons/Logo.vue'
-import { menus, subMenus } from '../const.ts'
-import CarAnimationIcon from './CarAnimationIcon.vue'
-import CarItems from './CarItems.vue'
-import { useCarVisible, useDarkTheme, useIsOtherPage } from './helpers.ts'
+import Button from "@/components/Button/Button.vue";
+import Logo from "@/components/Icons/Logo.vue";
+import { menus, subMenus } from "../const.ts";
+import CarAnimationIcon from "./CarAnimationIcon.vue";
+import CarItems from "./CarItems.vue";
+import { useCarVisible, useDarkTheme, useIsOtherPage } from "./helpers.ts";
 
-const [isCarsVisible, onVisibleChange] = useCarVisible()
-const isDarkTheme = useDarkTheme(isCarsVisible)
-const isOtherPage = useIsOtherPage()
+const [isCarsVisible, onVisibleChange] = useCarVisible();
+const isDarkTheme = useDarkTheme(isCarsVisible);
+const isOtherPage = useIsOtherPage();
 </script>
 
 <template>
   <div class="header-background" v-if="isOtherPage" />
-  <div
-    class="header"
-    :class="{ 'dark-theme': isDarkTheme, 'cars-visible': isCarsVisible }"
-  >
+  <div class="header" :class="{ 'dark-theme': isDarkTheme, 'cars-visible': isCarsVisible }">
     <RouterLink to="/">
-      <Logo
-        :fill="isDarkTheme ? '#000' : '#fff'"
-        style="width: 3.5rem; height: 1.8rem"
-      />
+      <Logo :fill="isDarkTheme ? '#000' : '#fff'" style="width: 3.5rem; height: 1.8rem" />
     </RouterLink>
 
     <div class="menus">
@@ -165,7 +159,7 @@ const isOtherPage = useIsOtherPage()
     color: #fff;
 
     &::after {
-      content: '';
+      content: "";
       position: absolute;
       bottom: 0;
       left: 0;

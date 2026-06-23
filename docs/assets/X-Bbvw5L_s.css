@@ -1,0 +1,13 @@
+.btn-player[data-v-314ed1d4] {
+  cursor: pointer;
+  width: 6.4rem;
+  height: 6.4rem;
+  transition: all 0.3s;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.btn-player[data-v-314ed1d4]:hover {
+  opacity: 0.8;
+}

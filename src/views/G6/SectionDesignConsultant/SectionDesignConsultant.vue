@@ -1,13 +1,10 @@
 <script setup lang="ts">
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
 </script>
 
 <template>
   <div class="container">
-    <TitleBar
-      title="科幻描绘想象，科技成就现实"
-      subtitle="科幻作家刘慈欣，小鹏G6前瞻设计顾问"
-    />
+    <TitleBar title="科幻描绘想象，科技成就现实" subtitle="科幻作家刘慈欣，小鹏G6前瞻设计顾问" />
 
     <img
       alt=""

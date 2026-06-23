@@ -1,22 +1,22 @@
 <script setup lang="ts">
 defineProps<{
   options: {
-    note?: string
-    title: string
-    description?: string
-    src: string
+    note?: string;
+    title: string;
+    description?: string;
+    src: string;
     dataItems?: {
-      name: string
-      value: string
-      unit: string
-    }[]
+      name: string;
+      value: string;
+      unit: string;
+    }[];
     descriptions?: {
-      title?: string
-      description: string
-    }[]
-  }[]
-  defaultReverse?: boolean
-}>()
+      title?: string;
+      description: string;
+    }[];
+  }[];
+  defaultReverse?: boolean;
+}>();
 </script>
 
 <template>
@@ -27,29 +27,15 @@ defineProps<{
       v-for="item in options"
       :key="item.title"
     >
-      <video
-        v-if="item.src.endsWith('.mp4')"
-        :src="item.src"
-        autoplay
-        muted
-        loop
-      />
+      <video v-if="item.src.endsWith('.mp4')" :src="item.src" autoplay muted loop />
       <img v-else :src="item.src" alt="" />
 
       <div class="content-wrapper">
         <div class="note" v-if="item.note" v-html="item.note" />
         <div class="title" v-html="item.title" />
-        <div
-          class="description"
-          v-if="item.description"
-          v-html="item.description"
-        />
+        <div class="description" v-if="item.description" v-html="item.description" />
         <div class="data-items" v-if="item.dataItems">
-          <div
-            class="data-item"
-            v-for="child in item.dataItems"
-            :key="child.name"
-          >
+          <div class="data-item" v-for="child in item.dataItems" :key="child.name">
             <div class="name">{{ child.name }}</div>
             <div class="value">
               {{ child.value }} <span class="unit">{{ child.unit }}</span>

@@ -1,30 +1,30 @@
 <script setup lang="ts">
-import AMapLoader from '@amap/amap-jsapi-loader'
-import { onMounted, ref, shallowRef } from 'vue'
+import AMapLoader from "@amap/amap-jsapi-loader";
+import { onMounted, ref, shallowRef } from "vue";
 
 declare global {
   interface Window {
-    AMap: any
+    AMap: any;
   }
 }
 
-const containerRef = ref()
-const map = shallowRef()
+const containerRef = ref();
+const map = shallowRef();
 
 onMounted(() => {
   AMapLoader.load({
-    key: '4ab053278e0ef0451e6dc044314d58ae',
-    version: '1.4.15'
+    key: "4ab053278e0ef0451e6dc044314d58ae",
+    version: "1.4.15",
   }).then((AMap) => {
     map.value = new AMap.Map(containerRef.value, {
-      mapStyle: 'light'
-    })
-  })
-})
+      mapStyle: "light",
+    });
+  });
+});
 
 defineExpose({
-  map
-})
+  map,
+});
 </script>
 
 <template>

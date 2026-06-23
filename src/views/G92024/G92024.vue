@@ -1,20 +1,20 @@
 <script setup lang="ts">
-import CarBanner from '@/components/CarBanner/CarBanner.vue'
-import CardSwiper from '@/components/CardSwiper/CardSwiper.vue'
-import ColorfulShowcase from '@/components/ColorfulShowcase/ColorfulShowcase.vue'
-import FullSceneVoiceV2 from '@/components/FullSceneVoiceV2/FullSceneVoiceV2.vue'
-import HeaderBar from '@/components/HeaderBar/HeaderBar.vue'
-import NameDescriptionGroup from '@/components/NameDescriptionGroup/NameDescriptionGroup.vue'
-import NameValueGroup from '@/components/NameValueGroup/NameValueGroup.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
-import SlideSwiper from '@/components/SlideSwiper/SlideSwiper.vue'
-import TabsSwiper from '@/components/TabsSwiper/TabsSwiper.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import WaterfallFlow from '@/components/WaterfallFlow/WaterfallFlow.vue'
-import SectionCharging from '@/views/G92024/SectionCharging/SectionCharging.vue'
-import SectionDrivingModes from '@/views/G92024/SectionDrivingModes/SectionDrivingModes.vue'
-import SectionFooter from '@/views/G92024/SectionFooter/SectionFooter.vue'
-import SectionSecurityConfigurations from '@/views/G92024/SectionSecurityConfigurations/SectionSecurityConfigurations.vue'
+import CarBanner from "@/components/CarBanner/CarBanner.vue";
+import CardSwiper from "@/components/CardSwiper/CardSwiper.vue";
+import ColorfulShowcase from "@/components/ColorfulShowcase/ColorfulShowcase.vue";
+import FullSceneVoiceV2 from "@/components/FullSceneVoiceV2/FullSceneVoiceV2.vue";
+import HeaderBar from "@/components/HeaderBar/HeaderBar.vue";
+import NameDescriptionGroup from "@/components/NameDescriptionGroup/NameDescriptionGroup.vue";
+import NameValueGroup from "@/components/NameValueGroup/NameValueGroup.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
+import SlideSwiper from "@/components/SlideSwiper/SlideSwiper.vue";
+import TabsSwiper from "@/components/TabsSwiper/TabsSwiper.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import WaterfallFlow from "@/components/WaterfallFlow/WaterfallFlow.vue";
+import SectionCharging from "@/views/G92024/SectionCharging/SectionCharging.vue";
+import SectionDrivingModes from "@/views/G92024/SectionDrivingModes/SectionDrivingModes.vue";
+import SectionFooter from "@/views/G92024/SectionFooter/SectionFooter.vue";
+import SectionSecurityConfigurations from "@/views/G92024/SectionSecurityConfigurations/SectionSecurityConfigurations.vue";
 import {
   options1,
   options10,
@@ -26,8 +26,8 @@ import {
   options6,
   options7,
   options8,
-  options9
-} from './resources.ts'
+  options9,
+} from "./resources.ts";
 </script>
 
 <template>
@@ -47,11 +47,7 @@ import {
   />
 
   <TitleBar title="全新车色登场，广纳无限可能" />
-  <CardSwiper
-    title="全新车色登场，广纳无限可能"
-    :options="options1"
-    style="padding-top: 0"
-  />
+  <CardSwiper title="全新车色登场，广纳无限可能" :options="options1" style="padding-top: 0" />
 
   <SlideSwiper :options="options2" />
 
@@ -105,8 +101,8 @@ import {
         title: '不止充电快\n电耗低，续航实\n长途行驶不再焦虑',
         description:
           '采用第三代半导体SiC，相对上一代硅半导体IGBT，各高压部件、电驱部件的能耗大幅降低，长途行驶无压力',
-        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/g92024/v2/Gu72d34fs245/p10-1.jpg'
-      }
+        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/g92024/v2/Gu72d34fs245/p10-1.jpg',
+      },
     ]"
     default-reverse
     style="padding: 2rem 0 4.4rem 0"
@@ -121,12 +117,12 @@ import {
       :options="[
         {
           name: '2998mm超长轴距大空间',
-          description: '广阔空间随心徜徉'
+          description: '广阔空间随心徜徉',
         },
         {
           name: '270°环抱式柔软皮质包覆',
-          description: '亲肤触感温润柔软'
-        }
+          description: '亲肤触感温润柔软',
+        },
       ]"
       style="
         width: 69rem;
@@ -138,10 +134,7 @@ import {
     />
   </p>
 
-  <CardSwiper
-    :options="options7"
-    style="background-color: var(--color-background)"
-  />
+  <CardSwiper :options="options7" style="background-color: var(--color-background)" />
 
   <SlideSwiper :options="options8" />
 
@@ -171,18 +164,18 @@ import {
         {
           name: '百公里加速<sup>8</sup>',
           value: 3.9,
-          unit: 'S'
+          unit: 'S',
         },
         {
           name: '整车最大功率',
           value: 405,
-          unit: 'kW'
+          unit: 'kW',
         },
         {
           name: '峰值扭矩',
           value: 717,
-          unit: 'N·m'
-        }
+          unit: 'N·m',
+        },
       ]"
       style="
         width: 61.6rem;

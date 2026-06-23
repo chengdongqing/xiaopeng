@@ -1,17 +1,14 @@
-import { ref } from 'vue'
+import { ref } from "vue";
 
-export default function useThrottle(
-  fn: (...args: unknown[]) => void,
-  interval = 200
-) {
-  const timer = ref<NodeJS.Timer>()
+export default function useThrottle(fn: (...args: unknown[]) => void, interval = 200) {
+  const timer = ref<number>();
 
   return (...args: unknown[]) => {
     if (!timer.value) {
       timer.value = setTimeout(() => {
-        timer.value = undefined
-        fn(...args)
-      }, interval)
+        timer.value = undefined;
+        fn(...args);
+      }, interval);
     }
-  }
+  };
 }

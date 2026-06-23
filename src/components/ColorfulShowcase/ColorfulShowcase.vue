@@ -1,22 +1,22 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import { ref } from 'vue'
+import Button from "@/components/Button/Button.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import { ref } from "vue";
 
 defineProps<{
-  id: string
-  name: string
-  title: string
-  subtitle?: string
-  nameIconUrl: string
+  id: string;
+  name: string;
+  title: string;
+  subtitle?: string;
+  nameIconUrl: string;
   options: {
-    name: string
-    paneUrl: string
-    pictureUrl: string
-  }[]
-}>()
+    name: string;
+    paneUrl: string;
+    pictureUrl: string;
+  }[];
+}>();
 
-const current = ref(0)
+const current = ref(0);
 </script>
 
 <template>

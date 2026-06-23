@@ -1,18 +1,16 @@
-import { Ref, ref, UnwrapRef, watch } from 'vue'
+import { type Ref, ref, type UnwrapRef, watch } from "vue";
 
-export default function useLast<T>(
-  value: Ref<UnwrapRef<T>>
-): Ref<UnwrapRef<T>> {
-  const last = ref(value.value as T)
-  let old = ref(value.value as T)
+export default function useLast<T>(value: Ref<UnwrapRef<T>>) {
+  const last = ref(value.value);
+  let old = ref(value.value);
 
   watch(
     () => value.value,
     () => {
-      last.value = old.value
-      old.value = value.value
-    }
-  )
+      last.value = old.value;
+      old.value = value.value;
+    },
+  );
 
-  return last
+  return last;
 }

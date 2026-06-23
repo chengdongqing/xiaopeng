@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import NameValueGroup from '@/components/NameValueGroup/NameValueGroup.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
+import NameValueGroup from "@/components/NameValueGroup/NameValueGroup.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
 </script>
 
 <template>
@@ -15,7 +15,7 @@ import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue
       <NameValueGroup
         :options="[
           { name: '超薄电池', value: 110, unit: 'mm' },
-          { name: '超低重心', value: 460, unit: 'mm' }
+          { name: '超低重心', value: 460, unit: 'mm' },
         ]"
       />
     </div>

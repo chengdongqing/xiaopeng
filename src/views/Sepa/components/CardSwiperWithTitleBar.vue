@@ -1,35 +1,35 @@
 <script setup lang="ts">
-import CardSwiper from '@/components/CardSwiper/CardSwiper.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import { ref } from 'vue'
+import CardSwiper from "@/components/CardSwiper/CardSwiper.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import { ref } from "vue";
 
 defineProps<{
   titles: {
-    title: string
-    subtitle: string
-  }[]
+    title: string;
+    subtitle: string;
+  }[];
   options: {
-    title?: string
-    description?: string
-    pictureUrl: string
-    videoUrl?: string
+    title?: string;
+    description?: string;
+    pictureUrl: string;
+    videoUrl?: string;
     dataItems?: {
-      name: string
-      value: number
-      unit?: string
-    }[]
-    descriptions?: string[]
-  }[]
-}>()
+      name: string;
+      value: number;
+      unit?: string;
+    }[];
+    descriptions?: string[];
+  }[];
+}>();
 
-const current = ref(0)
-const last = ref(0)
+const current = ref(0);
+const last = ref(0);
 
 function handleSwiperChange(index: number) {
-  current.value = index
+  current.value = index;
   setTimeout(() => {
-    last.value = index
-  }, 500)
+    last.value = index;
+  }, 500);
 }
 </script>
 
@@ -44,16 +44,12 @@ function handleSwiperChange(index: number) {
         class="title-item"
         :class="{
           visible: index === current,
-          last: index === last
+          last: index === last,
         }"
       />
     </div>
 
-    <CardSwiper
-      :options="options"
-      @change="handleSwiperChange"
-      style="padding-top: 0"
-    />
+    <CardSwiper :options="options" @change="handleSwiperChange" style="padding-top: 0" />
   </div>
 </template>
 

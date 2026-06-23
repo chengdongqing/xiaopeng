@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import { computed } from 'vue'
-import { useRoute } from 'vue-router'
-import { footerLinks } from './const.ts'
+import { computed } from "vue";
+import { useRoute } from "vue-router";
+import { footerLinks } from "./const.ts";
 
-const route = useRoute()
-const paths = ['/stores']
-const visible = computed(() => !paths.includes(route.path))
+const route = useRoute();
+const paths = ["/stores"];
+const visible = computed(() => !paths.includes(route.path));
 </script>
 
 <template>
@@ -28,8 +28,7 @@ const visible = computed(() => !paths.includes(route.path))
           <a href="https://beian.miit.gov.cn">粤ICP备15067788号</a>
         </div>
         <div>
-          <a
-            href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602005675"
+          <a href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602005675"
             >粤公网安备 44010602005675号</a
           >
           <a
@@ -49,18 +48,12 @@ const visible = computed(() => !paths.includes(route.path))
               href="https://weibo.com/p/1006065710264970/home?from=page_100606&amp;mod=TAB#place"
               target="_blank"
             >
-              <img
-                src="https://xps01.xiaopeng.com/www/public/img/weibo.abf3e4c3.svg"
-                alt=""
-              />
+              <img src="https://xps01.xiaopeng.com/www/public/img/weibo.abf3e4c3.svg" alt="" />
             </a>
           </div>
           <div class="weixin-wrapper">
             <a class="media-item">
-              <img
-                src="https://xps01.xiaopeng.com/www/public/img/weixin.2621439a.svg"
-                alt=""
-              />
+              <img src="https://xps01.xiaopeng.com/www/public/img/weixin.2621439a.svg" alt="" />
             </a>
             <div class="weixin-popover">
               <div>微信小程序</div>
@@ -184,7 +177,7 @@ const visible = computed(() => !paths.includes(route.path))
         }
 
         &::after {
-          content: '';
+          content: "";
           display: block;
           width: 1.4rem;
           height: 1.4rem;

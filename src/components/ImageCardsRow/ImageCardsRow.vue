@@ -1,29 +1,24 @@
 <script setup lang="ts">
-import Grid from '@/components/Grid/Grid.vue'
-import ScalableImage from '@/components/ScalableImage/ScalableImage.vue'
+import Grid from "@/components/Grid/Grid.vue";
+import ScalableImage from "@/components/ScalableImage/ScalableImage.vue";
 
 withDefaults(
   defineProps<{
     options: {
-      title: string
-      subtitle: string
-      src: string
-    }[]
-    itemWidth?: string
+      title: string;
+      subtitle: string;
+      src: string;
+    }[];
+    itemWidth?: string;
   }>(),
   {
-    itemWidth: '48rem'
-  }
-)
+    itemWidth: "48rem",
+  },
+);
 </script>
 
 <template>
-  <Grid
-    :columns="options.length"
-    gap="3.2rem"
-    :item-width="itemWidth"
-    class="image-cards-row"
-  >
+  <Grid :columns="options.length" gap="3.2rem" :item-width="itemWidth" class="image-cards-row">
     <div v-for="item in options" :key="item.title">
       <ScalableImage :src="item.src" />
       <div class="title" v-html="item.title" />

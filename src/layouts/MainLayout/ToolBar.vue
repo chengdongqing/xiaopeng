@@ -1,24 +1,24 @@
 <script setup lang="ts">
-import useThrottle from '@/hooks/useThrottle.ts'
-import { onMounted, onUnmounted, ref } from 'vue'
+import useThrottle from "@/hooks/useThrottle.ts";
+import { onMounted, onUnmounted, ref } from "vue";
 
 function goTop() {
   window.scrollTo({
     top: 0,
-    behavior: 'smooth'
-  })
+    behavior: "smooth",
+  });
 }
 
-const visible = ref(false)
+const visible = ref(false);
 const onPageScroll = useThrottle(() => {
-  visible.value = window.scrollY > document.documentElement.scrollHeight * 0.1
-})
+  visible.value = window.scrollY > document.documentElement.scrollHeight * 0.1;
+});
 onMounted(() => {
-  window.addEventListener('scroll', onPageScroll)
-})
+  window.addEventListener("scroll", onPageScroll);
+});
 onUnmounted(() => {
-  window.removeEventListener('scroll', onPageScroll)
-})
+  window.removeEventListener("scroll", onPageScroll);
+});
 </script>
 
 <template>

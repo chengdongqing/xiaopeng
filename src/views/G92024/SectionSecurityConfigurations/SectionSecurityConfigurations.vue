@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import Grid from '@/components/Grid/Grid.vue'
-import { options } from './resources.ts'
+import Grid from "@/components/Grid/Grid.vue";
+import { options } from "./resources.ts";
 </script>
 
 <template>
@@ -8,16 +8,8 @@ import { options } from './resources.ts'
     <div class="card">
       <div v-for="item in options" :key="item.title">
         <div class="title">{{ item.title }}<span>(全系标配)</span></div>
-        <Grid
-          class="list"
-          :columns="Math.min(item.children.length, 2)"
-          gap="6.4rem"
-        >
-          <div
-            class="column-item"
-            v-for="(child, index) in item.children"
-            :key="index"
-          >
+        <Grid class="list" :columns="Math.min(item.children.length, 2)" gap="6.4rem">
+          <div class="column-item" v-for="(child, index) in item.children" :key="index">
             <template v-if="!Array.isArray(child)">
               <div class="subtitle">{{ child.title }}</div>
               <div class="name" v-for="name in child.children" :key="name">
@@ -43,11 +35,7 @@ import { options } from './resources.ts'
     width: 132rem;
     margin: auto;
     padding: 8rem 14rem;
-    background: linear-gradient(
-      180deg,
-      rgba(0, 0, 0, 0.138),
-      rgba(0, 0, 0, 0.3)
-    );
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.138), rgba(0, 0, 0, 0.3));
     display: flex;
     justify-content: space-between;
     color: #fff;

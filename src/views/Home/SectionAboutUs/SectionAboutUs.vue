@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
+import Button from "@/components/Button/Button.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
 </script>
 
 <template>
@@ -11,9 +11,7 @@ import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue
     video-url="https://s.xiaopeng.com/xp-fe/mainsite/2023/home/explore-full.mp4"
   >
     <template v-slot:more>
-      <Button color="#fff" arrow arrow-color="#fff" class="about">
-        关于小鹏
-      </Button>
+      <Button color="#fff" arrow arrow-color="#fff" class="about"> 关于小鹏 </Button>
     </template>
   </ShrinkableBanner>
 </template>

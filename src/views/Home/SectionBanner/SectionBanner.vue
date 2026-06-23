@@ -1,14 +1,14 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import Grid from '@/components/Grid/Grid.vue'
-import XIcon from '@/components/Icons/X.vue'
-import Swiper from '@/components/Swiper'
-import { ref } from 'vue'
-import cars from './cars.ts'
+import Button from "@/components/Button/Button.vue";
+import Grid from "@/components/Grid/Grid.vue";
+import XIcon from "@/components/Icons/X.vue";
+import Swiper from "@/components/Swiper";
+import { ref } from "vue";
+import cars from "./cars.ts";
 
-const current = ref(0)
-const swiperRef = ref()
-const videoRefs = ref(Array(cars.length))
+const current = ref(0);
+const swiperRef = ref();
+const videoRefs = ref(Array(cars.length));
 </script>
 
 <template>
@@ -20,21 +20,16 @@ const videoRefs = ref(Array(cars.length))
       style="height: 100vh"
       @change="
         (index) => {
-          current = index
+          current = index;
           if (videoRefs[index]) {
             // 重置播放的时间点
-            videoRefs[index].currentTime = 0
+            videoRefs[index].currentTime = 0;
           }
         }
       "
     >
       <template v-for="(item, index) in cars" :key="item.name">
-        <img
-          v-if="item.pictureUrl"
-          :src="item.pictureUrl"
-          class="banner"
-          alt=""
-        />
+        <img v-if="item.pictureUrl" :src="item.pictureUrl" class="banner" alt="" />
         <video
           v-else-if="item.videoUrl"
           :src="item.videoUrl"
@@ -49,9 +44,7 @@ const videoRefs = ref(Array(cars.length))
           <div class="title" v-html="item.title" />
           <div class="btn-group">
             <RouterLink :to="`/${item.id}`">
-              <Button color="#fff" arrow arrow-color="#fff">
-                了解{{ item.name }}
-              </Button>
+              <Button color="#fff" arrow arrow-color="#fff"> 了解{{ item.name }} </Button>
             </RouterLink>
             <Button class="btn-right" color="#fff" arrow>预约试驾</Button>
           </div>

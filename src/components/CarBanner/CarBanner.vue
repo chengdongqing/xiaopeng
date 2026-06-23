@@ -1,17 +1,17 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import ButtonVideoPlayer from '@/components/ButtonVideoPlayer/ButtonVideoPlayer.vue'
-import XIcon from '@/components/Icons/X.vue'
+import Button from "@/components/Button/Button.vue";
+import ButtonVideoPlayer from "@/components/ButtonVideoPlayer/ButtonVideoPlayer.vue";
+import XIcon from "@/components/Icons/X.vue";
 
 const props = defineProps<{
-  id: string
-  title: string
-  subtitle: string
-  src: string
-  videoUrl?: string
-}>()
+  id: string;
+  title: string;
+  subtitle: string;
+  src: string;
+  videoUrl?: string;
+}>();
 
-const src = `url('${props.src}')`
+const src = `url('${props.src}')`;
 </script>
 
 <template>

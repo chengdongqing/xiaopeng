@@ -1,13 +1,13 @@
 <script setup lang="ts">
-import Grid from '@/components/Grid/Grid.vue'
+import Grid from "@/components/Grid/Grid.vue";
 
 defineProps<{
   options: {
-    title: string
-    subtitle: string
-    iconUrl: string
-  }[]
-}>()
+    title: string;
+    subtitle: string;
+    iconUrl: string;
+  }[];
+}>();
 </script>
 
 <template>

@@ -1,26 +1,22 @@
 <script setup lang="ts">
 withDefaults(
   defineProps<{
-    swiperRef: any
-    offset?: string
-    leftVisible?: boolean
-    rightVisible?: boolean
+    swiperRef: any;
+    offset?: string;
+    leftVisible?: boolean;
+    rightVisible?: boolean;
   }>(),
   {
-    offset: '5%',
+    offset: "5%",
     leftVisible: true,
-    rightVisible: true
-  }
-)
+    rightVisible: true,
+  },
+);
 </script>
 
 <template>
   <div v-show="leftVisible" class="swiper-btn left" @click="swiperRef.toPrev" />
-  <div
-    v-show="rightVisible"
-    class="swiper-btn right"
-    @click="swiperRef.toNext"
-  />
+  <div v-show="rightVisible" class="swiper-btn right" @click="swiperRef.toNext" />
 </template>
 
 <style scoped>
@@ -48,7 +44,7 @@ withDefaults(
   }
 
   &::after {
-    content: '';
+    content: "";
     background: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjIiIGhlaWdodD0iMzYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yMiAwTDQuNCAxOCAyMiAzNmgtNC40TDAgMTggMTcuNiAwSDIyeiIgZmlsbD0iIzY2NiIvPjwvc3ZnPg==);
     background-size: contain;
     width: 2rem;

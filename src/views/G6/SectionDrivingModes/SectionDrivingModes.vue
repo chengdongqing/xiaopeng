@@ -1,14 +1,12 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import modes from './modes.ts'
+import Button from "@/components/Button/Button.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import modes from "./modes.ts";
 </script>
 
 <template>
   <div class="container">
-    <TitleBar
-      title="<span class='en'>5</span>种驾驶模式随心换，轻松驾驭各种天气和路况"
-    />
+    <TitleBar title="<span class='en'>5</span>种驾驶模式随心换，轻松驾驭各种天气和路况" />
 
     <div class="modes">
       <div class="mode-item" v-for="item in modes" :key="item.name">

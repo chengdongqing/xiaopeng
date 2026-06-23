@@ -1,20 +1,20 @@
 <script setup lang="ts">
-import { ref, watch } from 'vue'
-import ConfigsTable from './ConfigsTable.vue'
-import { useActiveNav, useConfigurations } from './helpers.ts'
+import { ref, watch } from "vue";
+import ConfigsTable from "./ConfigsTable.vue";
+import { useActiveNav, useConfigurations } from "./helpers.ts";
 
-const current = ref(0)
-const hiddenSameValueRow = ref(false)
+const current = ref(0);
+const hiddenSameValueRow = ref(false);
 
-const { name, configs, remarks, models } = useConfigurations(current)
-const activeNav = useActiveNav(configs)
+const { name, configs, remarks, models } = useConfigurations(current);
+const activeNav = useActiveNav(configs);
 
 watch(
   () => name.value,
   () => {
-    document.title = `${name.value}参数配置表 | 小鹏汽车`
-  }
-)
+    document.title = `${name.value}参数配置表 | 小鹏汽车`;
+  },
+);
 </script>
 
 <template>
@@ -63,10 +63,7 @@ watch(
     </div>
 
     <div class="table-wrapper">
-      <ConfigsTable
-        :models="models"
-        :hidden-same-value-row="hiddenSameValueRow"
-      />
+      <ConfigsTable :models="models" :hidden-same-value-row="hiddenSameValueRow" />
       <div class="remarks">
         <p>备注：</p>
         <p>● 标准配置 ○ 选装配置 - 无此配置 ￥ 选配价格</p>
@@ -146,7 +143,7 @@ watch(
   margin-top: 2.5rem;
   padding-bottom: 1rem;
 
-  :is(input[type='checkbox']) {
+  :is(input[type="checkbox"]) {
     width: 1.6rem;
     height: 1.6rem;
     border: 0.1rem solid #666;

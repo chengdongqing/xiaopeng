@@ -1,64 +1,61 @@
 <script setup lang="ts">
-import { reactive, ref, watch } from 'vue'
+import { reactive, ref, watch } from "vue";
 
 const props = defineProps<{
-  name: string
-  spriteUrl: string
-  current: number
-}>()
+  name: string;
+  spriteUrl: string;
+  current: number;
+}>();
 
-const containerRef = ref<HTMLDivElement>()
+const containerRef = ref<HTMLDivElement>();
 const { mouse, rotate } = reactive({
   mouse: {
     visible: false,
-    position: [0, 0]
+    position: [0, 0],
   },
   rotate: {
     prevX: 0,
-    offset: 0
-  }
-})
+    offset: 0,
+  },
+});
 
 watch(
   () => props.current,
   () => {
-    rotate.offset = 0
-    mouse.visible = false
-  }
-)
+    rotate.offset = 0;
+    mouse.visible = false;
+  },
+);
 
-const threshold = 30
+const threshold = 30;
 
 function handleMouseMove(e: MouseEvent) {
-  const rect = containerRef.value!!.getBoundingClientRect()
-  const [x, y] = [e.clientX - rect.left, e.clientY - rect.top]
+  const rect = containerRef.value?.getBoundingClientRect();
+  if (!rect) return;
 
-  if (
-    x > threshold &&
-    y > threshold &&
-    x < rect.width - threshold &&
-    y < rect.height - threshold
-  ) {
+  const [x, y] = [e.clientX - rect.left, e.clientY - rect.top];
+
+  if (x > threshold && y > threshold && x < rect.width - threshold && y < rect.height - threshold) {
     if (rotate.prevX > 0 && Math.abs(e.pageX - rotate.prevX) >= 5) {
-      rotate.offset += e.pageX > rotate.prevX ? 100 : -100
-      rotate.prevX = e.pageX
+      rotate.offset += e.pageX > rotate.prevX ? 100 : -100;
+      rotate.prevX = e.pageX;
     }
-    mouse.position = [x, y]
+    mouse.position = [x, y];
     if (!mouse.visible) {
-      mouse.visible = true
+      mouse.visible = true;
     }
   } else {
-    mouse.visible = false
+    mouse.visible = false;
   }
 }
 
 function handleMouseEnter() {
-  window.addEventListener('mousemove', handleMouseMove)
+  window.addEventListener("mousemove", handleMouseMove);
 }
 
 function handleMouseLeave() {
-  mouse.visible = false
-  window.removeEventListener('mousemove', handleMouseMove)
+  mouse.visible = false;
+  window.removeEventListener("mousemove", handleMouseMove);
 }
 </script>
 
@@ -80,7 +77,7 @@ function handleMouseLeave() {
     <div
       class="car-picture"
       :style="{
-        background: `url(${spriteUrl}) ${rotate.offset}% 0% / 3600% 100%`
+        background: `url(${spriteUrl}) ${rotate.offset}% 0% / 3600% 100%`,
         // 参数说明：url offsetX offsetY / scaleX scaleY
       }"
     />
@@ -91,7 +88,7 @@ function handleMouseLeave() {
       class="mouse-icon"
       :class="{ active: mouse.visible }"
       :style="{
-        transform: `translate3d(calc(-50% + ${mouse.position[0]}px), calc(-50% + ${mouse.position[1]}px), 0)`
+        transform: `translate3d(calc(-50% + ${mouse.position[0]}px), calc(-50% + ${mouse.position[1]}px), 0)`,
       }"
     />
   </div>

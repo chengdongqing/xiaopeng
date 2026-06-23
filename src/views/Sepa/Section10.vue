@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import CarFooter from '@/components/CarFooter/CarFooter.vue'
+import CarFooter from "@/components/CarFooter/CarFooter.vue";
 </script>
 
 <template>

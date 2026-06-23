@@ -1,13 +1,13 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import Swiper, { SwiperButtons } from '@/components/Swiper'
-import { computed, ref } from 'vue'
-import Car from './Car.vue'
-import cars from './cars.ts'
+import Button from "@/components/Button/Button.vue";
+import Swiper, { SwiperButtons } from "@/components/Swiper";
+import { computed, ref } from "vue";
+import Car from "./Car.vue";
+import cars from "./cars.ts";
 
-const current = ref(0)
-const swiperRef = ref()
-const car = computed(() => cars[current.value])
+const current = ref(0);
+const swiperRef = ref();
+const car = computed(() => cars[current.value]);
 </script>
 
 <template>

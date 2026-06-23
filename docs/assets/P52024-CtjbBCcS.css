@@ -1,0 +1,20 @@
+.container[data-v-2c13e39a] {
+  background-color: var(--color-background);
+  border-radius: 0.4rem;
+  justify-content: space-between;
+  width: 99rem;
+  margin: auto;
+  padding: 8rem 16rem 6.4rem;
+  display: flex;
+}
+.container .title[data-v-2c13e39a] {
+  letter-spacing: 0.4rem;
+  color: #000000e6;
+  margin-bottom: 3.4rem;
+  font-size: 2.4rem;
+}
+.container .item[data-v-2c13e39a] {
+  color: #0009;
+  margin-bottom: 1.6rem;
+  font-size: 1.4rem;
+}

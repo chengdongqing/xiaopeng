@@ -1,25 +1,20 @@
 <script setup lang="ts">
-import CarBanner from '@/components/CarBanner/CarBanner.vue'
-import CardSwiper from '@/components/CardSwiper/CardSwiper.vue'
-import ColorfulShowcase from '@/components/ColorfulShowcase/ColorfulShowcase.vue'
-import HeaderBar from '@/components/HeaderBar/HeaderBar.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
-import SlideSwiper from '@/components/SlideSwiper/SlideSwiper.vue'
-import {
-  architectureDetails,
-  carColors,
-  carFeatures,
-  spaceSlides
-} from './resources.ts'
-import SectionDesignConsultant from './SectionDesignConsultant/SectionDesignConsultant.vue'
-import SectionDesignDetails from './SectionDesignDetails/SectionDesignDetails.vue'
-import SectionDrivingModes from './SectionDrivingModes/SectionDrivingModes.vue'
-import SectionElectricalArchitecture from './SectionElectricalArchitecture/SectionElectricalArchitecture.vue'
-import SectionFooter from './SectionFooter/SectionFooter.vue'
-import SectionPerformance from './SectionPerformance/SectionPerformance.vue'
-import SectionPowerSupply from './SectionPowerSupply/SectionPowerSupply.vue'
-import SectionSecurity from './SectionSecurity/SectionSecurity.vue'
-import SectionSmart from './SectionSmart/SectionSmart.vue'
+import CarBanner from "@/components/CarBanner/CarBanner.vue";
+import CardSwiper from "@/components/CardSwiper/CardSwiper.vue";
+import ColorfulShowcase from "@/components/ColorfulShowcase/ColorfulShowcase.vue";
+import HeaderBar from "@/components/HeaderBar/HeaderBar.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
+import SlideSwiper from "@/components/SlideSwiper/SlideSwiper.vue";
+import { architectureDetails, carColors, carFeatures, spaceSlides } from "./resources.ts";
+import SectionDesignConsultant from "./SectionDesignConsultant/SectionDesignConsultant.vue";
+import SectionDesignDetails from "./SectionDesignDetails/SectionDesignDetails.vue";
+import SectionDrivingModes from "./SectionDrivingModes/SectionDrivingModes.vue";
+import SectionElectricalArchitecture from "./SectionElectricalArchitecture/SectionElectricalArchitecture.vue";
+import SectionFooter from "./SectionFooter/SectionFooter.vue";
+import SectionPerformance from "./SectionPerformance/SectionPerformance.vue";
+import SectionPowerSupply from "./SectionPowerSupply/SectionPowerSupply.vue";
+import SectionSecurity from "./SectionSecurity/SectionSecurity.vue";
+import SectionSmart from "./SectionSmart/SectionSmart.vue";
 </script>
 
 <template>
@@ -40,10 +35,7 @@ import SectionSmart from './SectionSmart/SectionSmart.vue'
 
   <SectionDesignConsultant />
 
-  <CardSwiper
-    :options="carFeatures"
-    style="background-color: var(--color-background)"
-  />
+  <CardSwiper :options="carFeatures" style="background-color: var(--color-background)" />
 
   <ColorfulShowcase
     id="g6"

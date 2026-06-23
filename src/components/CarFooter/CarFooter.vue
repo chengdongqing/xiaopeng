@@ -1,36 +1,31 @@
 <script setup lang="ts">
-import Grid from '@/components/Grid/Grid.vue'
-import ArrowRight from '@/components/Icons/ArrowRight.vue'
-import ReserveForm from '@/components/ReserveForm/ReserveForm.vue'
-import ScalableImage from '@/components/ScalableImage/ScalableImage.vue'
-import { ref } from 'vue'
-import { options } from './resources.ts'
+import Grid from "@/components/Grid/Grid.vue";
+import ArrowRight from "@/components/Icons/ArrowRight.vue";
+import ReserveForm from "@/components/ReserveForm/ReserveForm.vue";
+import ScalableImage from "@/components/ScalableImage/ScalableImage.vue";
+import { ref } from "vue";
+import { options } from "./resources.ts";
 
 withDefaults(
   defineProps<{
-    carId: string
-    title?: string
-    subtitle?: string
-    overHeight?: boolean
+    carId: string;
+    title?: string;
+    subtitle?: string;
+    overHeight?: boolean;
   }>(),
   {
-    overHeight: true
-  }
-)
+    overHeight: true,
+  },
+);
 
-const showMore = ref(false)
+const showMore = ref(false);
 </script>
 
 <template>
   <ReserveForm v-bind="{ id: carId, title, subtitle }" />
 
   <Grid class="p1" columns="2" item-width="64.4rem" gap="3.2rem">
-    <a
-      v-for="item in options"
-      :key="item.title"
-      :href="item.href"
-      target="_blank"
-    >
+    <a v-for="item in options" :key="item.title" :href="item.href" target="_blank">
       <ScalableImage :src="item.src" />
       <div class="content-wrapper">
         <div class="title">{{ item.title }}</div>
@@ -62,12 +57,7 @@ const showMore = ref(false)
                 隐私政策
               </a>
               |
-              <a
-                href="https://www.xiaopeng.com/content/3867.html"
-                target="_blank"
-              >
-                权限说明
-              </a>
+              <a href="https://www.xiaopeng.com/content/3867.html" target="_blank"> 权限说明 </a>
               |
               <a
                 href="https://dl.xiaopeng.com/xp-app/apk/gw32W/XP_MobileAPP_Android_gw32W.apk"
@@ -79,24 +69,18 @@ const showMore = ref(false)
           </div>
         </div>
         <div class="code-wrapper">
-          <img
-            src="https://s.xiaopeng.com/xp-fe/mainsite/2023/common/app-code.jpg"
-            alt=""
-          />
+          <img src="https://s.xiaopeng.com/xp-fe/mainsite/2023/common/app-code.jpg" alt="" />
         </div>
       </div>
     </div>
   </div>
 
   <div class="p3">
-    <div
-      class="content"
-      :style="{ maxHeight: showMore ? undefined : '14.4rem' }"
-    >
+    <div class="content" :style="{ maxHeight: showMore ? undefined : '14.4rem' }">
       <slot name="remarks" />
     </div>
     <div v-if="overHeight" class="btn-showMore" @click="showMore = !showMore">
-      {{ !showMore ? '展开更多' : '收起' }}
+      {{ !showMore ? "展开更多" : "收起" }}
       <ArrowRight class="icon" :class="{ active: showMore }" />
     </div>
   </div>

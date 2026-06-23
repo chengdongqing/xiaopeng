@@ -1,20 +1,20 @@
 <script setup lang="ts">
-import ArrowRight from '@/components/Icons/ArrowRight.vue'
+import ArrowRight from "@/components/Icons/ArrowRight.vue";
 
 defineProps({
   color: {
     type: String,
-    default: '#000'
+    default: "#000",
   },
   arrow: {
     type: Boolean,
-    default: false
+    default: false,
   },
   arrowColor: {
     type: String,
-    default: 'var(--color-primary)'
-  }
-})
+    default: "var(--color-primary)",
+  },
+});
 </script>
 
 <template>
@@ -42,7 +42,7 @@ defineProps({
 
   &::after {
     z-index: -1;
-    content: '';
+    content: "";
     position: absolute;
     top: 0;
     right: 0;

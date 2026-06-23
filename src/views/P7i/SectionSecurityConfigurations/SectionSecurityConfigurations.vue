@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import options from './options'
+import options from "./options";
 </script>
 
 <template>
@@ -7,10 +7,7 @@ import options from './options'
     <div class="card">
       <div class="security-part" v-for="item in options" :key="item.title">
         <div class="title">{{ item.title }}<span>(全系标配)</span></div>
-        <div
-          class="list"
-          :class="{ 'multiple-columns': item.children.length > 1 }"
-        >
+        <div class="list" :class="{ 'multiple-columns': item.children.length > 1 }">
           <div v-for="(children, index) in item.children" :key="index">
             <div class="name" v-for="name in children" :key="name">
               {{ name }}
@@ -31,11 +28,7 @@ import options from './options'
     width: 132rem;
     margin: auto;
     padding: 8rem 14rem;
-    background: linear-gradient(
-      180deg,
-      rgba(0, 0, 0, 0.138),
-      rgba(0, 0, 0, 0.3)
-    );
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.138), rgba(0, 0, 0, 0.3));
     display: flex;
     justify-content: space-between;
     color: #fff;

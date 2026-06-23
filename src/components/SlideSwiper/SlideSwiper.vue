@@ -1,43 +1,43 @@
 <script setup lang="ts">
-import TabsBar from '@/components/TabsBar/TabsBar.vue'
-import useLast from '@/hooks/useLast.ts'
-import { ref, watch } from 'vue'
-import ArrowLeft from './arrow-left.svg'
-import ArrowRight from './arrow-right.svg'
-import useIndexSwitch from './useIndexSwitch.ts'
+import TabsBar from "@/components/TabsBar/TabsBar.vue";
+import useLast from "@/hooks/useLast.ts";
+import { ref, watch } from "vue";
+import ArrowLeft from "./arrow-left.svg";
+import ArrowRight from "./arrow-right.svg";
+import useIndexSwitch from "./useIndexSwitch.ts";
 
 const props = defineProps<{
   options: {
-    title: string
-    description: string
-    src: string
-  }[]
-}>()
+    title: string;
+    description: string;
+    src: string;
+  }[];
+}>();
 
-const current = ref(0)
-const isNext = ref(true)
-const last = useLast(current)
+const current = ref(0);
+const isNext = ref(true);
+const last = useLast(current);
 
 const { toPrev, toNext, goTo } = useIndexSwitch({
   count: props.options.length,
   current,
-  isNext
-})
+  isNext,
+});
 
-const offsetX = ref(0)
+const offsetX = ref(0);
 watch(
   () => current.value,
   () => {
     function render() {
-      if (offsetX.value === 0) return
-      offsetX.value += (isNext.value ? -1 : 1) * 4
-      requestAnimationFrame(render)
+      if (offsetX.value === 0) return;
+      offsetX.value += (isNext.value ? -1 : 1) * 4;
+      requestAnimationFrame(render);
     }
 
-    offsetX.value = (isNext.value ? 1 : -1) * 100
-    render()
-  }
-)
+    offsetX.value = (isNext.value ? 1 : -1) * 100;
+    render();
+  },
+);
 </script>
 
 <template>
@@ -47,7 +47,7 @@ watch(
         class="img-outer"
         :style="{
           zIndex: index === current ? 3 : index === last ? 2 : 1,
-          transform: index === current ? `translate3d(${offsetX}%,0,0)` : 'none'
+          transform: index === current ? `translate3d(${offsetX}%,0,0)` : 'none',
         }"
         v-for="(item, index) in options"
         :key="item.title"
@@ -55,17 +55,10 @@ watch(
         <div
           style="width: 100%; height: 100%"
           :style="{
-            transform:
-              index === current ? `translate3d(${-offsetX}%,0,0)` : 'none'
+            transform: index === current ? `translate3d(${-offsetX}%,0,0)` : 'none',
           }"
         >
-          <video
-            v-if="item.src.endsWith('.mp4')"
-            :src="item.src"
-            autoplay
-            muted
-            loop
-          />
+          <video v-if="item.src.endsWith('.mp4')" :src="item.src" autoplay muted loop />
           <img v-else :src="item.src" alt="" />
         </div>
       </div>

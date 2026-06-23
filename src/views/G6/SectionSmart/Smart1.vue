@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import NameDescriptionGroup from '@/components/NameDescriptionGroup/NameDescriptionGroup.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
+import NameDescriptionGroup from "@/components/NameDescriptionGroup/NameDescriptionGroup.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
 </script>
 
 <template>
@@ -14,12 +14,12 @@ import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue
       :options="[
         {
           name: 'XNGP',
-          description: '智能辅助驾驶系统'
+          description: '智能辅助驾驶系统',
         },
         {
           name: 'Xmart OS 4.0',
-          description: '车载智能系统'
-        }
+          description: '车载智能系统',
+        },
       ]"
       class="content-wrapper"
     />

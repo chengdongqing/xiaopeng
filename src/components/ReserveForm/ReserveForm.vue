@@ -1,26 +1,26 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import { ref } from 'vue'
-import cars from './cars.ts'
+import Button from "@/components/Button/Button.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import { ref } from "vue";
+import cars from "./cars.ts";
 
 const props = withDefaults(
   defineProps<{
-    id?: string
-    title?: string
-    subtitle?: string
+    id?: string;
+    title?: string;
+    subtitle?: string;
   }>(),
   {
-    title: '预约试驾',
-    subtitle: '试乘试驾小鹏汽车，真实体验小鹏产品及服务'
-  }
-)
+    title: "预约试驾",
+    subtitle: "试乘试驾小鹏汽车，真实体验小鹏产品及服务",
+  },
+);
 
-const index = cars.findIndex((item) => item.id === props.id)
-const current = ref(index > -1 ? index : 0)
+const index = cars.findIndex((item) => item.id === props.id);
+const current = ref(index > -1 ? index : 0);
 
 function handleCarChange(e: Event) {
-  current.value = Number((e.target as HTMLSelectElement)?.value)
+  current.value = Number((e.target as HTMLSelectElement)?.value);
 }
 </script>
 
@@ -57,11 +57,7 @@ function handleCarChange(e: Event) {
         </select>
         <input class="form-item input" placeholder="手机" name="phoneNumber" />
         <div>
-          <input
-            class="form-item input"
-            placeholder="验证码"
-            name="verificationCode"
-          />
+          <input class="form-item input" placeholder="验证码" name="verificationCode" />
           <button class="btn-code" type="button">获取验证码</button>
         </div>
         <div class="privacy-wrapper">
@@ -174,7 +170,7 @@ function handleCarChange(e: Event) {
       align-items: center;
       cursor: pointer;
 
-      :is(input[type='checkbox']) {
+      :is(input[type="checkbox"]) {
         width: 1.8rem;
         height: 1.8rem;
         border: 0.1rem solid #666;

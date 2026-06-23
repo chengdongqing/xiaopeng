@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import options from './options.ts'
+import Button from "@/components/Button/Button.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import options from "./options.ts";
 </script>
 
 <template>

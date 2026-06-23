@@ -1,6 +1,6 @@
 # xiaopeng
 
-#### 精仿小鹏官网，基于 vue+vite+typescript
+#### 精仿小鹏官网，基于 vue+vite+
 
 #### 预览：[小鹏官网](https://chengdongqing.gitee.io/xiaopeng)
 
@@ -8,15 +8,13 @@
 
 #### 项目配置
 
-- 核心框架： Vue 3
-- 构建工具： Vite 4
-- node 版本：Node.js 18
-- 开发工具： WebStorm 2023.2
+- 核心框架： Vue 3.6
+- 项目管理： Vite+
 
 #### 使用方式
 
-    安装：yarn install (可简化为：yarn)
-    运行：vite dev (可简化为：vite)
+    安装：vp install (可简化为：vp i)
+    运行：vp run dev
 
 #### 项目说明
 

@@ -1,0 +1,50 @@
+.car-banner[data-v-894b06db] {
+  background: var(--c0d66f4a) no-repeat 50%;
+  background-size: cover;
+  height: 100vh;
+}
+.content-wrapper[data-v-894b06db] {
+  text-align: center;
+  position: absolute;
+  top: 15.8rem;
+  left: 50%;
+  transform: translate(-50%);
+}
+.content-wrapper .x[data-v-894b06db] {
+  width: 2rem;
+  height: 2rem;
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(-100%, -70%);
+}
+.content-wrapper .title-wrapper[data-v-894b06db] {
+  display: inline-block;
+}
+.content-wrapper .title[data-v-894b06db] {
+  color: #fff;
+  letter-spacing: 0.6rem;
+  margin-bottom: 1.6rem;
+  font-family: HYYakuHei, serif;
+  font-size: 4rem;
+  line-height: 4rem;
+}
+.content-wrapper .subtitle[data-v-894b06db] {
+  color: #fff;
+  letter-spacing: 0.6rem;
+  font-size: 1.8rem;
+  font-weight: 200;
+  line-height: 2.5rem;
+}
+.btn-group[data-v-894b06db] {
+  position: absolute;
+  bottom: 8rem;
+  left: 50%;
+  transform: translate(-50%);
+}
+.btn-group .btn-right[data-v-894b06db] {
+  color: #000;
+  background-color: #fff;
+  margin-left: 2.4rem;
+}

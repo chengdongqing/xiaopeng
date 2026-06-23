@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
 </script>
 
 <template>

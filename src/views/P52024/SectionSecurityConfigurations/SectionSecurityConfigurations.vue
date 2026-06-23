@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { options } from './resources.ts'
+import { options } from "./resources.ts";
 </script>
 
 <template>

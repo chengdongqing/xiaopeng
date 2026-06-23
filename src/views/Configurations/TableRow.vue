@@ -1,16 +1,16 @@
 <script setup lang="ts">
-import { computed } from 'vue'
-import { displayValue, isSameValue } from './helpers.ts'
-import { ModelItemProps } from './index'
+import { computed } from "vue";
+import { displayValue, isSameValue } from "./helpers.ts";
+import type { ModelItemProps } from "./index";
 
 const props = defineProps<{
-  models: ModelItemProps[]
-  hiddenSameValueRow: boolean
-  name: string
-  index: number
-  index1: number
-  index2: number
-}>()
+  models: ModelItemProps[];
+  hiddenSameValueRow: boolean;
+  name: string;
+  index: number;
+  index1: number;
+  index2: number;
+}>();
 
 const isSame = computed(() => {
   return isSameValue(
@@ -18,9 +18,9 @@ const isSame = computed(() => {
     props.hiddenSameValueRow,
     props.index,
     props.index1,
-    props.index2
-  )
-})
+    props.index2,
+  );
+});
 </script>
 
 <template>

@@ -1,17 +1,14 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import Grid from '@/components/Grid/Grid.vue'
-import ScalableImage from '@/components/ScalableImage/ScalableImage.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import services from './services.ts'
+import Button from "@/components/Button/Button.vue";
+import Grid from "@/components/Grid/Grid.vue";
+import ScalableImage from "@/components/ScalableImage/ScalableImage.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import services from "./services.ts";
 </script>
 
 <template>
   <div class="container">
-    <TitleBar
-      title="售后服务"
-      subtitle="用真诚、专业为鹏友提供便捷、愉悦的服务"
-    />
+    <TitleBar title="售后服务" subtitle="用真诚、专业为鹏友提供便捷、愉悦的服务" />
 
     <Grid columns="3" item-width="41.8rem" gap="3.2rem">
       <div v-for="item in services" :key="item.name">

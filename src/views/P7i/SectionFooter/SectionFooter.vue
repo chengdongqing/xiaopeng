@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import CarFooter from '@/components/CarFooter/CarFooter.vue'
+import CarFooter from "@/components/CarFooter/CarFooter.vue";
 </script>
 
 <template>
@@ -9,21 +9,16 @@ import CarFooter from '@/components/CarFooter/CarFooter.vue'
         *画面渲染创意，仅做展示功能使用，并不代表交付车辆所搭载的UI和具体功能的标准。详情请后续留意小鹏汽车官方和销售门店，以最终实际交付车辆的情况为准。
       </p>
 
-      <p>
-        *画面提及功能配置并非全系标配，部分功能需整车进行OTA获得，具体信息参看官方产品配置表。
-      </p>
+      <p>*画面提及功能配置并非全系标配，部分功能需整车进行OTA获得，具体信息参看官方产品配置表。</p>
 
       <p>
         *请遵守交通法规，谨慎驾驶，XPILOT智能辅助驾驶、XNGP智能辅助驾驶仅为辅助驾驶系统，请实时观察路面情况，避免危险情况发生。
       </p>
 
-      <p>
-        1. 第三方机构实验数据，部分车型特定条件实验数据，实际使用可能有所差异。
-      </p>
+      <p>1. 第三方机构实验数据，部分车型特定条件实验数据，实际使用可能有所差异。</p>
 
       <p>
-        2.
-        芯片及硬件非全系标配，各车型实际芯片及感知硬件数量和搭载情况请以最终实际量产交付为准。
+        2. 芯片及硬件非全系标配，各车型实际芯片及感知硬件数量和搭载情况请以最终实际量产交付为准。
       </p>
 
       <p>

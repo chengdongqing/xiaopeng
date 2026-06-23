@@ -1,20 +1,15 @@
 <script setup lang="ts">
-import { carItems } from '../const.ts'
+import { carItems } from "../const.ts";
 
 defineProps<{
-  visible: boolean
-}>()
+  visible: boolean;
+}>();
 </script>
 
 <template>
   <div class="car-items" :class="{ visible }">
     <div class="wrapper">
-      <RouterLink
-        class="car-item"
-        v-for="item in carItems"
-        :key="item.name"
-        :to="`/${item.id}`"
-      >
+      <RouterLink class="car-item" v-for="item in carItems" :key="item.name" :to="`/${item.id}`">
         <img :src="item.imageUrl" :alt="item.name" class="image" />
         <div class="name">{{ item.name }}</div>
       </RouterLink>

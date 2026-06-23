@@ -1,24 +1,24 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import CarBanner from '@/components/CarBanner/CarBanner.vue'
-import CardSwiper from '@/components/CardSwiper/CardSwiper.vue'
-import ColorfulShowcase from '@/components/ColorfulShowcase/ColorfulShowcase.vue'
-import EnduranceBottomBar from '@/components/EnduranceBottomBar/EnduranceBottomBar.vue'
-import HeaderBar from '@/components/HeaderBar/HeaderBar.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
-import SlideSwiper from '@/components/SlideSwiper/SlideSwiper.vue'
-import TabsSwiper from '@/components/TabsSwiper/TabsSwiper.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import WaterfallFlow from '@/components/WaterfallFlow/WaterfallFlow.vue'
-import SectionCabin from '@/views/P7i/SectionCabin/SectionCabin.vue'
-import SectionChassis from '@/views/P7i/SectionChassis/SectionChassis.vue'
-import SectionDrivingModes from '@/views/P7i/SectionDrivingModes/SectionDrivingModes.vue'
-import SectionFooter from '@/views/P7i/SectionFooter/SectionFooter.vue'
-import SectionSecurityConfigurations from '@/views/P7i/SectionSecurityConfigurations/SectionSecurityConfigurations.vue'
-import SectionSmartTravel from '@/views/P7i/SectionSmartTravel/SectionSmartTravel.vue'
-import SectionVoice from '@/views/P7i/SectionVoice/SectionVoice.vue'
-import SectionXHP from '@/views/P7i/SectionXHP/SectionXHP.vue'
-import SectionXmart from '@/views/P7i/SectionXmart/SectionXmart.vue'
+import Button from "@/components/Button/Button.vue";
+import CarBanner from "@/components/CarBanner/CarBanner.vue";
+import CardSwiper from "@/components/CardSwiper/CardSwiper.vue";
+import ColorfulShowcase from "@/components/ColorfulShowcase/ColorfulShowcase.vue";
+import EnduranceBottomBar from "@/components/EnduranceBottomBar/EnduranceBottomBar.vue";
+import HeaderBar from "@/components/HeaderBar/HeaderBar.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
+import SlideSwiper from "@/components/SlideSwiper/SlideSwiper.vue";
+import TabsSwiper from "@/components/TabsSwiper/TabsSwiper.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import WaterfallFlow from "@/components/WaterfallFlow/WaterfallFlow.vue";
+import SectionCabin from "@/views/P7i/SectionCabin/SectionCabin.vue";
+import SectionChassis from "@/views/P7i/SectionChassis/SectionChassis.vue";
+import SectionDrivingModes from "@/views/P7i/SectionDrivingModes/SectionDrivingModes.vue";
+import SectionFooter from "@/views/P7i/SectionFooter/SectionFooter.vue";
+import SectionSecurityConfigurations from "@/views/P7i/SectionSecurityConfigurations/SectionSecurityConfigurations.vue";
+import SectionSmartTravel from "@/views/P7i/SectionSmartTravel/SectionSmartTravel.vue";
+import SectionVoice from "@/views/P7i/SectionVoice/SectionVoice.vue";
+import SectionXHP from "@/views/P7i/SectionXHP/SectionXHP.vue";
+import SectionXmart from "@/views/P7i/SectionXmart/SectionXmart.vue";
 import {
   options1,
   options10,
@@ -29,8 +29,8 @@ import {
   options6,
   options7,
   options8,
-  options9
-} from './resources.ts'
+  options9,
+} from "./resources.ts";
 </script>
 
 <template>
@@ -101,10 +101,7 @@ import {
 
   <TabsSwiper :options="options7">
     <template v-slot:title>
-      <TitleBar
-        color="#fff"
-        title="<span class='en'>“Live”</span>搬上车，享受更沉浸"
-      />
+      <TitleBar color="#fff" title="<span class='en'>“Live”</span>搬上车，享受更沉浸" />
     </template>
   </TabsSwiper>
 
@@ -144,13 +141,13 @@ import {
         {
           name: '充电10-80%<sup>7</sup>',
           value: 29,
-          unit: '分钟'
+          unit: '分钟',
         },
         {
           name: '最快10分钟充电<sup>8</sup>',
           value: 240,
-          unit: 'km'
-        }
+          unit: 'km',
+        },
       ]"
     />
   </div>

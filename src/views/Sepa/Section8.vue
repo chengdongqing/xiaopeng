@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
 </script>
 
 <template>

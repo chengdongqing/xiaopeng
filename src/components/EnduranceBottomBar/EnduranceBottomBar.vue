@@ -1,16 +1,16 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import NameValueGroup from '@/components/NameValueGroup/NameValueGroup.vue'
+import Button from "@/components/Button/Button.vue";
+import NameValueGroup from "@/components/NameValueGroup/NameValueGroup.vue";
 
 defineProps<{
-  id: string
-  name: string
+  id: string;
+  name: string;
   options?: {
-    name: string
-    value: number
-    unit: string
-  }[]
-}>()
+    name: string;
+    value: number;
+    unit: string;
+  }[];
+}>();
 </script>
 
 <template>

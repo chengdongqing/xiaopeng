@@ -1,18 +1,18 @@
 <script setup lang="ts">
-import ButtonVideoPlayer from '@/components/ButtonVideoPlayer/ButtonVideoPlayer.vue'
-import useElementScale from '@/hooks/useElementScale.ts'
-import { ref } from 'vue'
+import ButtonVideoPlayer from "@/components/ButtonVideoPlayer/ButtonVideoPlayer.vue";
+import useElementScale from "@/hooks/useElementScale.ts";
+import { ref } from "vue";
 
 const props = defineProps<{
-  title?: string
-  subtitle?: string
-  src: string
-  videoUrl?: string
-  static?: boolean
-}>()
+  title?: string;
+  subtitle?: string;
+  src: string;
+  videoUrl?: string;
+  static?: boolean;
+}>();
 
-const containerRef = ref()
-const scale = props.static ? ref(100) : useElementScale(containerRef)
+const containerRef = ref();
+const scale = props.static ? ref(100) : useElementScale(containerRef);
 </script>
 
 <template>
@@ -21,7 +21,7 @@ const scale = props.static ? ref(100) : useElementScale(containerRef)
       class="background-wrapper"
       :style="{
         width: `${scale}%`,
-        height: `${scale}%`
+        height: `${scale}%`,
       }"
     >
       <video v-if="src.endsWith('.mp4')" :src="src" autoplay muted loop />
@@ -33,7 +33,7 @@ const scale = props.static ? ref(100) : useElementScale(containerRef)
           class="title"
           :style="{
             transform: `translate3d(0, ${100 - scale}px, 0)`,
-            opacity: scale / 100
+            opacity: scale / 100,
           }"
           v-html="title"
         />
@@ -42,7 +42,7 @@ const scale = props.static ? ref(100) : useElementScale(containerRef)
           class="subtitle"
           :style="{
             transform: `translate3d(0, ${100 * 4 - scale * 4}px, 0)`,
-            opacity: scale === 100 ? 1 : scale / 100 - 0.3
+            opacity: scale === 100 ? 1 : scale / 100 - 0.3,
           }"
           v-html="subtitle"
         />
@@ -50,7 +50,7 @@ const scale = props.static ? ref(100) : useElementScale(containerRef)
           class="more"
           :style="{
             transform: `translate3d(0, ${100 * 8 - scale * 8}px, 0)`,
-            opacity: scale === 100 ? 1 : scale / 100 - 0.6
+            opacity: scale === 100 ? 1 : scale / 100 - 0.6,
           }"
         >
           <slot name="more" />

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import CarBanner from '@/components/CarBanner/CarBanner.vue'
+import CarBanner from "@/components/CarBanner/CarBanner.vue";
 </script>
 
 <template>

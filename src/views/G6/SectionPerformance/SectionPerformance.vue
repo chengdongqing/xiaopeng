@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import NameValueGroup from '@/components/NameValueGroup/NameValueGroup.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
+import NameValueGroup from "@/components/NameValueGroup/NameValueGroup.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
 </script>
 
 <template>
@@ -15,13 +15,13 @@ import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue
         {
           name: '最大功率',
           value: 358,
-          unit: 'kW'
+          unit: 'kW',
         },
         {
           name: '峰值扭矩',
           value: 660,
-          unit: 'N·m'
-        }
+          unit: 'N·m',
+        },
       ]"
       class="content-wrapper"
     />

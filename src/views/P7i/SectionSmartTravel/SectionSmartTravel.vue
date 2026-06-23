@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import NavigationIcon from '@/assets/navigation.svg'
-import RouteIcon from '@/assets/route.svg'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
+import NavigationIcon from "@/assets/navigation.svg";
+import RouteIcon from "@/assets/route.svg";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
 </script>
 
 <template>
@@ -9,11 +9,7 @@ import TitleBar from '@/components/TitleBar/TitleBar.vue'
     <TitleBar title="智能出行，更便捷" />
 
     <div class="main">
-      <img
-        alt=""
-        src="https://s.xiaopeng.com/xp-fe/mainsite/2023/p7i/p16.jpg"
-        class="img"
-      />
+      <img alt="" src="https://s.xiaopeng.com/xp-fe/mainsite/2023/p7i/p16.jpg" class="img" />
       <div class="content-wrapper">
         <div class="item">
           <img :src="NavigationIcon" alt="" class="icon" />

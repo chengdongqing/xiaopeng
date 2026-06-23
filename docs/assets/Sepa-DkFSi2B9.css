@@ -1,0 +1,108 @@
+.banner[data-v-5acf7786] {
+  object-fit: cover;
+  width: 100%;
+  height: 100vh;
+}
+.content-wrapper[data-v-5acf7786] {
+  color: #fff;
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+  display: flex;
+  position: absolute;
+  top: 16rem;
+  left: 0;
+  right: 0;
+}
+.content-wrapper .x[data-v-5acf7786] {
+  z-index: 1;
+  width: 2rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(-100%, -50%);
+}
+.content-wrapper .title[data-v-5acf7786] {
+  letter-spacing: 0.6rem;
+  margin-bottom: 1.6rem;
+  font-family: HYYakuHei, serif;
+  font-size: 3.2rem;
+  font-weight: 300;
+}
+.content-wrapper .subtitle[data-v-5acf7786] {
+  letter-spacing: 0.4rem;
+  font-size: 1.6rem;
+  font-weight: 200;
+  line-height: 1.75;
+}
+.categories[data-v-7392b4b1] {
+  flex-wrap: wrap;
+  gap: 2.4rem;
+  width: 132rem;
+  margin: auto;
+  display: flex;
+}
+.categories .category-item[data-v-7392b4b1] {
+  background-color: var(--color-background);
+  border-radius: 0.4rem;
+  flex-direction: column;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  min-width: 30rem;
+  height: 24rem;
+  display: flex;
+}
+.categories .category-item .icon[data-v-7392b4b1] {
+  width: 24rem;
+  height: 12rem;
+}
+.categories .category-item .name[data-v-7392b4b1] {
+  letter-spacing: 0.4rem;
+  color: #333;
+  font-family: BasisGrotesque-Regular, serif;
+  font-size: 1.6rem;
+  line-height: 2.8rem;
+}
+.titles-container[data-v-38846375] {
+  height: 27.6rem;
+}
+.titles-container .title-item[data-v-38846375] {
+  opacity: 0;
+  transition: all 0.4s linear;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  transform: translateY(10rem);
+}
+.titles-container .title-item.last[data-v-38846375] {
+  transform: translateY(0);
+}
+.titles-container .title-item.visible[data-v-38846375] {
+  opacity: 1;
+  transform: translateY(0);
+}
+.container[data-v-51f1039d] {
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  display: flex;
+}
+.container .title[data-v-51f1039d] {
+  z-index: 1;
+  text-align: center;
+  letter-spacing: 0.4rem;
+  color: #fff;
+  font-family: HYYakuHei, serif;
+  font-size: 3.2rem;
+  position: absolute;
+  top: 12rem;
+  left: 0;
+  right: 0;
+}
+.container .canvas[data-v-51f1039d] {
+  object-fit: cover;
+  width: 100%;
+  height: 100vh;
+}

@@ -1,27 +1,20 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import CarBanner from '@/components/CarBanner/CarBanner.vue'
-import CardSwiper from '@/components/CardSwiper/CardSwiper.vue'
-import ColorfulShowcase from '@/components/ColorfulShowcase/ColorfulShowcase.vue'
-import EnduranceBottomBar from '@/components/EnduranceBottomBar/EnduranceBottomBar.vue'
-import HeaderBar from '@/components/HeaderBar/HeaderBar.vue'
-import ImageCardsRow from '@/components/ImageCardsRow/ImageCardsRow.vue'
-import NameDescriptionGroup from '@/components/NameDescriptionGroup/NameDescriptionGroup.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
-import SlideSwiper from '@/components/SlideSwiper/SlideSwiper.vue'
-import TabsSwiper from '@/components/TabsSwiper/TabsSwiper.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import WaterfallFlow from '@/components/WaterfallFlow/WaterfallFlow.vue'
-import SectionFooter from '@/views/P52024/SectionFooter/SectionFooter.vue'
-import SectionSecurityConfigurations from '@/views/P52024/SectionSecurityConfigurations/SectionSecurityConfigurations.vue'
-import {
-  options1,
-  options2,
-  options3,
-  options4,
-  options5,
-  options6
-} from './resources.ts'
+import Button from "@/components/Button/Button.vue";
+import CarBanner from "@/components/CarBanner/CarBanner.vue";
+import CardSwiper from "@/components/CardSwiper/CardSwiper.vue";
+import ColorfulShowcase from "@/components/ColorfulShowcase/ColorfulShowcase.vue";
+import EnduranceBottomBar from "@/components/EnduranceBottomBar/EnduranceBottomBar.vue";
+import HeaderBar from "@/components/HeaderBar/HeaderBar.vue";
+import ImageCardsRow from "@/components/ImageCardsRow/ImageCardsRow.vue";
+import NameDescriptionGroup from "@/components/NameDescriptionGroup/NameDescriptionGroup.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
+import SlideSwiper from "@/components/SlideSwiper/SlideSwiper.vue";
+import TabsSwiper from "@/components/TabsSwiper/TabsSwiper.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import WaterfallFlow from "@/components/WaterfallFlow/WaterfallFlow.vue";
+import SectionFooter from "@/views/P52024/SectionFooter/SectionFooter.vue";
+import SectionSecurityConfigurations from "@/views/P52024/SectionSecurityConfigurations/SectionSecurityConfigurations.vue";
+import { options1, options2, options3, options4, options5, options6 } from "./resources.ts";
 </script>
 
 <template>
@@ -45,13 +38,13 @@ import {
       {
         title: 'AERO FACE流线悦动前脸造型',
         subtitle: '标志性“X元素”融入一体化大灯设计',
-        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p3-1.jpg'
+        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p3-1.jpg',
       },
       {
         title: '0.218Cd超低风阻<sup>1</sup>',
         subtitle: '动感姿态蓄势待发',
-        src: 'https://vd.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p3-2.mp4'
-      }
+        src: 'https://vd.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p3-2.mp4',
+      },
     ]"
   />
 
@@ -83,12 +76,12 @@ import {
       :options="[
         {
           name: '4860mm',
-          description: '超长车身'
+          description: '超长车身',
         },
         {
           name: '2768mm',
-          description: '长轴距'
-        }
+          description: '长轴距',
+        },
       ]"
       style="
         width: 35rem;
@@ -110,14 +103,7 @@ import {
       subtitle="这一刻，自在随心"
       src="https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p10.jpg"
     />
-    <div
-      style="
-        position: absolute;
-        bottom: 8rem;
-        left: 50%;
-        transform: translateX(-50%);
-      "
-    >
+    <div style="position: absolute; bottom: 8rem; left: 50%; transform: translateX(-50%)">
       <Button color="#fff" arrow arrow-color="#fff">预约试驾</Button>
     </div>
   </div>
@@ -155,13 +141,13 @@ import {
       {
         title: 'SR环境模拟显示',
         subtitle: '12.3英寸高清全液晶智能仪表 | 15.6英寸悬浮全触控屏',
-        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p13-1.jpg'
+        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p13-1.jpg',
       },
       {
         title: '车道级导航',
         subtitle: '模拟三维现实道路，实现车辆实时车道级定位',
-        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p13-2.jpg'
-      }
+        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p13-2.jpg',
+      },
     ]"
   />
 
@@ -171,23 +157,19 @@ import {
   </div>
 
   <div>
-    <TitleBar
-      title="Xmart OS 3.6.0"
-      subtitle="智能化带来越级用车体验"
-      style="padding-bottom: 0"
-    />
+    <TitleBar title="Xmart OS 3.6.0" subtitle="智能化带来越级用车体验" style="padding-bottom: 0" />
     <ImageCardsRow
       :options="[
         {
           title: '高通骁龙SA8155P旗舰级数字座舱平台',
           subtitle: '更便捷、更愉悦的座舱体验',
-          src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p15-1.jpg'
+          src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p15-1.jpg',
         },
         {
           title: '全场景语音',
           subtitle: '可见即可说｜语义打断｜多轮对话｜双音区识别',
-          src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p15-2.jpg'
-        }
+          src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p15-2.jpg',
+        },
       ]"
       style="padding-top: 6.4rem; padding-bottom: 14.4rem"
     />
@@ -205,14 +187,7 @@ import {
       subtitle="这一刻 安心出发"
       src="https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p17-1.jpg"
     />
-    <div
-      style="
-        position: absolute;
-        bottom: 8rem;
-        left: 50%;
-        transform: translateX(-50%);
-      "
-    >
+    <div style="position: absolute; bottom: 8rem; left: 50%; transform: translateX(-50%)">
       <Button color="#fff" arrow arrow-color="#fff">预约试驾</Button>
     </div>
   </div>
@@ -223,8 +198,8 @@ import {
         title: '智能热管理系统（含集成热泵）<sup>1</sup>',
         description:
           '采用第三代半导体SiC，相对上一代硅半导体IGBT，各高压部件、电驱部件的能耗大幅降低，长途行驶无压力',
-        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p18-2.jpg'
-      }
+        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p18-2.jpg',
+      },
     ]"
     style="padding: 6rem 0"
   />
@@ -240,10 +215,7 @@ import {
   </div>
 
   <div style="padding-bottom: 12rem; text-align: center">
-    <TitleBar
-      title="整车OTA升级"
-      subtitle="支持全生命周期整车OTA，带来持续焕新的进化体验"
-    />
+    <TitleBar title="整车OTA升级" subtitle="支持全生命周期整车OTA，带来持续焕新的进化体验" />
     <img
       alt=""
       src="https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p20-1.jpg"
@@ -258,14 +230,13 @@ import {
         {
           title: '主被动安全',
           description: '14项主动安全功能、15项被动安全功能',
-          src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p21-1.jpg'
+          src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p21-1.jpg',
         },
         {
           title: '电池安全',
-          description:
-            '电池包IP68级超强防水｜电池包内部干湿分离｜智能安全热管控',
-          src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p21-2.jpg'
-        }
+          description: '电池包IP68级超强防水｜电池包内部干湿分离｜智能安全热管控',
+          src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p21-2.jpg',
+        },
       ]"
       style="padding-top: 0"
     />
@@ -276,13 +247,13 @@ import {
       {
         title: 'JD POWER 2023',
         subtitle: '中国新能源汽车新车质量研究，中型纯电动轿车榜首<sup>4</sup>',
-        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p22-1.jpg'
+        src: 'https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p22-1.jpg',
       },
       {
         title: 'C-AHI',
         subtitle: '中国汽车健康指数，四项测试全五星评价<sup>4</sup>',
-        src: 'https://vd.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p22-2.jpg'
-      }
+        src: 'https://vd.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p22-2.jpg',
+      },
     ]"
   />
 

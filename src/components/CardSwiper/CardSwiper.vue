@@ -1,29 +1,29 @@
 <script setup lang="ts">
-import NameValueGroup from '@/components/NameValueGroup/NameValueGroup.vue'
-import Swiper, { SwiperButtons } from '@/components/Swiper'
-import { ref } from 'vue'
+import NameValueGroup from "@/components/NameValueGroup/NameValueGroup.vue";
+import Swiper, { SwiperButtons } from "@/components/Swiper";
+import { ref } from "vue";
 
 defineProps<{
   options: {
-    title?: string
-    description?: string
-    pictureUrl: string
-    videoUrl?: string
+    title?: string;
+    description?: string;
+    pictureUrl: string;
+    videoUrl?: string;
     dataItems?: {
-      name: string
-      value: number
-      unit?: string
-    }[]
-    descriptions?: string[]
-  }[]
-}>()
+      name: string;
+      value: number;
+      unit?: string;
+    }[];
+    descriptions?: string[];
+  }[];
+}>();
 
 const emits = defineEmits<{
-  change: [index: number]
-}>()
+  change: [index: number];
+}>();
 
-const swiperRef = ref()
-const current = ref(0)
+const swiperRef = ref();
+const current = ref(0);
 </script>
 
 <template>
@@ -36,8 +36,8 @@ const current = ref(0)
         :autoplay="false"
         @change="
           (index) => {
-            current = index
-            emits('change', index)
+            current = index;
+            emits('change', index);
           }
         "
       >
@@ -53,22 +53,14 @@ const current = ref(0)
 
           <div class="content-wrapper">
             <div v-if="item.title" class="title" v-html="item.title" />
-            <div
-              v-if="item.description"
-              class="description"
-              v-html="item.description"
-            />
+            <div v-if="item.description" class="description" v-html="item.description" />
             <NameValueGroup
               v-if="item.dataItems"
               :options="item.dataItems"
               style="justify-content: center; gap: 6.6rem"
             />
             <div v-if="item.descriptions" class="descriptions">
-              <div
-                class="description-item"
-                v-for="desc in item.descriptions"
-                :key="desc"
-              >
+              <div class="description-item" v-for="desc in item.descriptions" :key="desc">
                 {{ desc }}
               </div>
             </div>
@@ -136,7 +128,7 @@ const current = ref(0)
         white-space: pre-wrap;
 
         &::after {
-          content: '';
+          content: "";
           position: absolute;
           right: 0;
           top: 50%;

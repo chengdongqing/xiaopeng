@@ -1,21 +1,15 @@
 <script setup lang="ts">
-import XIcon from '@/components/Icons/X.vue'
+import XIcon from "@/components/Icons/X.vue";
 </script>
 
 <template>
   <div>
-    <img
-      src="https://s.xiaopeng.com/xp-fe/mainsite/2023/sepa/p1.jpg"
-      alt=""
-      class="banner"
-    />
+    <img src="https://s.xiaopeng.com/xp-fe/mainsite/2023/sepa/p1.jpg" alt="" class="banner" />
 
     <div class="content-wrapper">
       <div>
         <XIcon class="x" />
-        <div class="title">
-          <span class="en">SEPA2.0</span>「扶摇」全域智能进化架构
-        </div>
+        <div class="title"><span class="en">SEPA2.0</span>「扶摇」全域智能进化架构</div>
       </div>
       <div class="subtitle">
         重新定义高端智能电动汽车标准<br />

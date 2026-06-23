@@ -1,76 +1,77 @@
-import { onMounted, onUnmounted, Ref } from 'vue'
-import { SwiperProps } from './index.ts'
+import { onMounted, onUnmounted, type Ref } from "vue";
+import type { SwiperProps } from "./index.ts";
 
-export function useSwiperPlay(
-  props: SwiperProps,
-  toNext: (clearTime: boolean) => void
-) {
-  let timer: NodeJS.Timeout
+export function useSwiperPlay(props: SwiperProps, toNext: (clearTime: boolean) => void) {
+  let timer: number;
 
   function startPlay() {
     if (props.autoplay) {
       timer = setInterval(() => {
-        toNext(false)
-      }, props.interval)
+        toNext(false);
+      }, props.interval);
     }
   }
 
   function pausePlay() {
-    clearInterval(timer)
+    clearInterval(timer);
   }
 
   function resetPlay() {
-    pausePlay()
-    startPlay()
+    pausePlay();
+    startPlay();
   }
 
   onMounted(() => {
-    startPlay()
-  })
+    startPlay();
+  });
   onUnmounted(() => {
-    clearInterval(timer)
-  })
+    clearInterval(timer);
+  });
 
   return {
     startPlay,
     pausePlay,
-    resetPlay
-  }
+    resetPlay,
+  };
 }
 
 export function useIndexSwitch(
   {
     current,
     count,
-    isNext
+    isNext,
   }: {
-    current: Ref<number>
-    count: number
-    isNext: Ref<boolean>
+    current: Ref<number>;
+    count: number;
+    isNext: Ref<boolean>;
   },
-  resetPlay: () => void
+  resetPlay: () => void,
 ) {
   function toNext(clearTimer = true) {
-    clearTimer && resetPlay()
+    if (clearTimer) {
+      resetPlay();
+    }
 
-    isNext.value = true
-    current.value = (current.value + 1) % count
+    isNext.value = true;
+    current.value = (current.value + 1) % count;
   }
 
   function toPrev(clearTimer = true) {
-    clearTimer && resetPlay()
+    if (clearTimer) {
+      resetPlay();
+    }
 
-    isNext.value = false
-    current.value = (current.value - 1 + count) % count
+    isNext.value = false;
+    current.value = (current.value - 1 + count) % count;
   }
 
   function goTo(index: number) {
-    if (index < 0 || index > count - 1) return
-    resetPlay()
+    if (index < 0 || index > count - 1) return;
+    resetPlay();
 
-    isNext.value = index > current.value
-    current.value = index
+    isNext.value = index > current.value;
+    current.value = index;
   }
 
-  return { toNext, toPrev, goTo }
+  return { toNext, toPrev, goTo };
 }

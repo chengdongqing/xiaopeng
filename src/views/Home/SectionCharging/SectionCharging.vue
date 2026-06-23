@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import Grid from '@/components/Grid/Grid.vue'
-import ScalableImage from '@/components/ScalableImage/ScalableImage.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import services from './services.ts'
+import Button from "@/components/Button/Button.vue";
+import Grid from "@/components/Grid/Grid.vue";
+import ScalableImage from "@/components/ScalableImage/ScalableImage.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import services from "./services.ts";
 </script>
 
 <template>

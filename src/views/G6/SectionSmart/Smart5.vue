@@ -19,7 +19,7 @@
               '自动导航到公司',
               '播放新闻&音乐',
               '抵达公司提醒打卡',
-              '...'
+              '...',
             ]"
             :key="item"
           >
@@ -107,7 +107,7 @@
           overflow: hidden;
 
           &::after {
-            content: '';
+            content: "";
             position: absolute;
             top: 0;
             bottom: 0;
@@ -127,12 +127,11 @@
           overflow: hidden;
 
           &::after {
-            content: '';
+            content: "";
             position: absolute;
             top: 0;
             left: 0;
-            border-color: transparent transparent transparent
-              hsla(0, 0%, 100%, 0.15);
+            border-color: transparent transparent transparent hsla(0, 0%, 100%, 0.15);
             border-style: solid;
             border-width: 1.6rem 1.2rem;
           }

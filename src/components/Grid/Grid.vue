@@ -1,9 +1,9 @@
 <script setup lang="ts">
 defineProps<{
-  columns: number | string
-  itemWidth?: string
-  gap?: string
-}>()
+  columns: number | string;
+  itemWidth?: string;
+  gap?: string;
+}>();
 </script>
 
 <template>
@@ -12,7 +12,7 @@ defineProps<{
       display: 'grid',
       justifyContent: 'center',
       gridTemplateColumns: `repeat(${columns}, ${itemWidth || '1fr'})`,
-      gap
+      gap,
     }"
   >
     <slot />

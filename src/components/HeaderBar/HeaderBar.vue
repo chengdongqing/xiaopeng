@@ -1,16 +1,16 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import Logo from '@/components/Icons/Logo.vue'
-import usePageScrolled from '@/hooks/usePageScrolled.ts'
-import { formatAmount } from '@/utils'
+import Button from "@/components/Button/Button.vue";
+import Logo from "@/components/Icons/Logo.vue";
+import usePageScrolled from "@/hooks/usePageScrolled.ts";
+import { formatAmount } from "@/utils";
 
 defineProps<{
-  id: string
-  name: string
-  price: number | string
-}>()
+  id: string;
+  name: string;
+  price: number | string;
+}>();
 
-const visible = usePageScrolled()
+const visible = usePageScrolled();
 </script>
 
 <template>
@@ -25,9 +25,7 @@ const visible = usePageScrolled()
     </div>
 
     <div class="side">
-      <RouterLink :to="`/configurations/${id}`" class="configuration">
-        参数配置
-      </RouterLink>
+      <RouterLink :to="`/configurations/${id}`" class="configuration"> 参数配置 </RouterLink>
       <Button class="btn">立即订购</Button>
       <Button class="btn right">预约试驾</Button>
     </div>

@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import FullSceneVoiceV2 from '@/components/FullSceneVoiceV2/FullSceneVoiceV2.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
-import { voiceOptions } from './resources.ts'
+import FullSceneVoiceV2 from "@/components/FullSceneVoiceV2/FullSceneVoiceV2.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
+import { voiceOptions } from "./resources.ts";
 </script>
 
 <template>

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import ChipIcon from '@/assets/chip.svg'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
+import ChipIcon from "@/assets/chip.svg";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
 </script>
 
 <template>

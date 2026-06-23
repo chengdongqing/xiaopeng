@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import Grid from '@/components/Grid/Grid.vue'
-import ScalableImage from '@/components/ScalableImage/ScalableImage.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
-import details from './details.ts'
+import Grid from "@/components/Grid/Grid.vue";
+import ScalableImage from "@/components/ScalableImage/ScalableImage.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
+import details from "./details.ts";
 </script>
 
 <template>

@@ -12,11 +12,7 @@
       <div class="description">无网/弱网支持全车600+功能使用</div>
     </div>
 
-    <img
-      alt=""
-      src="https://s.xiaopeng.com/xp-fe/mainsite/2023/p7i/p14-1.jpg"
-      class="img"
-    />
+    <img alt="" src="https://s.xiaopeng.com/xp-fe/mainsite/2023/p7i/p14-1.jpg" class="img" />
   </div>
 </template>
 

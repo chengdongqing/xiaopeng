@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import ScalableImage from '@/components/ScalableImage/ScalableImage.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
-import { options } from './resources.ts'
+import ScalableImage from "@/components/ScalableImage/ScalableImage.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
+import { options } from "./resources.ts";
 </script>
 
 <template>

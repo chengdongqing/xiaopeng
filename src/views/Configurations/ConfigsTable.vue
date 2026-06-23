@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import { formatAmount } from '@/utils/index.ts'
-import { ModelItemProps } from './index'
-import TableRow from './TableRow.vue'
+import { formatAmount } from "@/utils/index.ts";
+import type { ModelItemProps } from "./index";
+import TableRow from "./TableRow.vue";
 
 defineProps<{
-  models: ModelItemProps[]
-  hiddenSameValueRow: boolean
-}>()
+  models: ModelItemProps[];
+  hiddenSameValueRow: boolean;
+}>();
 </script>
 
 <template>
@@ -20,9 +20,7 @@ defineProps<{
       </tr>
       <tr class="price">
         <td>全国建议零售价</td>
-        <td v-for="item in models" :key="item.subModelName">
-          ¥{{ formatAmount(item.price) }}
-        </td>
+        <td v-for="item in models" :key="item.subModelName">¥{{ formatAmount(item.price) }}</td>
       </tr>
     </thead>
     <tbody>
@@ -71,7 +69,7 @@ defineProps<{
 
   :is(tr) {
     &::after {
-      content: '';
+      content: "";
       position: absolute;
       bottom: 0;
       left: 0;

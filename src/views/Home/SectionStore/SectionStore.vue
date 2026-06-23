@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import Button from '@/components/Button/Button.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
+import Button from "@/components/Button/Button.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
 </script>
 
 <template>
@@ -12,11 +12,7 @@ import TitleBar from '@/components/TitleBar/TitleBar.vue'
     />
 
     <div class="content-wrapper">
-      <TitleBar
-        title="小鹏门店"
-        subtitle="小鹏门店为您提供便捷、舒适的购车及售后体验"
-        color="#fff"
-      >
+      <TitleBar title="小鹏门店" subtitle="小鹏门店为您提供便捷、舒适的购车及售后体验" color="#fff">
         <RouterLink to="/stores" class="btn-wrapper">
           <Button color="#fff" arrow arrow-color="#fff">查看全国门店</Button>
         </RouterLink>

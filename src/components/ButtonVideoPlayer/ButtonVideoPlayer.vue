@@ -1,14 +1,14 @@
 <script setup lang="ts">
-import PlayIcon from '@/components/Icons/Play.vue'
-import { ref } from 'vue'
-import useVideoPlay from './useVideoPlay.ts'
+import PlayIcon from "@/components/Icons/Play.vue";
+import { ref } from "vue";
+import useVideoPlay from "./useVideoPlay.ts";
 
 defineProps<{
-  videoUrl: string
-}>()
+  videoUrl: string;
+}>();
 
-const videoRef = ref()
-const playVideo = useVideoPlay(videoRef)
+const videoRef = ref();
+const playVideo = useVideoPlay(videoRef);
 </script>
 
 <template>

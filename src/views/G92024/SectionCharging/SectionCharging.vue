@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import EnduranceBottomBar from '@/components/EnduranceBottomBar/EnduranceBottomBar.vue'
-import ImageCardsRow from '@/components/ImageCardsRow/ImageCardsRow.vue'
-import ShrinkableBanner from '@/components/ShrinkableBanner/ShrinkableBanner.vue'
-import { options } from './resources.ts'
+import EnduranceBottomBar from "@/components/EnduranceBottomBar/EnduranceBottomBar.vue";
+import ImageCardsRow from "@/components/ImageCardsRow/ImageCardsRow.vue";
+import ShrinkableBanner from "@/components/ShrinkableBanner/ShrinkableBanner.vue";
+import { options } from "./resources.ts";
 </script>
 
 <template>
@@ -20,21 +20,15 @@ import { options } from './resources.ts'
         {
           name: '最大充电功率',
           value: 755,
-          unit: 'km'
-        }
+          unit: 'km',
+        },
       ]"
       style="bottom: 85rem"
     />
     <ImageCardsRow
       :options="options"
       item-width="41.8rem"
-      style="
-        position: absolute;
-        bottom: 12rem;
-        left: 50%;
-        transform: translateX(-50%);
-        padding: 0;
-      "
+      style="position: absolute; bottom: 12rem; left: 50%; transform: translateX(-50%); padding: 0"
     />
   </div>
 </template>

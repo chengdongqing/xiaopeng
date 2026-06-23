@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import SlideSwiper from '@/components/SlideSwiper/SlideSwiper.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import { XNGPSlides } from './resources.ts'
+import SlideSwiper from "@/components/SlideSwiper/SlideSwiper.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import { XNGPSlides } from "./resources.ts";
 </script>
 
 <template>

@@ -1,10 +1,10 @@
 <script setup lang="ts">
 defineProps<{
   options: {
-    name: string
-    description: string
-  }[]
-}>()
+    name: string;
+    description: string;
+  }[];
+}>();
 </script>
 
 <template>

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import Grid from '@/components/Grid/Grid.vue'
-import ScalableImage from '@/components/ScalableImage/ScalableImage.vue'
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
-import contents from './contents.ts'
+import Grid from "@/components/Grid/Grid.vue";
+import ScalableImage from "@/components/ScalableImage/ScalableImage.vue";
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
+import contents from "./contents.ts";
 </script>
 
 <template>
@@ -20,16 +20,11 @@ import contents from './contents.ts'
     <div class="info">
       <p>版本： Andorid 4.33.0/iOS 4.33.0</p>
       <p>
-        <a
-          href="https://www.xiaopeng.com/help/privacy.html?currentContentId=4267"
-          target="_blank"
-        >
+        <a href="https://www.xiaopeng.com/help/privacy.html?currentContentId=4267" target="_blank">
           隐私政策
         </a>
         |
-        <a href="https://www.xiaopeng.com/content/3867.html" target="_blank">
-          权限说明
-        </a>
+        <a href="https://www.xiaopeng.com/content/3867.html" target="_blank"> 权限说明 </a>
         |
         <a
           href="https://dl.xiaopeng.com/xp-app/apk/gw32W/XP_MobileAPP_Android_gw32W.apk"

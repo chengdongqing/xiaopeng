@@ -1,16 +1,16 @@
 <script setup lang="ts">
 defineProps<{
   options: {
-    title: string
-    description: string
-  }[]
-  current: number
-  darkTheme?: boolean
-}>()
+    title: string;
+    description: string;
+  }[];
+  current: number;
+  darkTheme?: boolean;
+}>();
 
 const emit = defineEmits<{
-  change: [index: number]
-}>()
+  change: [index: number];
+}>();
 </script>
 
 <template>
@@ -78,7 +78,7 @@ const emit = defineEmits<{
       }
 
       &::after {
-        content: '';
+        content: "";
         position: absolute;
         bottom: 0;
         left: 0;

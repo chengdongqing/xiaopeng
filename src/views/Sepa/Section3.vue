@@ -1,36 +1,36 @@
 <script setup lang="ts">
-import TitleBar from '@/components/TitleBar/TitleBar.vue'
+import TitleBar from "@/components/TitleBar/TitleBar.vue";
 
 const categories = [
   {
-    name: 'SEDAN',
-    iconUrl: 'https://xps01.xiaopeng.com/www/public/img/sedan.1648199a.svg'
+    name: "SEDAN",
+    iconUrl: "https://xps01.xiaopeng.com/www/public/img/sedan.1648199a.svg",
   },
   {
-    name: 'COUPE',
-    iconUrl: 'https://xps01.xiaopeng.com/www/public/img/coupe.884abc92.svg'
+    name: "COUPE",
+    iconUrl: "https://xps01.xiaopeng.com/www/public/img/coupe.884abc92.svg",
   },
   {
-    name: 'HATCHBACK',
-    iconUrl: 'https://xps01.xiaopeng.com/www/public/img/hatchback.1a1bf83d.svg'
+    name: "HATCHBACK",
+    iconUrl: "https://xps01.xiaopeng.com/www/public/img/hatchback.1a1bf83d.svg",
   },
   {
-    name: 'WAGON',
-    iconUrl: 'https://xps01.xiaopeng.com/www/public/img/wagon.2ad5175d.svg'
+    name: "WAGON",
+    iconUrl: "https://xps01.xiaopeng.com/www/public/img/wagon.2ad5175d.svg",
   },
   {
-    name: 'SUV',
-    iconUrl: 'https://xps01.xiaopeng.com/www/public/img/suv.8c3cb756.svg'
+    name: "SUV",
+    iconUrl: "https://xps01.xiaopeng.com/www/public/img/suv.8c3cb756.svg",
   },
   {
-    name: 'MPV',
-    iconUrl: 'https://xps01.xiaopeng.com/www/public/img/mpv.a2a7cccd.svg'
+    name: "MPV",
+    iconUrl: "https://xps01.xiaopeng.com/www/public/img/mpv.a2a7cccd.svg",
   },
   {
-    name: 'PICKUP TRUCK',
-    iconUrl: 'https://xps01.xiaopeng.com/www/public/img/truck.a31ed561.svg'
-  }
-]
+    name: "PICKUP TRUCK",
+    iconUrl: "https://xps01.xiaopeng.com/www/public/img/truck.a31ed561.svg",
+  },
+];
 </script>
 
 <template>
