@@ -1,36 +1,37 @@
 import {
-  A as e,
-  C as t,
-  F as n,
-  I as r,
-  N as i,
-  R as a,
+  C as e,
+  F as t,
+  L as n,
+  M as r,
+  R as i,
+  S as a,
   _ as o,
-  f as s,
-  h as c,
-  p as l,
-  t as u,
-  u as d,
-  v as f,
-  w as p,
-  x as m,
-  y as h,
-  z as g,
-} from "./index-GtOZaCMe.js";
-import { r as _ } from "./utils-DBq9pQq8.js";
-import { t as v } from "./X-B1GC0tBA.js";
-import { n as y, t as b } from "./CarFooter-CmQ40H3U.js";
-import { a as x, i as S, o as C } from "./ReserveForm-CHZbEOeQ.js";
-import { t as w } from "./WaterfallFlow-H6VQ_524.js";
-var T = { class: `content-wrapper` },
-  E = u(
-    h({
+  b as s,
+  c,
+  d as l,
+  g as u,
+  h as d,
+  i as f,
+  k as p,
+  p as m,
+  t as h,
+  u as g,
+  x as _,
+} from "./index-BF8tOhzB.js";
+import { t as v } from "./X-D76mCono.js";
+import { n as y, t as b } from "./CarFooter-MU35aq6j.js";
+import { a as x, i as S, o as C } from "./ReserveForm-DJ8u5dX0.js";
+import { r as w } from "./utils-DBq9pQq8.js";
+import { t as T } from "./WaterfallFlow-B1BBPRxV.js";
+var E = { class: `content-wrapper` },
+  D = h(
+    o({
       __name: `Section1`,
       setup(e) {
-        return (e, n) => (
-          t(),
-          c(`div`, null, [
-            (n[2] ||= s(
+        return (e, t) => (
+          a(),
+          m(`div`, null, [
+            (t[2] ||= g(
               `img`,
               {
                 src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/sepa/p1.jpg`,
@@ -40,23 +41,23 @@ var T = { class: `content-wrapper` },
               null,
               -1,
             )),
-            s(`div`, T, [
-              s(`div`, null, [
-                f(v, { class: `x` }),
-                (n[0] ||= s(
+            g(`div`, E, [
+              g(`div`, null, [
+                u(v, { class: `x` }),
+                (t[0] ||= g(
                   `div`,
                   { class: `title` },
-                  [s(`span`, { class: `en` }, `SEPA2.0`), o(`「扶摇」全域智能进化架构`)],
+                  [g(`span`, { class: `en` }, `SEPA2.0`), d(`「扶摇」全域智能进化架构`)],
                   -1,
                 )),
               ]),
-              (n[1] ||= s(
+              (t[1] ||= g(
                 `div`,
                 { class: `subtitle` },
                 [
-                  o(` 重新定义高端智能电动汽车标准`),
-                  s(`br`),
-                  o(` 为用户带来更安全、舒适、节能、极致的驾乘体验 `),
+                  d(` 重新定义高端智能电动汽车标准`),
+                  g(`br`),
+                  d(` 为用户带来更安全、舒适、节能、极致的驾乘体验 `),
                 ],
                 -1,
               )),
@@ -67,11 +68,11 @@ var T = { class: `content-wrapper` },
     }),
     [[`__scopeId`, `data-v-5acf7786`]],
   ),
-  D = h({
+  O = o({
     __name: `Section10`,
-    setup(n) {
-      return (n, r) => (
-        t(),
+    setup(e) {
+      return (e, t) => (
+        a(),
         l(
           b,
           {
@@ -81,22 +82,22 @@ var T = { class: `content-wrapper` },
             "over-height": !1,
           },
           {
-            remarks: e(() => [
-              ...(r[0] ||= [
-                s(
+            remarks: p(() => [
+              ...(t[0] ||= [
+                g(
                   `p`,
                   null,
                   ` *如无特殊说明，以上页面显示数据均来源于小鹏实验室，仅供参考，实际表现因各车型具体配置、车辆状况等因素有所差异，以实际使用为准。 `,
                   -1,
                 ),
-                s(
+                g(
                   `p`,
                   null,
                   ` *以上页面仅作功能展示，具体车型配置请留意小鹏汽车官方和销售门店，以最终实际交付车辆的情况为准。 `,
                   -1,
                 ),
-                s(`p`, null, `*页面显示“唯一”统计截止至2023年4月16日。`, -1),
-                s(
+                g(`p`, null, `*页面显示“唯一”统计截止至2023年4月16日。`, -1),
+                g(
                   `p`,
                   null,
                   ` 1.数据来源于小鹏实验室，为搭载4C电芯特定车型使用小鹏S4超快充桩实验得出的CLTC表显续航里程，实际表现可能有所差异。 `,
@@ -110,11 +111,11 @@ var T = { class: `content-wrapper` },
       );
     },
   }),
-  O = h({
+  k = o({
     __name: `Section2`,
     setup(e) {
-      return (e, n) => (
-        t(),
+      return (e, t) => (
+        a(),
         l(S, {
           title: `无人驾驶来临前，高端智能电车的终极技术架构`,
           src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/sepa/p2.jpg`,
@@ -124,14 +125,14 @@ var T = { class: `content-wrapper` },
       );
     },
   }),
-  k = { style: { "padding-bottom": `12rem` } },
-  A = { class: `categories` },
-  j = [`src`],
-  M = { class: `name` },
-  N = u(
-    h({
+  A = { style: { "padding-bottom": `12rem` } },
+  j = { class: `categories` },
+  M = [`src`],
+  N = { class: `name` },
+  P = h(
+    o({
       __name: `Section3`,
-      setup(e) {
+      setup(t) {
         let n = [
           {
             name: `SEDAN`,
@@ -156,22 +157,22 @@ var T = { class: `content-wrapper` },
             iconUrl: `https://xps01.xiaopeng.com/www/public/img/truck.a31ed561.svg`,
           },
         ];
-        return (e, r) => (
-          t(),
-          c(`div`, k, [
-            f(C, {
+        return (t, r) => (
+          a(),
+          m(`div`, A, [
+            u(C, {
               title: `兼容全类型产品，高端智能出行体验将是「标配」`,
               subtitle: `兼容轴距1,800~3,200mm，可拓展三厢轿车、两厢车、运动轿跑等全车身造型种类产品`,
             }),
-            s(`div`, A, [
-              (t(),
-              c(
-                d,
+            g(`div`, j, [
+              (a(),
+              m(
+                c,
                 null,
-                p(n, (e) =>
-                  s(`div`, { class: `category-item`, key: e.name }, [
-                    s(`img`, { src: e.iconUrl, alt: ``, class: `icon` }, null, 8, j),
-                    s(`div`, M, g(e.name), 1),
+                e(n, (e) =>
+                  g(`div`, { class: `category-item`, key: e.name }, [
+                    g(`img`, { src: e.iconUrl, alt: ``, class: `icon` }, null, 8, M),
+                    g(`div`, N, i(e.name), 1),
                   ]),
                 ),
                 64,
@@ -183,11 +184,11 @@ var T = { class: `content-wrapper` },
     }),
     [[`__scopeId`, `data-v-7392b4b1`]],
   ),
-  P = h({
+  F = o({
     __name: `Section4`,
     setup(e) {
-      return (e, n) => (
-        t(),
+      return (e, t) => (
+        a(),
         l(S, {
           title: `充电更快，续航更真`,
           subtitle: `标配全域800V高压SiC碳化硅平台`,
@@ -196,62 +197,75 @@ var T = { class: `content-wrapper` },
       );
     },
   }),
-  F = { class: `titles-container` },
-  I = u(
-    h({
+  I = { class: `titles-container` },
+  L = 1e3,
+  R = h(
+    o({
       __name: `CardSwiperWithTitleBar`,
       props: { titles: {}, options: {} },
-      setup(e) {
-        let n = i(0),
-          a = i(0);
-        function o(e) {
-          ((n.value = e),
-            setTimeout(() => {
-              a.value = e;
-            }, 500));
+      setup(n) {
+        f((e) => ({ v500f2030: i }));
+        let i = `${L}ms`,
+          o = r(0),
+          s = r(null);
+        function d(e) {
+          e !== o.value && ((s.value = o.value), (o.value = e));
         }
-        return (i, u) => (
-          t(),
-          c(`div`, null, [
-            s(`div`, F, [
-              (t(!0),
-              c(
-                d,
+        return (r, i) => (
+          a(),
+          m(`div`, null, [
+            g(`div`, I, [
+              (a(!0),
+              m(
+                c,
                 null,
-                p(
-                  e.titles,
-                  (e, i) => (
-                    t(),
+                e(
+                  n.titles,
+                  (e, n) => (
+                    a(),
                     l(
                       C,
                       {
                         key: e.title,
                         title: e.title,
                         subtitle: e.subtitle,
-                        class: r([`title-item`, { visible: i === n.value, last: i === a.value }]),
+                        class: t([`title-item`, { visible: n === o.value, last: n === s.value }]),
+                        "aria-hidden": n !== o.value,
+                        onTransitionend: (e) =>
+                          (function (e, t) {
+                            e.target === e.currentTarget &&
+                              e.propertyName === `opacity` &&
+                              s.value === t &&
+                              o.value !== t &&
+                              (s.value = null);
+                          })(e, n),
                       },
                       null,
                       8,
-                      [`title`, `subtitle`, `class`],
+                      [`title`, `subtitle`, `class`, `aria-hidden`, `onTransitionend`],
                     )
                   ),
                 ),
                 128,
               )),
             ]),
-            f(y, { options: e.options, onChange: o, style: { "padding-top": `0` } }, null, 8, [
-              `options`,
-            ]),
+            u(
+              y,
+              { options: n.options, duration: L, onChange: d, style: { "padding-top": `0` } },
+              null,
+              8,
+              [`options`],
+            ),
           ])
         );
       },
     }),
-    [[`__scopeId`, `data-v-38846375`]],
+    [[`__scopeId`, `data-v-f8be7410`]],
   ),
-  L = h({
+  z = o({
     __name: `Section5`,
     setup(e) {
-      let n = [
+      let t = [
           {
             title: `充电<span class="en">5min</span>，最大续航<span class="en">200km+</span><sup>1</sup>`,
             subtitle: `全域800V高压，标配3C电芯兼容4C电芯`,
@@ -260,7 +274,7 @@ var T = { class: `content-wrapper` },
           { title: `给用户更多静谧空间`, subtitle: `全新800V XPower电驱` },
           { title: `无惧冷暖，全温域高效保障续航及充电能力`, subtitle: `X-HP智能热管理系统` },
         ],
-        r = [
+        n = [
           {
             description: `相较400V平台充电功率最大可提升80%`,
             pictureUrl: `https://s.xiaopeng.com/xp-fe/mainsite/2023/sepa/p5-1.jpg`,
@@ -282,99 +296,168 @@ var T = { class: `content-wrapper` },
             ],
           },
         ];
-      return (e, i) => (t(), l(I, { options: r, titles: n }));
+      return (e, r) => (a(), l(R, { options: n, titles: t }));
     },
   }),
-  R = u(
-    h({
+  B = [`data-target-frame`, `data-frame`],
+  V = { class: `scene` },
+  H = 47,
+  U = h(
+    o({
       __name: `Section6`,
       setup(e) {
-        let r = i(),
-          o,
-          l,
-          u = [],
-          d = 0;
-        m(async () => {
-          let e = [];
-          for (let t = 0; t <= 47; t++)
-            e.push(
-              new Promise((e, n) => {
-                let r = new Image();
-                ((r.src = `https://s.xiaopeng.com/xp-fe/mainsite/2023/sepa/sequence/fuyao_000${_(t)}.jpg`),
-                  (r.onload = () => {
-                    e(r);
-                  }),
-                  (r.onerror = () => {
-                    n();
-                  }));
-              }),
-            );
-          ((u = await Promise.all(e)),
-            (o = r.value),
-            (l = o.getContext(`2d`)),
-            l.drawImage(u[d], 0, 0));
-        });
-        function f(e) {
-          if (!o || !l || u.length < 48) return;
-          let t = e.deltaY > 0;
-          ((t && d < 47) || (!t && d > 0)) &&
-            (e.preventDefault(),
-            t ? d++ : d--,
-            l.clearRect(0, 0, o.width, o.height),
-            l.drawImage(u[d], 0, 0));
+        let i = r(),
+          o = r(),
+          c = r(),
+          l = r(70),
+          u = r(0),
+          d = r(0),
+          f = r(-1),
+          p = r(!1),
+          h = new Map(),
+          v = new Set(),
+          y = null,
+          b = 0,
+          S = !1,
+          C;
+        function T() {
+          if (!y || !c.value || !h.size) return;
+          let e = d.value,
+            t = -1;
+          for (let n of h.keys()) (t < 0 || Math.abs(n - e) < Math.abs(t - e)) && (t = n);
+          if (t === f.value) return;
+          let n = h.get(t),
+            r = c.value;
+          (y.drawImage(n, 0, 0, r.width, r.height), (f.value = t));
         }
-        let p = i(),
-          h = x(p);
-        return (e, i) => (
-          t(),
-          c(
-            `div`,
-            { class: `container`, ref_key: `containerRef`, ref: p },
-            [
-              s(
-                `div`,
-                { style: a({ width: `${n(h)}%`, height: `${n(h)}%` }) },
-                [
-                  s(
-                    `div`,
-                    {
-                      class: `title`,
-                      style: a({
-                        transform: `translate3d(0, ${100 - n(h)}px, 0)`,
-                        opacity: n(h) / 100,
-                      }),
-                    },
-                    ` 小鹏智能的速度与加速度，遥遥领先 `,
-                    4,
-                  ),
-                  s(
-                    `canvas`,
-                    {
-                      ref_key: `canvasRef`,
-                      ref: r,
-                      class: `canvas`,
-                      width: `1920`,
-                      height: `1080`,
-                      onWheel: f,
-                    },
-                    null,
-                    544,
-                  ),
-                ],
-                4,
-              ),
-            ],
-            512,
+        function E() {
+          if (((b = 0), S || !i.value || !o.value)) return;
+          let e = i.value.getBoundingClientRect(),
+            t = o.value.clientHeight;
+          if (!t) return;
+          let n = (e) => Math.min(1, Math.max(0, e));
+          ((l.value = p.value ? 100 : x(e.top, t, t)), (u.value = (100 - l.value) * (t / 200 + 1)));
+          let r = Math.max(1, e.height - t),
+            a = p.value ? 0 : n(-e.top / r);
+          ((d.value = Math.round(a * H)), T());
+        }
+        function D() {
+          !S && !b && (b = requestAnimationFrame(E));
+        }
+        function O(e) {
+          return new Promise((t) => {
+            let n = new Image();
+            v.add(n);
+            let r = () => {
+              (v.delete(n), (n.onload = n.onerror = null), t());
+            };
+            ((n.onload = () => {
+              (S || (h.set(e, n), D()), r());
+            }),
+              (n.onerror = r),
+              (n.src = `https://s.xiaopeng.com/xp-fe/mainsite/2023/sepa/sequence/fuyao_000${w(e)}.jpg`));
+          });
+        }
+        async function k() {
+          O(0);
+          let e = new Set(Array.from({ length: H }, (e, t) => t + 1));
+          await Promise.all(
+            Array.from({ length: 6 }, async () => {
+              for (; !S && e.size;) {
+                let t = d.value,
+                  n = -1;
+                for (let r of e) (n < 0 || Math.abs(r - t) < Math.abs(n - t)) && (n = r);
+                (e.delete(n), await O(n));
+              }
+            }),
+          );
+        }
+        function A() {
+          ((p.value = C?.matches ?? !1), D());
+        }
+        return (
+          s(() => {
+            ((y = c.value?.getContext(`2d`) ?? null),
+              (C = window.matchMedia(`(prefers-reduced-motion: reduce)`)),
+              A(),
+              C.addEventListener(`change`, A),
+              window.addEventListener(`scroll`, D, { passive: !0 }),
+              window.addEventListener(`resize`, D),
+              D(),
+              k());
+          }),
+          _(() => {
+            ((S = !0),
+              window.removeEventListener(`scroll`, D),
+              window.removeEventListener(`resize`, D),
+              C?.removeEventListener(`change`, A),
+              cancelAnimationFrame(b));
+            for (let e of v) ((e.onload = e.onerror = null), e.removeAttribute(`src`));
+            (v.clear(), h.clear(), (y = null));
+          }),
+          (e, r) => (
+            a(),
+            m(
+              `section`,
+              {
+                class: t([`container`, { "reduced-motion": p.value }]),
+                ref_key: `containerRef`,
+                ref: i,
+                "aria-labelledby": `sepa-speed-title`,
+                "data-target-frame": d.value,
+                "data-frame": f.value,
+              },
+              [
+                g(
+                  `div`,
+                  { ref_key: `stageRef`, ref: o, class: `stage` },
+                  [
+                    g(`div`, V, [
+                      g(
+                        `h2`,
+                        {
+                          id: `sepa-speed-title`,
+                          class: `title`,
+                          style: n({
+                            transform: `translate3d(0, ${u.value}px, 0)`,
+                            opacity: l.value / 100,
+                          }),
+                        },
+                        ` 小鹏智能的速度与加速度，遥遥领先 `,
+                        4,
+                      ),
+                      g(
+                        `canvas`,
+                        {
+                          ref_key: `canvasRef`,
+                          ref: c,
+                          class: `canvas`,
+                          width: `1920`,
+                          height: `1080`,
+                          "aria-hidden": `true`,
+                          style: n({ transform: `scale(${l.value / 100})` }),
+                        },
+                        null,
+                        4,
+                      ),
+                    ]),
+                  ],
+                  512,
+                ),
+              ],
+              10,
+              B,
+            )
           )
         );
       },
     }),
-    [[`__scopeId`, `data-v-51f1039d`]],
+    [[`__scopeId`, `data-v-7d4f84a5`]],
   ),
-  z = h({
+  W = o({
     __name: `Section7`,
     setup(e) {
-      let n = [
+      let t = [
         {
           note: `X-EEA电子电气架构`,
           title: `智能体验全速提升`,
@@ -421,14 +504,14 @@ var T = { class: `content-wrapper` },
           ],
         },
       ];
-      return (e, r) => (t(), l(w, { options: n }));
+      return (e, n) => (a(), l(T, { options: t }));
     },
   }),
-  B = h({
+  G = o({
     __name: `Section8`,
     setup(e) {
-      return (e, n) => (
-        t(),
+      return (e, t) => (
+        a(),
         l(S, {
           title: `全面提升的驾乘体验`,
           subtitle: `更安全、更舒适、更节能、更极致`,
@@ -437,10 +520,10 @@ var T = { class: `content-wrapper` },
       );
     },
   }),
-  V = h({
+  K = o({
     __name: `Section9`,
     setup(e) {
-      let n = [
+      let t = [
           {
             title: `前后一体式铝压铸技术`,
             subtitle: `国内首个且唯一量产技术，车身集成度更高、更稳定，大幅提升操控体验`,
@@ -451,7 +534,7 @@ var T = { class: `content-wrapper` },
           },
           { title: `领先的机械素质，优秀的驾控性能`, subtitle: `兼容多种悬架系统` },
         ],
-        r = [
+        n = [
           {
             pictureUrl: `https://s.xiaopeng.com/xp-fe/mainsite/2023/sepa/p9-1.jpg`,
             dataItems: [
@@ -474,16 +557,16 @@ var T = { class: `content-wrapper` },
           },
           { pictureUrl: `https://s.xiaopeng.com/xp-fe/mainsite/2023/sepa/p9-3.jpg` },
         ];
-      return (e, i) => (t(), l(I, { options: r, titles: n }));
+      return (e, r) => (a(), l(R, { options: n, titles: t }));
     },
   }),
-  H = h({
+  q = o({
     __name: `Sepa`,
     setup(e) {
-      return (e, n) => (
-        t(),
-        c(d, null, [f(E), f(O), f(N), f(P), f(L), f(R), f(z), f(B), f(V), f(D)], 64)
+      return (e, t) => (
+        a(),
+        m(c, null, [u(D), u(k), u(P), u(F), u(z), u(U), u(W), u(G), u(K), u(O)], 64)
       );
     },
   });
-export { H as default };
+export { q as default };

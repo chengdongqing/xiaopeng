@@ -1,19 +1,19 @@
-.main[data-v-d63bc158] {
+.main[data-v-cf362890] {
   width: 120rem;
   margin: auto;
 }
-.main .car-icon[data-v-d63bc158] {
+.main .car-icon[data-v-cf362890] {
   z-index: -1;
   height: 28rem;
   position: absolute;
   top: 2rem;
   left: 8rem;
 }
-.main .car-picture[data-v-d63bc158] {
+.main .car-picture[data-v-cf362890] {
   width: 120rem;
   height: 56rem;
 }
-.main .mouse-icon[data-v-d63bc158] {
+.main .mouse-icon[data-v-cf362890] {
   opacity: 0;
   z-index: 1;
   width: 0;
@@ -25,11 +25,11 @@
   top: 0;
   left: 0;
 }
-.main .mouse-icon.active[data-v-d63bc158] {
+.main .mouse-icon.active[data-v-cf362890] {
   opacity: 0.8;
   width: 7.2rem;
 }
-.main .mouse-icon[data-v-d63bc158]:hover {
+.main .mouse-icon[data-v-cf362890]:hover {
   cursor: none;
 }
 .container[data-v-e6664461] {

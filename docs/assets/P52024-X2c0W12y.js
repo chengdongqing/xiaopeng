@@ -1,83 +1,83 @@
 import {
-  A as e,
-  C as t,
-  F as n,
-  _ as r,
-  f as i,
-  h as a,
-  p as o,
-  t as s,
-  u as c,
-  v as l,
-  w as u,
-  y as d,
-  z as f,
-} from "./index-GtOZaCMe.js";
-import { t as p } from "./Button-CtEyQpox.js";
-import { t as m } from "./CarBanner-DX4vaFpQ.js";
-import { n as h, t as g } from "./CarFooter-CmQ40H3U.js";
-import { i as _, o as v } from "./ReserveForm-CHZbEOeQ.js";
-import { a as y, i as b, n as x, r as S, t as C } from "./TabsSwiper-Dqr4qKcf.js";
-import { t as w } from "./NameDescriptionGroup-BCB6yLM2.js";
-import { t as T } from "./WaterfallFlow-H6VQ_524.js";
-import { t as E } from "./ImageCardsRow-DQxOBaMs.js";
-var D = d({
+  C as e,
+  P as t,
+  R as n,
+  S as r,
+  _ as i,
+  c as a,
+  d as o,
+  g as s,
+  h as c,
+  k as l,
+  p as u,
+  t as d,
+  u as f,
+} from "./index-BF8tOhzB.js";
+import { t as p } from "./Button-B5xzKzdJ.js";
+import { t as m } from "./CarBanner-Db0hyl8O.js";
+import { n as h, t as g } from "./CarFooter-MU35aq6j.js";
+import { a as _, i as v, n as y, r as b, t as x } from "./TabsSwiper-BHrQCinu.js";
+import { t as S } from "./ImageCardsRow-B7e6uKj5.js";
+import { t as C } from "./NameDescriptionGroup-ENYhpuYW.js";
+import { i as w, o as T } from "./ReserveForm-DJ8u5dX0.js";
+import { t as E } from "./WaterfallFlow-B1BBPRxV.js";
+var D = i({
     __name: `SectionFooter`,
-    setup(n) {
-      return (n, a) => (
-        t(),
+    setup(e) {
+      return (e, t) => (
+        r(),
         o(
           g,
           { "car-id": `p5` },
           {
-            remarks: e(() => [
-              ...(a[0] ||= [
-                i(
+            remarks: l(() => [
+              ...(t[0] ||= [
+                f(
                   `p`,
                   null,
                   ` *画面渲染创意，仅做展示功能使用，并不代表交付车辆所搭载的UI和具体功能的标准。详情请后续留意小鹏汽车官方和销售门店，以最终实际交付车辆的情况为准。 `,
                   -1,
                 ),
-                i(
+                f(
                   `p`,
                   null,
                   `*画面提及功能配置并非全系标配，部分功能需整车进行OTA获得，具体信息参看官方产品配置表。`,
                   -1,
                 ),
-                i(
+                f(
                   `p`,
                   null,
                   ` *请遵守交通法规，谨慎驾驶，XPILOT智能辅助驾驶、XNGP智能辅助驾驶仅为辅助驾驶系统，请实时观察路面情况，避免危险情况发生。 `,
                   -1,
                 ),
-                i(`p`, null, `*除特别标注外，性能参数值均在标准配置状态下测试得出。`, -1),
-                i(
+                f(`p`, null, `*除特别标注外，性能参数值均在标准配置状态下测试得出。`, -1),
+                f(
                   `p`,
                   null,
                   `1、数据来源于小鹏实验室，系部分车型特定条件实验数据，实际使用可能有所差异。`,
                   -1,
                 ),
-                i(
+                f(
                   `p`,
                   null,
                   `2、画面提及功能及感应元件并非全系标配，具体信息参看官方产品配置表。`,
                   -1,
                 ),
-                i(
+                f(
                   `p`,
                   null,
                   ` 3、充电时间数据来源于小鹏实验室，系部分车型特定条件下直流快充时间，实际效果因车辆配置 / 状态、适配充电产品以及使用环境等因素有所差异。 `,
                   -1,
                 ),
-                i(
+                f(
                   `p`,
                   null,
                   [
-                    r(
+                    c(
                       ` 4、均由2024款小鹏P5的前序车型小鹏P5获得，资料来源：J.D.POWER 2023中国新能源汽车新车质量研究`,
                     ),
-                    i(`sup`, null, `SM`),
-                    r(`（NEV-IQS）、C-AHI中国汽车健康指数2022年评级结果。 `),
+                    f(`sup`, null, `SM`),
+                    c(`（NEV-IQS）、C-AHI中国汽车健康指数2022年评级结果。 `),
                   ],
                   -1,
                 ),
@@ -133,29 +133,29 @@ var D = d({
   k = { class: `container` },
   A = { class: `title` },
   j = { class: `children` },
-  M = s(
-    d({
+  M = d(
+    i({
       __name: `SectionSecurityConfigurations`,
-      setup(e) {
-        return (e, r) => (
-          t(),
-          a(`div`, k, [
-            (t(!0),
-            a(
-              c,
+      setup(i) {
+        return (i, o) => (
+          r(),
+          u(`div`, k, [
+            (r(!0),
+            u(
+              a,
               null,
-              u(
-                n(O),
-                (e) => (
-                  t(),
-                  a(`div`, { key: e.title }, [
-                    i(`div`, A, f(e.title), 1),
-                    i(`div`, j, [
-                      (t(!0),
-                      a(
-                        c,
+              e(
+                t(O),
+                (t) => (
+                  r(),
+                  u(`div`, { key: t.title }, [
+                    f(`div`, A, n(t.title), 1),
+                    f(`div`, j, [
+                      (r(!0),
+                      u(
+                        a,
                         null,
-                        u(e.children, (e) => (t(), a(`div`, { class: `item`, key: e }, f(e), 1))),
+                        e(t.children, (e) => (r(), u(`div`, { class: `item`, key: e }, n(e), 1))),
                         128,
                       )),
                     ]),
@@ -295,28 +295,28 @@ var D = d({
   },
   U = { style: { "padding-bottom": `12rem`, "text-align": `center` } },
   W = { style: { "background-color": `var(--color-background)` } },
-  G = d({
+  G = i({
     __name: `P52024`,
-    setup(o) {
-      return (o, s) => (
-        t(),
-        a(
-          c,
+    setup(e) {
+      return (e, n) => (
+        r(),
+        u(
+          a,
           null,
           [
-            l(b, { id: `p52024`, name: `2024款P5`, price: `156900` }),
-            l(m, {
+            s(v, { id: `p52024`, name: `2024款P5`, price: `156900` }),
+            s(m, {
               id: `p52024`,
               title: `<span class='en'>2024</span>款小鹏<span class='en'>P5</span>`,
               subtitle: `「真智享」越级轿车`,
               src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p1.jpg`,
             }),
-            l(_, {
+            s(w, {
               title: `全新造型`,
               subtitle: `这一刻，活力尽现`,
               src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p2.jpg`,
             }),
-            l(E, {
+            s(S, {
               options: [
                 {
                   title: `AERO FACE流线悦动前脸造型`,
@@ -330,34 +330,34 @@ var D = d({
                 },
               ],
             }),
-            l(
-              y,
+            s(
+              _,
               {
                 id: `p52024`,
                 title: `焕新配色，为生活注入灵动色彩`,
                 subtitle: `新月银/星际绿搭配黑双色车身，灵感来自宇宙星系，充满好奇与向往`,
                 "name-icon-url": `https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/color/p5-logo.svg`,
                 name: `P5`,
-                options: n(N),
+                options: t(N),
                 style: { "background-color": `var(--color-background)` },
               },
               null,
               8,
               [`options`],
             ),
-            l(_, {
+            s(w, {
               title: `星轨环抱式座舱`,
               src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p5.jpg`,
               static: ``,
             }),
-            l(h, { options: n(P) }, null, 8, [`options`]),
-            i(`div`, null, [
-              l(_, {
+            s(h, { options: t(P) }, null, 8, [`options`]),
+            f(`div`, null, [
+              s(w, {
                 title: `越级空间`,
                 subtitle: `这一刻，舒享宽阔`,
                 src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p7.jpg`,
               }),
-              l(w, {
+              s(C, {
                 options: [
                   { name: `4860mm`, description: `超长车身` },
                   { name: `2768mm`, description: `长轴距` },
@@ -371,28 +371,28 @@ var D = d({
                 },
               }),
             ]),
-            l(S, { options: n(F) }, null, 8, [`options`]),
-            l(C, { options: n(I) }, null, 8, [`options`]),
-            i(`div`, null, [
-              l(_, {
+            s(b, { options: t(F) }, null, 8, [`options`]),
+            s(x, { options: t(I) }, null, 8, [`options`]),
+            f(`div`, null, [
+              s(w, {
                 title: `超强智能`,
                 subtitle: `这一刻，自在随心`,
                 src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p10.jpg`,
               }),
-              i(`div`, z, [
-                l(
+              f(`div`, z, [
+                s(
                   p,
                   { color: `#fff`, arrow: ``, "arrow-color": `#fff` },
-                  { default: e(() => [...(s[0] ||= [r(`预约试驾`, -1)])]), _: 1 },
+                  { default: l(() => [...(n[0] ||= [c(`预约试驾`, -1)])]), _: 1 },
                 ),
               ]),
             ]),
-            i(`div`, B, [
-              l(v, {
+            f(`div`, B, [
+              s(T, {
                 title: `360°视界，环境精准感知<sup>2</sup>`,
                 subtitle: `毫米波雷达×5｜感知摄像头×12｜超声波雷达×12｜车内摄像头×1｜Xavier芯片 算力30TOPS`,
               }),
-              (s[1] ||= i(
+              (n[1] ||= f(
                 `img`,
                 {
                   alt: ``,
@@ -403,8 +403,8 @@ var D = d({
                 -1,
               )),
             ]),
-            i(`div`, null, [
-              l(v, {
+            f(`div`, null, [
+              s(T, {
                 title: `多场景智能辅助驾驶`,
                 color: `#fff`,
                 style: {
@@ -416,9 +416,9 @@ var D = d({
                   padding: `0`,
                 },
               }),
-              l(C, { options: n(L) }, null, 8, [`options`]),
+              s(x, { options: t(L) }, null, 8, [`options`]),
             ]),
-            l(E, {
+            s(S, {
               options: [
                 {
                   title: `SR环境模拟显示`,
@@ -432,17 +432,17 @@ var D = d({
                 },
               ],
             }),
-            i(`div`, V, [
-              l(v, { title: `智能泊车，让泊车更轻松` }),
-              l(h, { options: n(R), style: { "padding-top": `0` } }, null, 8, [`options`]),
+            f(`div`, V, [
+              s(T, { title: `智能泊车，让泊车更轻松` }),
+              s(h, { options: t(R), style: { "padding-top": `0` } }, null, 8, [`options`]),
             ]),
-            i(`div`, null, [
-              l(v, {
+            f(`div`, null, [
+              s(T, {
                 title: `Xmart OS 3.6.0`,
                 subtitle: `智能化带来越级用车体验`,
                 style: { "padding-bottom": `0` },
               }),
-              l(E, {
+              s(S, {
                 options: [
                   {
                     title: `高通骁龙SA8155P旗舰级数字座舱平台`,
@@ -458,26 +458,26 @@ var D = d({
                 style: { "padding-top": `6.4rem`, "padding-bottom": `14.4rem` },
               }),
             ]),
-            l(_, {
+            s(w, {
               src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p16-1.jpg`,
               "video-url": `https://vd.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p16-1.mp4`,
               static: ``,
             }),
-            i(`div`, null, [
-              l(_, {
+            f(`div`, null, [
+              s(w, {
                 title: `全程护航`,
                 subtitle: `这一刻 安心出发`,
                 src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p17-1.jpg`,
               }),
-              i(`div`, H, [
-                l(
+              f(`div`, H, [
+                s(
                   p,
                   { color: `#fff`, arrow: ``, "arrow-color": `#fff` },
-                  { default: e(() => [...(s[2] ||= [r(`预约试驾`, -1)])]), _: 1 },
+                  { default: l(() => [...(n[2] ||= [c(`预约试驾`, -1)])]), _: 1 },
                 ),
               ]),
             ]),
-            l(T, {
+            s(E, {
               options: [
                 {
                   title: `智能热管理系统（含集成热泵）<sup>1</sup>`,
@@ -487,21 +487,21 @@ var D = d({
               ],
               style: { padding: `6rem 0` },
             }),
-            i(`div`, null, [
-              l(_, {
+            f(`div`, null, [
+              s(w, {
                 title: `超充能力<sup>3</sup>`,
                 subtitle: `30%-80%充电时间最快30分钟，5%-80%充电时间最快43分钟`,
                 src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/p52024/v2/k7zhyd353nB2/p19.jpg`,
                 static: ``,
               }),
-              l(x, { id: `p52024`, name: `2024款P5` }),
+              s(y, { id: `p52024`, name: `2024款P5` }),
             ]),
-            i(`div`, U, [
-              l(v, {
+            f(`div`, U, [
+              s(T, {
                 title: `整车OTA升级`,
                 subtitle: `支持全生命周期整车OTA，带来持续焕新的进化体验`,
               }),
-              (s[3] ||= i(
+              (n[3] ||= f(
                 `img`,
                 {
                   alt: ``,
@@ -512,9 +512,9 @@ var D = d({
                 -1,
               )),
             ]),
-            i(`div`, W, [
-              l(v, { title: `为你的安全，全力以赴` }),
-              l(S, {
+            f(`div`, W, [
+              s(T, { title: `为你的安全，全力以赴` }),
+              s(b, {
                 options: [
                   {
                     title: `主被动安全`,
@@ -530,7 +530,7 @@ var D = d({
                 style: { "padding-top": `0` },
               }),
             ]),
-            l(E, {
+            s(S, {
               options: [
                 {
                   title: `JD POWER 2023`,
@@ -544,8 +544,8 @@ var D = d({
                 },
               ],
             }),
-            l(M),
-            l(D),
+            s(M),
+            s(D),
           ],
           64,
         )

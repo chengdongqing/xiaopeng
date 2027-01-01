@@ -26,16 +26,16 @@
   font-size: 1.6rem;
   font-weight: 200;
 }
-.card-swiper[data-v-d4cce852] {
+.card-swiper[data-v-b760a64e] {
   padding: 12rem 0;
 }
-.card-swiper :is(img[data-v-d4cce852]),
-.card-swiper :is(video[data-v-d4cce852]) {
+.card-swiper :is(img[data-v-b760a64e]),
+.card-swiper :is(video[data-v-b760a64e]) {
   object-fit: cover;
   width: 100%;
   height: 100%;
 }
-.card-swiper .content-wrapper[data-v-d4cce852] {
+.card-swiper .content-wrapper[data-v-b760a64e] {
   text-align: center;
   color: #fff;
   position: absolute;
@@ -43,14 +43,14 @@
   left: 0;
   right: 0;
 }
-.card-swiper .content-wrapper .title[data-v-d4cce852] {
+.card-swiper .content-wrapper .title[data-v-b760a64e] {
   white-space: pre-wrap;
   letter-spacing: 0.6rem;
   font-size: 1.8rem;
   font-weight: 200;
   line-height: 2.5rem;
 }
-.card-swiper .content-wrapper .description[data-v-d4cce852] {
+.card-swiper .content-wrapper .description[data-v-b760a64e] {
   color: #fff;
   white-space: pre-wrap;
   margin-top: 0.8rem;
@@ -59,11 +59,11 @@
   line-height: 2.6rem;
   left: 0.2rem;
 }
-.card-swiper .content-wrapper .descriptions[data-v-d4cce852] {
+.card-swiper .content-wrapper .descriptions[data-v-b760a64e] {
   align-items: center;
   display: flex;
 }
-.card-swiper .content-wrapper .descriptions .description-item[data-v-d4cce852] {
+.card-swiper .content-wrapper .descriptions .description-item[data-v-b760a64e] {
   color: #fff;
   text-align: center;
   letter-spacing: 0.2rem;
@@ -72,7 +72,7 @@
   font-size: 1.6rem;
   font-weight: 200;
 }
-.card-swiper .content-wrapper .descriptions .description-item[data-v-d4cce852]:after {
+.card-swiper .content-wrapper .descriptions .description-item[data-v-b760a64e]:after {
   content: "";
   background-color: #fff6;
   width: 0.2rem;
@@ -82,7 +82,7 @@
   right: 0;
   transform: translateY(-50%);
 }
-.card-swiper .content-wrapper .descriptions .description-item[data-v-d4cce852]:last-child:after {
+.card-swiper .content-wrapper .descriptions .description-item[data-v-b760a64e]:last-child:after {
   width: 0;
 }
 .p1[data-v-9e93d268] {

@@ -4,6 +4,7 @@ import Swiper, { SwiperButtons } from "@/components/Swiper";
 import { ref } from "vue";
 
 defineProps<{
+  duration?: number;
   options: {
     title?: string;
     description?: string;
@@ -32,7 +33,8 @@ const current = ref(0);
       <Swiper
         card
         ref="swiperRef"
-        :duration="1000"
+        :duration="duration ?? 1000"
+        :card-duration="duration ?? 300"
         :autoplay="false"
         @change="
           (index) => {
@@ -41,7 +43,7 @@ const current = ref(0);
           }
         "
       >
-        <template v-for="(item, index) in options" :key="item.title">
+        <template v-for="(item, index) in options" :key="item.pictureUrl">
           <video
             v-if="item.videoUrl && index === current"
             :src="item.videoUrl"

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import ButtonVideoPlayer from "@/components/ButtonVideoPlayer/ButtonVideoPlayer.vue";
 import useElementScale from "@/hooks/useElementScale.ts";
-import { ref } from "vue";
+import { computed, ref } from "vue";
 
 const props = defineProps<{
   title?: string;
@@ -11,8 +11,9 @@ const props = defineProps<{
   static?: boolean;
 }>();
 
-const containerRef = ref();
+const containerRef = ref<HTMLElement>();
 const scale = props.static ? ref(100) : useElementScale(containerRef);
+const progress = computed(() => Math.max(0, Math.min(1, (scale.value - 70) / 30)));
 </script>
 
 <template>
@@ -20,41 +21,43 @@ const scale = props.static ? ref(100) : useElementScale(containerRef);
     <div
       class="background-wrapper"
       :style="{
-        width: `${scale}%`,
-        height: `${scale}%`,
+        transform: `scale(${scale / 100})`,
       }"
     >
       <video v-if="src.endsWith('.mp4')" :src="src" autoplay muted loop />
       <img v-else :src="src" alt="" />
+    </div>
 
-      <div class="content-wrapper">
-        <div
-          v-if="title"
-          class="title"
-          :style="{
-            transform: `translate3d(0, ${100 - scale}px, 0)`,
-            opacity: scale / 100,
-          }"
-          v-html="title"
-        />
-        <div
-          v-if="subtitle"
-          class="subtitle"
-          :style="{
-            transform: `translate3d(0, ${100 * 4 - scale * 4}px, 0)`,
-            opacity: scale === 100 ? 1 : scale / 100 - 0.3,
-          }"
-          v-html="subtitle"
-        />
-        <div
-          class="more"
-          :style="{
-            transform: `translate3d(0, ${100 * 8 - scale * 8}px, 0)`,
-            opacity: scale === 100 ? 1 : scale / 100 - 0.6,
-          }"
-        >
-          <slot name="more" />
-        </div>
+    <div
+      class="content-wrapper"
+      :style="{ transform: `translate3d(0, ${(100 - scale) / 2}vh, 0)` }"
+    >
+      <div
+        v-if="title"
+        class="title"
+        :style="{
+          transform: `translate3d(0, ${100 - scale}px, 0)`,
+          opacity: scale / 100,
+        }"
+        v-html="title"
+      />
+      <div
+        v-if="subtitle"
+        class="subtitle"
+        :style="{
+          transform: `translate3d(0, ${100 * 4 - scale * 4}px, 0)`,
+          opacity: 0.4 + progress * 0.6,
+        }"
+        v-html="subtitle"
+      />
+      <div
+        class="more"
+        :style="{
+          transform: `translate3d(0, ${100 * 8 - scale * 8}px, 0)`,
+          opacity: 0.1 + progress * 0.9,
+        }"
+      >
+        <slot name="more" />
       </div>
     </div>
 
@@ -68,9 +71,15 @@ const scale = props.static ? ref(100) : useElementScale(containerRef);
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
 }
 
 .background-wrapper {
+  width: 100%;
+  height: 100%;
+  transform-origin: center;
+  overflow: hidden;
+
   :is(video),
   :is(img) {
     width: 100%;
@@ -84,8 +93,7 @@ const scale = props.static ? ref(100) : useElementScale(containerRef);
   top: 0;
   left: 0;
   right: 0;
-  padding-top: 12rem;
-  padding-bottom: 6.4rem;
+  padding: 12rem 2rem 6.4rem;
   text-align: center;
 
   .title {

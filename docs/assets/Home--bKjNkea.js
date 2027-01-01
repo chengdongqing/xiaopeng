@@ -1,82 +1,90 @@
 import {
-  A as e,
-  C as t,
-  E as n,
-  F as r,
-  I as i,
-  M as a,
-  N as o,
-  R as s,
-  _ as c,
-  d as l,
-  f as u,
-  g as d,
-  h as f,
-  k as p,
-  m,
-  p as h,
-  t as g,
-  u as _,
-  v,
-  w as y,
-  y as b,
-  z as x,
-} from "./index-GtOZaCMe.js";
-import { t as S } from "./Button-CtEyQpox.js";
-import { t as C } from "./X-B1GC0tBA.js";
-import { c as w, i as T, n as E, o as D, r as O, s as k, t as ee } from "./ReserveForm-CHZbEOeQ.js";
-var te = [`src`],
+  C as e,
+  F as t,
+  L as n,
+  M as r,
+  O as i,
+  P as a,
+  R as o,
+  S as s,
+  T as c,
+  _ as l,
+  c as u,
+  d,
+  f,
+  g as p,
+  h as m,
+  j as h,
+  k as g,
+  l as _,
+  m as v,
+  p as y,
+  t as b,
+  u as x,
+} from "./index-BF8tOhzB.js";
+import {
+  c as ee,
+  i as S,
+  n as C,
+  o as w,
+  r as T,
+  s as E,
+  t as te,
+} from "./ReserveForm-DJ8u5dX0.js";
+import { t as D } from "./Button-B5xzKzdJ.js";
+import { t as O } from "./X-D76mCono.js";
+var k = [`src`],
   A = 30,
-  j = g(
-    b({
+  j = b(
+    l({
       __name: `Car`,
       props: { name: {}, spriteUrl: {}, current: {} },
       setup(e) {
-        let n = e,
-          c = o(),
-          { mouse: l, rotate: d } = a({
+        let o = e,
+          c = r(),
+          { mouse: l, rotate: u } = h({
             mouse: { visible: !1, position: [0, 0] },
             rotate: { prevX: 0, offset: 0 },
           });
-        p(
-          () => n.current,
+        i(
+          () => o.current,
           () => {
-            ((d.offset = 0), (l.visible = !1));
+            ((u.offset = 0), (l.visible = !1));
           },
         );
-        function m(e) {
+        function d(e) {
           let t = c.value?.getBoundingClientRect();
           if (!t) return;
           let [n, r] = [e.clientX - t.left, e.clientY - t.top];
           n > A && r > A && n < t.width - A && r < t.height - A
-            ? (d.prevX > 0 &&
-                Math.abs(e.pageX - d.prevX) >= 5 &&
-                ((d.offset += e.pageX > d.prevX ? 100 : -100), (d.prevX = e.pageX)),
+            ? (u.prevX > 0 &&
+                Math.abs(e.pageX - u.prevX) >= 5 &&
+                ((u.offset += e.pageX > u.prevX ? 100 : -100), (u.prevX = e.pageX)),
               (l.position = [n, r]),
               (l.visible ||= !0))
             : (l.visible = !1);
         }
-        function h() {
-          window.addEventListener(`mousemove`, m);
+        function f() {
+          window.addEventListener(`mousemove`, d);
         }
-        function g() {
-          ((l.visible = !1), window.removeEventListener(`mousemove`, m));
+        function p() {
+          ((l.visible = !1), window.removeEventListener(`mousemove`, d));
         }
-        return (n, a) => (
-          t(),
-          f(
+        return (r, i) => (
+          s(),
+          y(
             `div`,
             {
               class: `main`,
               ref_key: `containerRef`,
               ref: c,
-              onMouseenter: h,
-              onMouseleave: g,
-              onMousedown: (a[0] ||= (e) => (r(d).prevX = e.pageX)),
-              onMouseup: (a[1] ||= (e) => (r(d).prevX = 0)),
+              onMouseenter: f,
+              onMouseleave: p,
+              onMousedown: (i[0] ||= (e) => (a(u).prevX = e.pageX)),
+              onMouseup: (i[1] ||= (e) => (a(u).prevX = 0)),
             },
             [
-              u(
+              x(
                 `img`,
                 {
                   src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/home/rotate/${e.name}.svg`,
@@ -86,26 +94,26 @@ var te = [`src`],
                 },
                 null,
                 8,
-                te,
+                k,
               ),
-              u(
+              x(
                 `div`,
                 {
                   class: `car-picture`,
-                  style: s({ background: `url(${e.spriteUrl}) ${r(d).offset}% 0% / 3600% 100%` }),
+                  style: n({ background: `url(${e.spriteUrl}) ${a(u).offset}% 0% / 3600% 100%` }),
                 },
                 null,
                 4,
               ),
-              u(
+              x(
                 `img`,
                 {
                   alt: ``,
                   draggable: `false`,
                   src: `https://xps01.xiaopeng.com/www/public/img/mouse.73b63bed.svg`,
-                  class: i([`mouse-icon`, { active: r(l).visible }]),
-                  style: s({
-                    transform: `translate3d(calc(-50% + ${r(l).position[0]}px), calc(-50% + ${r(l).position[1]}px), 0)`,
+                  class: t([`mouse-icon`, { active: a(l).visible }]),
+                  style: n({
+                    transform: `translate3d(calc(-50% + ${a(l).position[0]}px), calc(-50% + ${a(l).position[1]}px), 0)`,
                   }),
                 },
                 null,
@@ -117,7 +125,7 @@ var te = [`src`],
         );
       },
     }),
-    [[`__scopeId`, `data-v-d63bc158`]],
+    [[`__scopeId`, `data-v-cf362890`]],
   ),
   M = [
     {
@@ -177,37 +185,37 @@ var te = [`src`],
   I = { key: 0, class: `label` },
   L = { class: `content-wrapper` },
   R = { class: `description` },
-  z = g(
-    b({
+  z = b(
+    l({
       __name: `Section3dCars`,
-      setup(a) {
-        let s = o(0),
-          d = o(),
-          p = l(() => M[s.value]);
-        return (a, o) => {
-          let l = n(`RouterLink`);
+      setup(n) {
+        let i = r(0),
+          l = r(),
+          h = _(() => M[i.value]);
+        return (n, r) => {
+          let _ = c(`RouterLink`);
           return (
-            t(),
-            f(`div`, N, [
-              u(`div`, P, [
-                (t(!0),
-                f(
-                  _,
+            s(),
+            y(`div`, N, [
+              x(`div`, P, [
+                (s(!0),
+                y(
+                  u,
                   null,
-                  y(
-                    r(M),
+                  e(
+                    a(M),
                     (e, n) => (
-                      t(),
-                      f(
+                      s(),
+                      y(
                         `div`,
                         {
-                          class: i([`item`, { active: s.value === n }]),
+                          class: t([`item`, { active: i.value === n }]),
                           key: e.name,
-                          onClick: (e) => d.value.goTo(n),
+                          onClick: (e) => l.value.goTo(n),
                         },
                         [
-                          c(x(e.name) + ` `, 1),
-                          e.label ? (t(), f(`div`, I, x(e.label), 1)) : m(``, !0),
+                          m(o(e.name) + ` `, 1),
+                          e.label ? (s(), y(`div`, I, o(e.label), 1)) : f(``, !0),
                         ],
                         10,
                         F,
@@ -217,34 +225,34 @@ var te = [`src`],
                   128,
                 )),
               ]),
-              u(`div`, null, [
-                v(
-                  r(k),
+              x(`div`, null, [
+                p(
+                  a(E),
                   {
                     ref_key: `swiperRef`,
-                    ref: d,
+                    ref: l,
                     style: { height: `56rem` },
                     autoplay: !1,
                     duration: 200,
-                    onChange: (o[0] ||= (e) => (s.value = e)),
+                    onChange: (r[0] ||= (e) => (i.value = e)),
                   },
                   {
-                    default: e(() => [
-                      (t(!0),
-                      f(
-                        _,
+                    default: g(() => [
+                      (s(!0),
+                      y(
+                        u,
                         null,
-                        y(
-                          r(M),
+                        e(
+                          a(M),
                           (e) => (
-                            t(),
-                            h(
+                            s(),
+                            d(
                               j,
                               {
                                 key: e.name,
                                 name: e.name,
                                 "sprite-url": e.spriteUrl,
-                                current: s.value,
+                                current: i.value,
                               },
                               null,
                               8,
@@ -259,20 +267,20 @@ var te = [`src`],
                   },
                   512,
                 ),
-                v(r(w), { "swiper-ref": d.value }, null, 8, [`swiper-ref`]),
+                p(a(ee), { "swiper-ref": l.value }, null, 8, [`swiper-ref`]),
               ]),
-              u(`div`, L, [
-                u(`div`, R, x(p.value.description), 1),
-                u(`div`, null, [
-                  v(
-                    l,
-                    { to: `/${p.value.id}` },
+              x(`div`, L, [
+                x(`div`, R, o(h.value.description), 1),
+                x(`div`, null, [
+                  p(
+                    _,
+                    { to: `/${h.value.id}` },
                     {
-                      default: e(() => [
-                        v(
-                          S,
+                      default: g(() => [
+                        p(
+                          D,
                           { class: `btn`, arrow: `` },
-                          { default: e(() => [c(`了解` + x(p.value.name), 1)]), _: 1 },
+                          { default: g(() => [m(`了解` + o(h.value.name), 1)]), _: 1 },
                         ),
                       ]),
                       _: 1,
@@ -280,10 +288,10 @@ var te = [`src`],
                     8,
                     [`to`],
                   ),
-                  v(
-                    S,
+                  p(
+                    D,
                     { class: `btn right`, arrow: `` },
-                    { default: e(() => [...(o[1] ||= [c(`立即订购`, -1)])]), _: 1 },
+                    { default: g(() => [...(r[1] ||= [m(`立即订购`, -1)])]), _: 1 },
                   ),
                 ]),
               ]),
@@ -294,13 +302,13 @@ var te = [`src`],
     }),
     [[`__scopeId`, `data-v-e6664461`]],
   ),
-  B = b({
+  B = l({
     __name: `SectionAboutUs`,
-    setup(n) {
-      return (n, r) => (
-        t(),
-        h(
-          T,
+    setup(e) {
+      return (e, t) => (
+        s(),
+        d(
+          S,
           {
             title: `未来出行探索者`,
             subtitle: `用科技为人类创造更便捷愉悦的出行生活`,
@@ -308,11 +316,11 @@ var te = [`src`],
             "video-url": `https://s.xiaopeng.com/xp-fe/mainsite/2023/home/explore-full.mp4`,
           },
           {
-            more: e(() => [
-              v(
-                S,
+            more: g(() => [
+              p(
+                D,
                 { color: `#fff`, arrow: ``, "arrow-color": `#fff`, class: `about` },
-                { default: e(() => [...(r[0] ||= [c(` 关于小鹏 `, -1)])]), _: 1 },
+                { default: g(() => [...(t[0] ||= [m(` 关于小鹏 `, -1)])]), _: 1 },
               ),
             ]),
             _: 1,
@@ -344,32 +352,32 @@ var te = [`src`],
   W = { class: `description` },
   G = { key: 0, class: `remark` },
   K = { class: `bottom` },
-  q = g(
-    b({
+  q = b(
+    l({
       __name: `SectionAfterSale`,
-      setup(n) {
-        return (n, i) => (
-          t(),
-          f(`div`, H, [
-            v(D, { title: `售后服务`, subtitle: `用真诚、专业为鹏友提供便捷、愉悦的服务` }),
-            v(
-              O,
+      setup(t) {
+        return (t, n) => (
+          s(),
+          y(`div`, H, [
+            p(w, { title: `售后服务`, subtitle: `用真诚、专业为鹏友提供便捷、愉悦的服务` }),
+            p(
+              T,
               { columns: `3`, "item-width": `41.8rem`, gap: `3.2rem` },
               {
-                default: e(() => [
-                  (t(!0),
-                  f(
-                    _,
+                default: g(() => [
+                  (s(!0),
+                  y(
+                    u,
                     null,
-                    y(
-                      r(V),
+                    e(
+                      a(V),
                       (e) => (
-                        t(),
-                        f(`div`, { key: e.name }, [
-                          v(E, { src: e.pictureUrl, class: `img` }, null, 8, [`src`]),
-                          u(`div`, U, x(e.name), 1),
-                          u(`div`, W, x(e.description), 1),
-                          e.remark ? (t(), f(`div`, G, `*` + x(e.remark), 1)) : m(``, !0),
+                        s(),
+                        y(`div`, { key: e.name }, [
+                          p(C, { src: e.pictureUrl, class: `img` }, null, 8, [`src`]),
+                          x(`div`, U, o(e.name), 1),
+                          x(`div`, W, o(e.description), 1),
+                          e.remark ? (s(), y(`div`, G, `*` + o(e.remark), 1)) : f(``, !0),
                         ])
                       ),
                     ),
@@ -379,11 +387,11 @@ var te = [`src`],
                 _: 1,
               },
             ),
-            u(`div`, K, [
-              v(
-                S,
+            x(`div`, K, [
+              p(
+                D,
                 { arrow: `` },
-                { default: e(() => [...(i[0] ||= [c(`了解售后服务`, -1)])]), _: 1 },
+                { default: g(() => [...(n[0] ||= [m(`了解售后服务`, -1)])]), _: 1 },
               ),
             ]),
           ])
@@ -408,34 +416,34 @@ var te = [`src`],
   ],
   Y = { class: `container` },
   X = { class: `name` },
-  Z = g(
-    b({
+  Z = b(
+    l({
       __name: `SectionAppDownload`,
-      setup(n) {
-        return (n, i) => (
-          t(),
-          f(`div`, Y, [
-            v(D, { title: `即刻下载小鹏APP`, subtitle: `探索小鹏世界，更多精彩呈现` }),
-            (i[0] ||= d(
+      setup(t) {
+        return (t, n) => (
+          s(),
+          y(`div`, Y, [
+            p(w, { title: `即刻下载小鹏APP`, subtitle: `探索小鹏世界，更多精彩呈现` }),
+            (n[0] ||= v(
               `<div class="qrcode-wrapper" data-v-447f8ecf><img class="img" src="https://s.xiaopeng.com/xp-fe/mainsite/2023/common/app-code.jpg" alt="二维码" data-v-447f8ecf></div><div class="remark" data-v-447f8ecf>扫码下载</div><div class="info" data-v-447f8ecf><p data-v-447f8ecf>版本： Andorid 4.33.0/iOS 4.33.0</p><p data-v-447f8ecf><a href="https://www.xiaopeng.com/help/privacy.html?currentContentId=4267" target="_blank" data-v-447f8ecf> 隐私政策 </a> | <a href="https://www.xiaopeng.com/content/3867.html" target="_blank" data-v-447f8ecf> 权限说明 </a> | <a href="https://dl.xiaopeng.com/xp-app/apk/gw32W/XP_MobileAPP_Android_gw32W.apk" target="_blank" data-v-447f8ecf> 下载32位版本 </a></p></div>`,
               3,
             )),
-            v(
-              O,
+            p(
+              T,
               { columns: `3`, "item-width": `41.8rem`, gap: `3.2rem` },
               {
-                default: e(() => [
-                  (t(!0),
-                  f(
-                    _,
+                default: g(() => [
+                  (s(!0),
+                  y(
+                    u,
                     null,
-                    y(
-                      r(J),
+                    e(
+                      a(J),
                       (e) => (
-                        t(),
-                        f(`div`, { class: `content-item`, key: e.name }, [
-                          v(E, { src: e.pictureUrl }, null, 8, [`src`]),
-                          u(`div`, X, x(e.name), 1),
+                        s(),
+                        y(`div`, { class: `content-item`, key: e.name }, [
+                          p(C, { src: e.pictureUrl }, null, 8, [`src`]),
+                          x(`div`, X, o(e.name), 1),
                         ])
                       ),
                     ),
@@ -495,62 +503,62 @@ var te = [`src`],
   ae = [`innerHTML`],
   oe = { class: `btn-group` },
   se = [`onClick`],
-  ce = g(
-    b({
+  ce = b(
+    l({
       __name: `SectionBanner`,
-      setup(a) {
-        let s = o(0),
-          l = o(),
-          d = o(Array(Q.length));
-        return (a, o) => {
-          let p = n(`RouterLink`);
+      setup(n) {
+        let i = r(0),
+          l = r(),
+          d = r(Array(Q.length));
+        return (n, r) => {
+          let h = c(`RouterLink`);
           return (
-            t(),
-            f(`div`, null, [
-              v(
-                r(k),
+            s(),
+            y(`div`, null, [
+              p(
+                a(E),
                 {
                   ref_key: `swiperRef`,
                   ref: l,
                   interval: 8e3,
                   "pause-on-hover": !1,
                   style: { height: `100vh` },
-                  onChange: (o[0] ||= (e) => {
-                    ((s.value = e), d.value[e] && (d.value[e].currentTime = 0));
+                  onChange: (r[0] ||= (e) => {
+                    ((i.value = e), d.value[e] && (d.value[e].currentTime = 0));
                   }),
                 },
                 {
-                  default: e(() => [
-                    (t(!0),
-                    f(
-                      _,
+                  default: g(() => [
+                    (s(!0),
+                    y(
+                      u,
                       null,
-                      y(
-                        r(Q),
-                        (n, r) => (
-                          t(),
-                          f(
-                            _,
-                            { key: n.name },
+                      e(
+                        a(Q),
+                        (e, t) => (
+                          s(),
+                          y(
+                            u,
+                            { key: e.name },
                             [
-                              n.pictureUrl
-                                ? (t(),
-                                  f(
+                              e.pictureUrl
+                                ? (s(),
+                                  y(
                                     `img`,
-                                    { key: 0, src: n.pictureUrl, class: `banner`, alt: `` },
+                                    { key: 0, src: e.pictureUrl, class: `banner`, alt: `` },
                                     null,
                                     8,
                                     ne,
                                   ))
-                                : n.videoUrl
-                                  ? (t(),
-                                    f(
+                                : e.videoUrl
+                                  ? (s(),
+                                    y(
                                       `video`,
                                       {
                                         key: 1,
-                                        src: n.videoUrl,
+                                        src: e.videoUrl,
                                         ref_for: !0,
-                                        ref: (e) => (d.value[r] = e),
+                                        ref: (e) => (d.value[t] = e),
                                         class: `banner`,
                                         autoplay: ``,
                                         muted: ``,
@@ -560,20 +568,20 @@ var te = [`src`],
                                       8,
                                       re,
                                     ))
-                                  : m(``, !0),
-                              u(`div`, ie, [
-                                v(C, { class: `x` }),
-                                u(`div`, { class: `title`, innerHTML: n.title }, null, 8, ae),
-                                u(`div`, oe, [
-                                  v(
-                                    p,
-                                    { to: `/${n.id}` },
+                                  : f(``, !0),
+                              x(`div`, ie, [
+                                p(O, { class: `x` }),
+                                x(`div`, { class: `title`, innerHTML: e.title }, null, 8, ae),
+                                x(`div`, oe, [
+                                  p(
+                                    h,
+                                    { to: `/${e.id}` },
                                     {
-                                      default: e(() => [
-                                        v(
-                                          S,
+                                      default: g(() => [
+                                        p(
+                                          D,
                                           { color: `#fff`, arrow: ``, "arrow-color": `#fff` },
-                                          { default: e(() => [c(` 了解` + x(n.name), 1)]), _: 2 },
+                                          { default: g(() => [m(` 了解` + o(e.name), 1)]), _: 2 },
                                           1024,
                                         ),
                                       ]),
@@ -582,10 +590,10 @@ var te = [`src`],
                                     1032,
                                     [`to`],
                                   ),
-                                  v(
-                                    S,
+                                  p(
+                                    D,
                                     { class: `btn-right`, color: `#fff`, arrow: `` },
-                                    { default: e(() => [...(o[1] ||= [c(`预约试驾`, -1)])]), _: 1 },
+                                    { default: g(() => [...(r[1] ||= [m(`预约试驾`, -1)])]), _: 1 },
                                   ),
                                 ]),
                               ]),
@@ -601,23 +609,23 @@ var te = [`src`],
                 },
                 512,
               ),
-              v(
-                O,
-                { columns: r(Q).length, gap: `0.4rem`, class: `dots` },
+              p(
+                T,
+                { columns: a(Q).length, gap: `0.4rem`, class: `dots` },
                 {
-                  default: e(() => [
-                    (t(!0),
-                    f(
-                      _,
+                  default: g(() => [
+                    (s(!0),
+                    y(
+                      u,
                       null,
-                      y(
-                        r(Q),
+                      e(
+                        a(Q),
                         (e, n) => (
-                          t(),
-                          f(
+                          s(),
+                          y(
                             `div`,
                             { class: `dot-item`, key: e.name, onClick: (e) => l.value.goTo(n) },
-                            [u(`div`, { class: i([`line`, { active: n === s.value }]) }, null, 2)],
+                            [x(`div`, { class: t([`line`, { active: n === i.value }]) }, null, 2)],
                             8,
                             se,
                           )
@@ -667,38 +675,38 @@ var te = [`src`],
   ],
   ue = { class: `container` },
   de = { class: `content-wrapper` },
-  fe = { class: `name` },
-  pe = { class: `description` },
-  me = { class: `bottom` },
-  he = g(
-    b({
+  et = { class: `name` },
+  tt = { class: `description` },
+  nt = { class: `bottom` },
+  rt = b(
+    l({
       __name: `SectionCharging`,
-      setup(n) {
-        return (n, i) => (
-          t(),
-          f(`div`, ue, [
-            v(D, {
+      setup(t) {
+        return (t, n) => (
+          s(),
+          y(`div`, ue, [
+            p(w, {
               title: `全场景充电服务`,
               subtitle: `遍布全国的补能网络，贴心的自营充电服务，让鹏友没有里程焦虑`,
             }),
-            v(
-              O,
+            p(
+              T,
               { columns: `3`, "item-width": `41.8rem`, gap: `3.2rem` },
               {
-                default: e(() => [
-                  (t(!0),
-                  f(
-                    _,
+                default: g(() => [
+                  (s(!0),
+                  y(
+                    u,
                     null,
-                    y(
-                      r(le),
+                    e(
+                      a(le),
                       (e) => (
-                        t(),
-                        f(`div`, { class: `service-item`, key: e.name }, [
-                          v(E, { src: e.pictureUrl }, null, 8, [`src`]),
-                          u(`div`, de, [
-                            u(`div`, fe, x(e.name), 1),
-                            u(`div`, pe, x(e.description), 1),
+                        s(),
+                        y(`div`, { class: `service-item`, key: e.name }, [
+                          p(C, { src: e.pictureUrl }, null, 8, [`src`]),
+                          x(`div`, de, [
+                            x(`div`, et, o(e.name), 1),
+                            x(`div`, tt, o(e.description), 1),
                           ]),
                         ])
                       ),
@@ -709,11 +717,11 @@ var te = [`src`],
                 _: 1,
               },
             ),
-            u(`div`, me, [
-              v(
-                S,
+            x(`div`, nt, [
+              p(
+                D,
                 { arrow: `` },
-                { default: e(() => [...(i[0] ||= [c(`了解充电服务`, -1)])]), _: 1 },
+                { default: g(() => [...(n[0] ||= [m(`了解充电服务`, -1)])]), _: 1 },
               ),
             ]),
           ])
@@ -722,7 +730,7 @@ var te = [`src`],
     }),
     [[`__scopeId`, `data-v-465951d1`]],
   ),
-  ge = [
+  it = [
     {
       title: `小鹏汽车与大众汽车集团达成长期战略合作伙伴关系`,
       pictureUrl: `https://xps01.xiaopeng.com/cms/material/pic/2023/07-27/pic_20230727103726_55790.jpg`,
@@ -739,41 +747,41 @@ var te = [`src`],
       href: `https://www.xiaopeng.com/news/company_news/5075.html`,
     },
   ],
-  _e = { class: `container` },
-  ve = [`href`],
-  ye = { class: `title` },
-  be = { class: `bottom` },
+  at = { class: `container` },
+  ot = [`href`],
+  st = { class: `title` },
+  ct = { class: `bottom` },
   $ = { href: `https://www.xiaopeng.com/news/choiceness`, target: `_blank` },
-  xe = g(
-    b({
+  lt = b(
+    l({
       __name: `SectionNews`,
-      setup(n) {
-        return (n, i) => (
-          t(),
-          f(`div`, _e, [
-            v(D, { title: `咨讯中心`, subtitle: `官方资讯，了解小鹏汽车最新动态` }),
-            v(
-              O,
+      setup(t) {
+        return (t, n) => (
+          s(),
+          y(`div`, at, [
+            p(w, { title: `咨讯中心`, subtitle: `官方资讯，了解小鹏汽车最新动态` }),
+            p(
+              T,
               { columns: `3`, "item-width": `41.8rem`, gap: `3.2rem` },
               {
-                default: e(() => [
-                  (t(!0),
-                  f(
-                    _,
+                default: g(() => [
+                  (s(!0),
+                  y(
+                    u,
                     null,
-                    y(
-                      r(ge),
+                    e(
+                      a(it),
                       (e) => (
-                        t(),
-                        f(
+                        s(),
+                        y(
                           `a`,
                           { class: `news-item`, key: e.title, href: e.href, target: `_blank` },
                           [
-                            v(E, { src: e.pictureUrl, class: `img` }, null, 8, [`src`]),
-                            u(`div`, ye, x(e.title), 1),
+                            p(C, { src: e.pictureUrl, class: `img` }, null, 8, [`src`]),
+                            x(`div`, st, o(e.title), 1),
                           ],
                           8,
-                          ve,
+                          ot,
                         )
                       ),
                     ),
@@ -783,12 +791,12 @@ var te = [`src`],
                 _: 1,
               },
             ),
-            u(`div`, be, [
-              u(`a`, $, [
-                v(
-                  S,
+            x(`div`, ct, [
+              x(`a`, $, [
+                p(
+                  D,
                   { arrow: `` },
-                  { default: e(() => [...(i[0] ||= [c(`了解更多`, -1)])]), _: 1 },
+                  { default: g(() => [...(n[0] ||= [m(`了解更多`, -1)])]), _: 1 },
                 ),
               ]),
             ]),
@@ -798,18 +806,18 @@ var te = [`src`],
     }),
     [[`__scopeId`, `data-v-50642adc`]],
   ),
-  Se = { class: `container` },
-  Ce = { class: `content-wrapper` },
-  we = g(
-    b({
+  ut = { class: `container` },
+  dt = { class: `content-wrapper` },
+  en = b(
+    l({
       __name: `SectionStore`,
-      setup(r) {
-        return (r, i) => {
-          let a = n(`RouterLink`);
+      setup(e) {
+        return (e, t) => {
+          let n = c(`RouterLink`);
           return (
-            t(),
-            f(`div`, Se, [
-              (i[1] ||= u(
+            s(),
+            y(`div`, ut, [
+              (t[1] ||= x(
                 `img`,
                 {
                   src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/home/service-center.jpg`,
@@ -819,25 +827,25 @@ var te = [`src`],
                 null,
                 -1,
               )),
-              u(`div`, Ce, [
-                v(
-                  D,
+              x(`div`, dt, [
+                p(
+                  w,
                   {
                     title: `小鹏门店`,
                     subtitle: `小鹏门店为您提供便捷、舒适的购车及售后体验`,
                     color: `#fff`,
                   },
                   {
-                    default: e(() => [
-                      v(
-                        a,
+                    default: g(() => [
+                      p(
+                        n,
                         { to: `/stores`, class: `btn-wrapper` },
                         {
-                          default: e(() => [
-                            v(
-                              S,
+                          default: g(() => [
+                            p(
+                              D,
                               { color: `#fff`, arrow: ``, "arrow-color": `#fff` },
-                              { default: e(() => [...(i[0] ||= [c(`查看全国门店`, -1)])]), _: 1 },
+                              { default: g(() => [...(t[0] ||= [m(`查看全国门店`, -1)])]), _: 1 },
                             ),
                           ]),
                           _: 1,
@@ -855,13 +863,13 @@ var te = [`src`],
     }),
     [[`__scopeId`, `data-v-a0230df3`]],
   ),
-  Te = b({
+  tn = l({
     __name: `Home`,
     setup(e) {
-      return (e, n) => (
-        t(),
-        f(_, null, [v(ce), v(z), v(he), v(q), v(B), v(xe), v(we), v(ee), v(Z)], 64)
+      return (e, t) => (
+        s(),
+        y(u, null, [p(ce), p(z), p(rt), p(q), p(B), p(lt), p(en), p(te), p(Z)], 64)
       );
     },
   });
-export { Te as default };
+export { tn as default };

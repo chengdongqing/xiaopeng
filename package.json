@@ -11,17 +11,17 @@
   },
   "dependencies": {
     "@amap/amap-jsapi-loader": "^1.0.1",
-    "vue": "^3.6.0-beta.16",
-    "vue-router": "^5.1.0"
+    "vue": "^3.6.0-rc.21",
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
-    "@types/node": "^26.0.0",
-    "@vitejs/plugin-vue": "^6.0.7",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
     "typescript": "~6.0.3",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "vue-tsc": "^3.3.5"
+    "vue-tsc": "^3.4.5"
   },
   "devEngines": {
     "packageManager": {

@@ -15,13 +15,27 @@ withDefaults(
 </script>
 
 <template>
-  <div v-show="leftVisible" class="swiper-btn left" @click="swiperRef.toPrev" />
-  <div v-show="rightVisible" class="swiper-btn right" @click="swiperRef.toNext" />
+  <button
+    v-show="leftVisible"
+    type="button"
+    aria-label="上一张"
+    class="swiper-btn left"
+    @click="swiperRef?.toPrev()"
+  />
+  <button
+    v-show="rightVisible"
+    type="button"
+    aria-label="下一张"
+    class="swiper-btn right"
+    @click="swiperRef?.toNext()"
+  />
 </template>
 
 <style scoped>
 .swiper-btn {
   position: absolute;
+  border: 0;
+  background: transparent;
   top: 50%;
   width: 8rem;
   height: 8rem;
@@ -51,8 +65,14 @@ withDefaults(
     height: 3.2rem;
   }
 
-  &:hover {
+  &:hover,
+  &:focus-visible {
     opacity: 1;
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
   }
 }
 </style>

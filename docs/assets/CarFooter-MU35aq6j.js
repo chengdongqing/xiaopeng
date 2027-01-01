@@ -1,56 +1,56 @@
 import {
-  A as e,
-  C as t,
-  F as n,
-  I as r,
-  L as i,
-  N as a,
+  C as e,
+  F as t,
+  I as n,
+  L as r,
+  M as i,
+  P as a,
   R as o,
-  T as s,
+  S as s,
   _ as c,
-  b as l,
-  f as u,
-  g as d,
-  h as f,
-  m as p,
-  p as m,
-  t as h,
-  u as g,
-  v as _,
-  w as v,
-  y,
-  z as b,
-} from "./index-GtOZaCMe.js";
-import { n as x } from "./Button-CtEyQpox.js";
+  c as l,
+  d as u,
+  f as d,
+  g as f,
+  h as p,
+  k as m,
+  m as h,
+  p as g,
+  t as _,
+  u as v,
+  v as y,
+  w as b,
+} from "./index-BF8tOhzB.js";
+import { n as x } from "./Button-B5xzKzdJ.js";
 import { n as S } from "./utils-DBq9pQq8.js";
-import { c as C, n as w, r as T, s as E, t as D } from "./ReserveForm-CHZbEOeQ.js";
+import { c as C, n as w, r as T, s as E, t as D } from "./ReserveForm-DJ8u5dX0.js";
 var O = [`innerHTML`],
   k = { class: `value` },
   A = { key: 0, class: `unit` },
-  j = h(
-    y({
+  j = _(
+    c({
       __name: `NameValueGroup`,
       props: { options: {}, darkTheme: { type: Boolean } },
-      setup(e) {
-        return (i, a) => (
-          t(),
-          f(
+      setup(n) {
+        return (r, i) => (
+          s(),
+          g(
             `div`,
-            { class: r([`name-value-group`, { dark: e.darkTheme }]) },
+            { class: t([`name-value-group`, { dark: n.darkTheme }]) },
             [
-              (t(!0),
-              f(
-                g,
+              (s(!0),
+              g(
+                l,
                 null,
-                v(
-                  e.options,
+                e(
+                  n.options,
                   (e) => (
-                    t(),
-                    f(`div`, { key: e.name }, [
-                      u(`div`, { class: `name`, innerHTML: e.name }, null, 8, O),
-                      u(`div`, k, [
-                        c(b(n(S)(e.value)) + ` `, 1),
-                        e.unit ? (t(), f(`span`, A, b(e.unit), 1)) : p(``, !0),
+                    s(),
+                    g(`div`, { key: e.name }, [
+                      v(`div`, { class: `name`, innerHTML: e.name }, null, 8, O),
+                      v(`div`, k, [
+                        p(o(a(S)(e.value)) + ` `, 1),
+                        e.unit ? (s(), g(`span`, A, o(e.unit), 1)) : d(``, !0),
                       ]),
                     ])
                   ),
@@ -72,109 +72,110 @@ var O = [`innerHTML`],
   I = [`innerHTML`],
   L = [`innerHTML`],
   R = { key: 3, class: `descriptions` },
-  z = h(
-    y({
+  z = _(
+    c({
       __name: `CardSwiper`,
-      props: { options: {} },
+      props: { duration: {}, options: {} },
       emits: [`change`],
-      setup(r, { emit: i }) {
-        let o = i,
-          s = a(),
-          c = a(0);
-        return (i, a) => (
-          t(),
-          f(`div`, M, [
-            u(`div`, null, [
-              _(
-                n(E),
+      setup(t, { emit: n }) {
+        let r = n,
+          c = i(),
+          p = i(0);
+        return (n, i) => (
+          s(),
+          g(`div`, M, [
+            v(`div`, null, [
+              f(
+                a(E),
                 {
                   card: ``,
                   ref_key: `swiperRef`,
-                  ref: s,
-                  duration: 1e3,
+                  ref: c,
+                  duration: t.duration ?? 1e3,
+                  "card-duration": t.duration ?? 300,
                   autoplay: !1,
-                  onChange: (a[0] ||= (e) => {
-                    ((c.value = e), o(`change`, e));
+                  onChange: (i[0] ||= (e) => {
+                    ((p.value = e), r(`change`, e));
                   }),
                 },
                 {
-                  default: e(() => [
-                    (t(!0),
-                    f(
-                      g,
+                  default: m(() => [
+                    (s(!0),
+                    g(
+                      l,
                       null,
-                      v(
-                        r.options,
-                        (e, n) => (
-                          t(),
-                          f(
-                            g,
-                            { key: e.title },
+                      e(
+                        t.options,
+                        (t, n) => (
+                          s(),
+                          g(
+                            l,
+                            { key: t.pictureUrl },
                             [
-                              e.videoUrl && n === c.value
-                                ? (t(),
-                                  f(
+                              t.videoUrl && n === p.value
+                                ? (s(),
+                                  g(
                                     `video`,
-                                    { key: 0, src: e.videoUrl, autoplay: ``, muted: ``, loop: `` },
+                                    { key: 0, src: t.videoUrl, autoplay: ``, muted: ``, loop: `` },
                                     null,
                                     8,
                                     N,
                                   ))
-                                : (t(),
-                                  f(`img`, { key: 1, src: e.pictureUrl, alt: `` }, null, 8, P)),
-                              u(`div`, F, [
-                                e.title
-                                  ? (t(),
-                                    f(
+                                : (s(),
+                                  g(`img`, { key: 1, src: t.pictureUrl, alt: `` }, null, 8, P)),
+                              v(`div`, F, [
+                                t.title
+                                  ? (s(),
+                                    g(
                                       `div`,
-                                      { key: 0, class: `title`, innerHTML: e.title },
+                                      { key: 0, class: `title`, innerHTML: t.title },
                                       null,
                                       8,
                                       I,
                                     ))
-                                  : p(``, !0),
-                                e.description
-                                  ? (t(),
-                                    f(
+                                  : d(``, !0),
+                                t.description
+                                  ? (s(),
+                                    g(
                                       `div`,
-                                      { key: 1, class: `description`, innerHTML: e.description },
+                                      { key: 1, class: `description`, innerHTML: t.description },
                                       null,
                                       8,
                                       L,
                                     ))
-                                  : p(``, !0),
-                                e.dataItems
-                                  ? (t(),
-                                    m(
+                                  : d(``, !0),
+                                t.dataItems
+                                  ? (s(),
+                                    u(
                                       j,
                                       {
                                         key: 2,
-                                        options: e.dataItems,
+                                        options: t.dataItems,
                                         style: { "justify-content": `center`, gap: `6.6rem` },
                                       },
                                       null,
                                       8,
                                       [`options`],
                                     ))
-                                  : p(``, !0),
-                                e.descriptions
-                                  ? (t(),
-                                    f(`div`, R, [
-                                      (t(!0),
-                                      f(
-                                        g,
+                                  : d(``, !0),
+                                t.descriptions
+                                  ? (s(),
+                                    g(`div`, R, [
+                                      (s(!0),
+                                      g(
+                                        l,
                                         null,
-                                        v(
-                                          e.descriptions,
+                                        e(
+                                          t.descriptions,
                                           (e) => (
-                                            t(),
-                                            f(`div`, { class: `description-item`, key: e }, b(e), 1)
+                                            s(),
+                                            g(`div`, { class: `description-item`, key: e }, o(e), 1)
                                           ),
                                         ),
                                         128,
                                       )),
                                     ]))
-                                  : p(``, !0),
+                                  : d(``, !0),
                               ]),
                             ],
                             64,
@@ -186,15 +187,16 @@ var O = [`innerHTML`],
                   ]),
                   _: 1,
                 },
-                512,
+                8,
+                [`duration`, `card-duration`],
               ),
-              _(
-                n(C),
+              f(
+                a(C),
                 {
                   offset: `14%`,
-                  "swiper-ref": s.value,
-                  "left-visible": c.value > 0,
-                  "right-visible": c.value < r.options.length - 1,
+                  "swiper-ref": c.value,
+                  "left-visible": p.value > 0,
+                  "right-visible": p.value < t.options.length - 1,
                 },
                 null,
                 8,
@@ -205,7 +207,7 @@ var O = [`innerHTML`],
         );
       },
     }),
-    [[`__scopeId`, `data-v-d4cce852`]],
+    [[`__scopeId`, `data-v-b760a64e`]],
   ),
   B = [
     {
@@ -238,40 +240,40 @@ var O = [`innerHTML`],
   U = { class: `title` },
   W = { class: `subtitle` },
   G = { class: `p3` },
-  K = h(
-    y({
+  K = _(
+    c({
       __name: `CarFooter`,
       props: { carId: {}, title: {}, subtitle: {}, overHeight: { type: Boolean, default: !0 } },
-      setup(m) {
-        let h = a(!1);
-        return (a, y) => (
-          t(),
-          f(
-            g,
+      setup(c) {
+        let u = i(!1);
+        return (i, _) => (
+          s(),
+          g(
+            l,
             null,
             [
-              _(D, i(l({ id: m.carId, title: m.title, subtitle: m.subtitle })), null, 16),
-              _(
+              f(D, n(y({ id: c.carId, title: c.title, subtitle: c.subtitle })), null, 16),
+              f(
                 T,
                 { class: `p1`, columns: `2`, "item-width": `64.4rem`, gap: `3.2rem` },
                 {
-                  default: e(() => [
-                    (t(!0),
-                    f(
-                      g,
+                  default: m(() => [
+                    (s(!0),
+                    g(
+                      l,
                       null,
-                      v(
-                        n(B),
+                      e(
+                        a(B),
                         (e) => (
-                          t(),
-                          f(
+                          s(),
+                          g(
                             `a`,
                             { key: e.title, href: e.href, target: `_blank` },
                             [
-                              _(w, { src: e.src }, null, 8, [`src`]),
-                              u(`div`, H, [
-                                u(`div`, U, b(e.title), 1),
-                                u(`div`, W, b(e.subtitle), 1),
+                              f(w, { src: e.src }, null, 8, [`src`]),
+                              v(`div`, H, [
+                                v(`div`, U, o(e.title), 1),
+                                v(`div`, W, o(e.subtitle), 1),
                               ]),
                             ],
                             8,
@@ -285,32 +287,32 @@ var O = [`innerHTML`],
                   _: 1,
                 },
               ),
-              (y[1] ||= d(
+              (_[1] ||= h(
                 `<div class="p2" data-v-9e93d268><div class="wrapper" data-v-9e93d268><img alt="" src="https://s.xiaopeng.com/xp-fe/mainsite/2023/components/app-download/phone2.png" class="phone" data-v-9e93d268><div class="right" data-v-9e93d268><div class="content-wrapper" data-v-9e93d268><div data-v-9e93d268><div class="title" data-v-9e93d268>即刻下载小鹏APP</div><div class="subtitle" data-v-9e93d268>探索小鹏世界，更多精彩呈现</div></div><div class="info" data-v-9e93d268><p data-v-9e93d268>版本： Andorid 4.33.0/iOS 4.33.0</p><p style="margin-top:0.8rem;" data-v-9e93d268><a href="https://www.xiaopeng.com/help/privacy.html?currentContentId=4267" target="_blank" data-v-9e93d268> 隐私政策 </a> | <a href="https://www.xiaopeng.com/content/3867.html" target="_blank" data-v-9e93d268> 权限说明 </a> | <a href="https://dl.xiaopeng.com/xp-app/apk/gw32W/XP_MobileAPP_Android_gw32W.apk" target="_blank" data-v-9e93d268> 下载32位版本 </a></p></div></div><div class="code-wrapper" data-v-9e93d268><img src="https://s.xiaopeng.com/xp-fe/mainsite/2023/common/app-code.jpg" alt="" data-v-9e93d268></div></div></div></div>`,
                 1,
               )),
-              u(`div`, G, [
-                u(
+              v(`div`, G, [
+                v(
                   `div`,
-                  { class: `content`, style: o({ maxHeight: h.value ? void 0 : `14.4rem` }) },
-                  [s(a.$slots, `remarks`, {}, void 0, !0)],
+                  { class: `content`, style: r({ maxHeight: u.value ? void 0 : `14.4rem` }) },
+                  [b(i.$slots, `remarks`, {}, void 0, !0)],
                   4,
                 ),
-                m.overHeight
-                  ? (t(),
-                    f(
+                c.overHeight
+                  ? (s(),
+                    g(
                       `div`,
                       {
                         key: 0,
                         class: `btn-showMore`,
-                        onClick: (y[0] ||= (e) => (h.value = !h.value)),
+                        onClick: (_[0] ||= (e) => (u.value = !u.value)),
                       },
                       [
-                        c(b(h.value ? `收起` : `展开更多`) + ` `, 1),
-                        _(x, { class: r([`icon`, { active: h.value }]) }, null, 8, [`class`]),
+                        p(o(u.value ? `收起` : `展开更多`) + ` `, 1),
+                        f(x, { class: t([`icon`, { active: u.value }]) }, null, 8, [`class`]),
                       ],
                     ))
-                  : p(``, !0),
+                  : d(``, !0),
               ]),
             ],
             64,

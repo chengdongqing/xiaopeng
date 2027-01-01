@@ -22,14 +22,21 @@ defineProps<{
   }[];
 }>();
 
+const transitionDuration = 1000;
+const durationCss = `${transitionDuration}ms`;
 const current = ref(0);
-const last = ref(0);
+const last = ref<number | null>(null);
 
 function handleSwiperChange(index: number) {
+  if (index === current.value) return;
+  // Derive the outgoing title from the latest active slide, not stale timers.
+  last.value = current.value;
   current.value = index;
-  setTimeout(() => {
-    last.value = index;
-  }, 500);
+}
+
+function handleTitleTransitionEnd(event: TransitionEvent, index: number) {
+  if (event.target !== event.currentTarget || event.propertyName !== "opacity") return;
+  if (last.value === index && current.value !== index) last.value = null;
 }
 </script>
 
@@ -46,10 +53,17 @@ function handleSwiperChange(index: number) {
           visible: index === current,
           last: index === last,
         }"
+        :aria-hidden="index !== current"
+        @transitionend="handleTitleTransitionEnd($event, index)"
       />
     </div>
 
-    <CardSwiper :options="options" @change="handleSwiperChange" style="padding-top: 0" />
+    <CardSwiper
+      :options="options"
+      :duration="transitionDuration"
+      @change="handleSwiperChange"
+      style="padding-top: 0"
+    />
   </div>
 </template>
 
@@ -64,7 +78,9 @@ function handleSwiperChange(index: number) {
     right: 0;
     opacity: 0;
     transform: translateY(10rem);
-    transition: 0.4s linear;
+    transition:
+      opacity v-bind(durationCss) ease,
+      transform v-bind(durationCss) ease;
 
     &.last {
       transform: translateY(0);
@@ -74,6 +90,11 @@ function handleSwiperChange(index: number) {
       opacity: 1;
       transform: translateY(0);
     }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .titles-container .title-item {
+    transition: none;
   }
 }
 </style>

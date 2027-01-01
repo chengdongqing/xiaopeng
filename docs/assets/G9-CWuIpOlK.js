@@ -1,11 +1,11 @@
-import { C as e, p as t, y as n } from "./index-GtOZaCMe.js";
-import { t as r } from "./CarBanner-DX4vaFpQ.js";
-var i = n({
+import { S as e, _ as t, d as n } from "./index-BF8tOhzB.js";
+import { t as r } from "./CarBanner-Db0hyl8O.js";
+var i = t({
   __name: `G9`,
-  setup(n) {
-    return (n, i) => (
+  setup(t) {
+    return (t, i) => (
       e(),
-      t(r, {
+      n(r, {
         id: `g9`,
         title: `小鹏<span class='en'>G9</span`,
         subtitle: `让你快人一步`,

@@ -1,25 +1,25 @@
 import {
-  A as e,
-  C as t,
-  F as n,
-  _ as r,
-  f as i,
-  h as a,
-  p as o,
-  t as s,
-  u as c,
-  v as l,
-  w as u,
-  y as d,
-  z as f,
-} from "./index-GtOZaCMe.js";
-import { t as p } from "./Button-CtEyQpox.js";
-import { t as ee } from "./CarBanner-DX4vaFpQ.js";
-import { n as m, r as h, t as g } from "./CarFooter-CmQ40H3U.js";
-import { i as _, n as v, o as y, r as te } from "./ReserveForm-CHZbEOeQ.js";
-import { a as b, i as x, n as S, r as C, t as w } from "./TabsSwiper-Dqr4qKcf.js";
-import { t as T } from "./NameDescriptionGroup-BCB6yLM2.js";
-import { t as E } from "./FullSceneVoiceV2-D_scqdvF.js";
+  C as e,
+  P as t,
+  R as n,
+  S as r,
+  _ as i,
+  c as a,
+  d as o,
+  g as s,
+  h as c,
+  k as l,
+  p as u,
+  t as d,
+  u as f,
+} from "./index-BF8tOhzB.js";
+import { t as ee } from "./CarBanner-Db0hyl8O.js";
+import { n as p, r as m, t as te } from "./CarFooter-MU35aq6j.js";
+import { a as h, i as g, n as _, r as v, t as y } from "./TabsSwiper-BHrQCinu.js";
+import { i as b, n as x, o as S, r as C } from "./ReserveForm-DJ8u5dX0.js";
+import { t as w } from "./Button-B5xzKzdJ.js";
+import { t as T } from "./NameDescriptionGroup-ENYhpuYW.js";
+import { t as E } from "./FullSceneVoiceV2-CJiTnS7u.js";
 var D = [
     {
       title: `Robot Face情感化`,
@@ -135,18 +135,18 @@ var D = [
     },
   ],
   j = { class: `container` },
-  M = s(
-    d({
+  M = d(
+    i({
       __name: `SectionDesignConsultant`,
       setup(e) {
-        return (e, n) => (
-          t(),
-          a(`div`, j, [
-            l(y, {
+        return (e, t) => (
+          r(),
+          u(`div`, j, [
+            s(S, {
               title: `科幻描绘想象，科技成就现实`,
               subtitle: `科幻作家刘慈欣，小鹏G6前瞻设计顾问`,
             }),
-            (n[0] ||= i(
+            (t[0] ||= f(
               `img`,
               {
                 alt: ``,
@@ -188,35 +188,35 @@ var D = [
   F = { class: `content` },
   I = { class: `title` },
   L = { class: `subtitle` },
-  R = s(
-    d({
+  R = d(
+    i({
       __name: `SectionDesignDetails`,
-      setup(r) {
-        return (r, o) => (
-          t(),
-          a(`div`, P, [
-            l(_, {
+      setup(i) {
+        return (i, o) => (
+          r(),
+          u(`div`, P, [
+            s(b, {
               title: `矢量星环设计`,
               subtitle: `Circle of Life矢量星环，寓意科技进化、生生不息`,
               src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p7-1.jpg`,
               style: { height: `100%` },
             }),
-            l(
-              te,
+            s(
+              C,
               { columns: `2`, "item-width": `62.8rem`, gap: `4rem`, class: `design-details` },
               {
-                default: e(() => [
-                  (t(!0),
-                  a(
-                    c,
+                default: l(() => [
+                  (r(!0),
+                  u(
+                    a,
                     null,
-                    u(
-                      n(N),
+                    e(
+                      t(N),
                       (e) => (
-                        t(),
-                        a(`div`, { key: e.title }, [
-                          l(v, { src: e.src }, null, 8, [`src`]),
-                          i(`div`, F, [i(`div`, I, f(e.title), 1), i(`div`, L, f(e.subtitle), 1)]),
+                        r(),
+                        u(`div`, { key: e.title }, [
+                          s(x, { src: e.src }, null, 8, [`src`]),
+                          f(`div`, F, [f(`div`, I, n(e.title), 1), f(`div`, L, n(e.subtitle), 1)]),
                         ])
                       ),
                     ),
@@ -265,35 +265,35 @@ var D = [
   U = [`innerHTML`],
   W = { class: `description` },
   G = { class: `bottom` },
-  K = s(
-    d({
+  K = d(
+    i({
       __name: `SectionDrivingModes`,
-      setup(o) {
-        return (o, s) => (
-          t(),
-          a(`div`, B, [
-            l(y, { title: `<span class='en'>5</span>种驾驶模式随心换，轻松驾驭各种天气和路况` }),
-            i(`div`, V, [
-              (t(!0),
-              a(
-                c,
+      setup(i) {
+        return (i, o) => (
+          r(),
+          u(`div`, B, [
+            s(S, { title: `<span class='en'>5</span>种驾驶模式随心换，轻松驾驭各种天气和路况` }),
+            f(`div`, V, [
+              (r(!0),
+              u(
+                a,
                 null,
-                u(
-                  n(z),
+                e(
+                  t(z),
                   (e) => (
-                    t(),
-                    a(`div`, { class: `mode-item`, key: e.name }, [
-                      i(`img`, { src: e.iconUrl, alt: ``, class: `icon` }, null, 8, H),
-                      i(`div`, { class: `name`, innerHTML: e.name }, null, 8, U),
-                      i(`div`, W, f(e.description), 1),
+                    r(),
+                    u(`div`, { class: `mode-item`, key: e.name }, [
+                      f(`img`, { src: e.iconUrl, alt: ``, class: `icon` }, null, 8, H),
+                      f(`div`, { class: `name`, innerHTML: e.name }, null, 8, U),
+                      f(`div`, W, n(e.description), 1),
                     ])
                   ),
                 ),
                 128,
               )),
             ]),
-            i(`div`, G, [
-              l(p, { arrow: `` }, { default: e(() => [...(s[0] ||= [r(`预约试驾`, -1)])]), _: 1 }),
+            f(`div`, G, [
+              s(w, { arrow: `` }, { default: l(() => [...(o[0] ||= [c(`预约试驾`, -1)])]), _: 1 }),
             ]),
           ])
         );
@@ -302,20 +302,20 @@ var D = [
     [[`__scopeId`, `data-v-3b2aeaa5`]],
   ),
   q = { class: `container` },
-  J = s(
-    d({
+  J = d(
+    i({
       __name: `SectionElectricalArchitecture`,
       setup(e) {
-        return (e, n) => (
-          t(),
-          a(`div`, q, [
-            l(y, {
+        return (e, t) => (
+          r(),
+          u(`div`, q, [
+            s(S, {
               color: `#fff`,
               title: `<span class='en'>X-EEA3.5</span>电子电气架构`,
               subtitle: `利用多核芯片，集中控制六大功能域，OTA升级速度提升300%<sup>6</sup>`,
               class: `title`,
             }),
-            (n[0] ||= i(
+            (t[0] ||= f(
               `video`,
               {
                 src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p12-new-2.mp4`,
@@ -332,59 +332,59 @@ var D = [
     }),
     [[`__scopeId`, `data-v-de45f4d4`]],
   ),
-  Y = d({
+  Y = i({
     __name: `SectionFooter`,
-    setup(n) {
-      return (n, r) => (
-        t(),
+    setup(e) {
+      return (e, t) => (
+        r(),
         o(
-          g,
+          te,
           { "car-id": `g6` },
           {
-            remarks: e(() => [
-              ...(r[0] ||= [
-                i(
+            remarks: l(() => [
+              ...(t[0] ||= [
+                f(
                   `p`,
                   null,
                   ` *画面渲染创意，仅做展示功能使用，并不代表交付车辆所搭载的UI和具体功能的标准。详情请后续留意小鹏汽车官方和销售门店，以最终实际交付车辆的情况为准。 `,
                   -1,
                 ),
-                i(
+                f(
                   `p`,
                   null,
                   `*画面提及功能配置并非全系标配，部分功能需整车进行OTA获得，具体信息参看官方产品配置表。`,
                   -1,
                 ),
-                i(
+                f(
                   `p`,
                   null,
                   ` *请遵守交通法规，谨慎驾驶，XPILOT智能辅助驾驶、XNGP智能辅助驾驶仅为辅助驾驶系统，请实时观察路面情况，避免危险情况发生。 `,
                   -1,
                 ),
-                i(
+                f(
                   `p`,
                   null,
                   `1. 数据来源于小鹏实验室，系部分车型特定条件实验数据，实际使用可能有所差异。`,
                   -1,
                 ),
-                i(`p`, null, `2. 仅部分车型具备，各车型扬声器数量参看官方产品配置表。`, -1),
-                i(`p`, null, `3. 仅部分车型具备，各车型传感器数量参看官方产品配置表。`, -1),
-                i(`p`, null, `4. 需通过双Orin-X芯片实现，各车型芯片数量参看官方产品配置表。`, -1),
-                i(
+                f(`p`, null, `2. 仅部分车型具备，各车型扬声器数量参看官方产品配置表。`, -1),
+                f(`p`, null, `3. 仅部分车型具备，各车型传感器数量参看官方产品配置表。`, -1),
+                f(`p`, null, `4. 需通过双Orin-X芯片实现，各车型芯片数量参看官方产品配置表。`, -1),
+                f(
                   `p`,
                   null,
                   `5. 指XNet能够实现车外环境实时渲染展示，并非实时生成自动驾驶高精度地图。`,
                   -1,
                 ),
-                i(`p`, null, `6. 数据来源于小鹏实验室。`, -1),
-                i(`p`, null, `7. 仅700四驱高性能版Max配备。`, -1),
-                i(
+                f(`p`, null, `6. 数据来源于小鹏实验室。`, -1),
+                f(`p`, null, `7. 仅700四驱高性能版Max配备。`, -1),
+                f(
                   `p`,
                   null,
                   ` 8. 数据来源于小鹏实验室，系在特定条件下基于G6特定版本试验车辆，利用小鹏S4超快充桩实验得出的CLTC表显续航里程，实际效果受车辆状态，适配的充电产品以及使用环境等因素有所差异。 `,
                   -1,
                 ),
-                i(
+                f(
                   `p`,
                   null,
                   `9. 按照C-NCAP&E-NCAP中欧双五星评价体系标准、C-IASI中保研安全标准设计开发。`,
@@ -398,19 +398,19 @@ var D = [
       );
     },
   }),
-  X = s(
-    d({
+  X = d(
+    i({
       __name: `SectionPerformance`,
       setup(e) {
-        return (e, n) => (
-          t(),
-          a(`div`, null, [
-            l(_, {
+        return (e, t) => (
+          r(),
+          u(`div`, null, [
+            s(b, {
               title: `超跑级性能尽释驾趣`,
               subtitle: `百公里加速<span class='en'>3.9</span>秒，每一次出发酣畅淋漓<sup>1</sup>`,
               src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p12-1.jpg`,
             }),
-            l(h, {
+            s(m, {
               options: [
                 { name: `最大功率`, value: 358, unit: `kW` },
                 { name: `峰值扭矩`, value: 660, unit: `N·m` },
@@ -427,23 +427,23 @@ var D = [
   Q = { class: `p2` },
   ne = { class: `main` },
   re = { class: `main` },
-  ie = s(
-    d({
+  ie = d(
+    i({
       __name: `SectionPowerSupply`,
       setup(e) {
-        return (e, n) => (
-          t(),
-          a(
-            c,
+        return (e, t) => (
+          r(),
+          u(
+            a,
             null,
             [
-              i(`div`, Z, [
-                l(_, {
+              f(`div`, Z, [
+                s(b, {
                   title: `彻底告别里程焦虑`,
                   subtitle: `超低能耗，续航更真实，远行无忧`,
                   src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p15-1.jpg`,
                 }),
-                l(S, {
+                s(_, {
                   id: `g6`,
                   name: `G6`,
                   options: [
@@ -452,13 +452,13 @@ var D = [
                   ],
                 }),
               ]),
-              i(`div`, Q, [
-                l(y, {
+              f(`div`, Q, [
+                s(S, {
                   title: `全域800V高压SiC碳化硅平台`,
                   subtitle: `国内首个量产，全系标配3C电芯`,
                 }),
-                i(`div`, ne, [
-                  (n[0] ||= i(
+                f(`div`, ne, [
+                  (t[0] ||= f(
                     `video`,
                     {
                       src: `https://vd.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p16-1.mp4`,
@@ -469,7 +469,7 @@ var D = [
                     null,
                     -1,
                   )),
-                  l(h, {
+                  s(m, {
                     options: [
                       { name: `充电10min续航增加<sup>8</sup>`, value: 300, unit: `km` },
                       { name: `快充峰值功率<sup>1</sup>`, value: 280, unit: `kW` },
@@ -478,9 +478,9 @@ var D = [
                     class: `content-wrapper`,
                   }),
                 ]),
-                l(y, { title: `X-HP3.0热管理系统`, subtitle: `智能分配，高效节能` }),
-                i(`div`, re, [
-                  (n[1] ||= i(
+                s(S, { title: `X-HP3.0热管理系统`, subtitle: `智能分配，高效节能` }),
+                f(`div`, re, [
+                  (t[1] ||= f(
                     `img`,
                     {
                       src: `https://vd.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p14-new.jpg`,
@@ -489,7 +489,7 @@ var D = [
                     null,
                     -1,
                   )),
-                  l(T, {
+                  s(T, {
                     options: [
                       { name: `全系标配热泵空调`, description: `冬季续航提升15%<sup>1</sup>` },
                       { name: `智能安全热管控`, description: `实现-30°C~55°C超宽使用温度范围` },
@@ -563,63 +563,63 @@ var D = [
   le = { class: `content-wrapper` },
   ue = { class: `p2` },
   de = { class: `p3` },
-  fe = { class: `p4` },
-  pe = { class: `content-wrapper` },
-  me = { class: `title` },
-  he = { class: `children` },
-  ge = s(
-    d({
+  et = { class: `p4` },
+  tt = { class: `content-wrapper` },
+  nt = { class: `title` },
+  rt = { class: `children` },
+  it = d(
+    i({
       __name: `SectionSecurity`,
-      setup(e) {
-        return (e, r) => (
-          t(),
-          a(
-            c,
+      setup(i) {
+        return (i, o) => (
+          r(),
+          u(
+            a,
             null,
             [
-              i(`div`, ce, [
-                l(_, {
+              f(`div`, ce, [
+                s(b, {
                   title: `给你最坚实的守护`,
                   subtitle: `严苛安全设计标准，全面主被动安全，带来稳稳的安心感`,
                   src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p14-new-1.jpg`,
                 }),
-                i(`div`, le, [
-                  l(T, {
+                f(`div`, le, [
+                  s(T, {
                     options: [
                       { name: `C-NCAP&E-NCAP`, description: `中欧双五星评价体系标准<sup>9</sup>` },
                     ],
                   }),
-                  l(T, {
+                  s(T, {
                     options: [{ name: `C-IASI`, description: `中保研安全标准<sup>9</sup>` }],
                     style: { "margin-left": `7.2rem` },
                   }),
-                  (r[0] ||= i(`div`, { class: `divider` }, null, -1)),
-                  l(T, { options: [{ name: `51%`, description: `车身铝材占比` }] }),
+                  (o[0] ||= f(`div`, { class: `divider` }, null, -1)),
+                  s(T, { options: [{ name: `51%`, description: `车身铝材占比` }] }),
                 ]),
               ]),
-              i(`div`, ue, [l(w, { options: n(ae) }, null, 8, [`options`])]),
-              i(`div`, de, [l(C, { options: n(oe) }, null, 8, [`options`])]),
-              i(`div`, fe, [
-                l(y, { title: `<span class='en'>13</span>项主动安全配置` }),
-                i(`div`, pe, [
-                  (t(!0),
-                  a(
-                    c,
+              f(`div`, ue, [s(y, { options: t(ae) }, null, 8, [`options`])]),
+              f(`div`, de, [s(v, { options: t(oe) }, null, 8, [`options`])]),
+              f(`div`, et, [
+                s(S, { title: `<span class='en'>13</span>项主动安全配置` }),
+                f(`div`, tt, [
+                  (r(!0),
+                  u(
+                    a,
                     null,
-                    u(
-                      n(se),
-                      (e) => (
-                        t(),
-                        a(`div`, { key: e.title }, [
-                          i(`div`, me, f(e.title), 1),
-                          i(`div`, he, [
-                            (t(!0),
-                            a(
-                              c,
+                    e(
+                      t(se),
+                      (t) => (
+                        r(),
+                        u(`div`, { key: t.title }, [
+                          f(`div`, nt, n(t.title), 1),
+                          f(`div`, rt, [
+                            (r(!0),
+                            u(
+                              a,
                               null,
-                              u(
-                                e.children,
-                                (e) => (t(), a(`div`, { class: `item`, key: e }, f(e), 1)),
+                              e(
+                                t.children,
+                                (e) => (r(), u(`div`, { class: `item`, key: e }, n(e), 1)),
                               ),
                               128,
                             )),
@@ -639,19 +639,19 @@ var D = [
     }),
     [[`__scopeId`, `data-v-efcad8fc`]],
   ),
-  _e = s(
-    d({
+  at = d(
+    i({
       __name: `Smart1`,
       setup(e) {
-        return (e, n) => (
-          t(),
-          a(`div`, null, [
-            l(_, {
+        return (e, t) => (
+          r(),
+          u(`div`, null, [
+            s(b, {
               title: `下一代智能电动汽车`,
               subtitle: `率先实现更高阶的全场景智驾，更先进、更可靠、更好用`,
               src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p9-1.jpg`,
             }),
-            l(T, {
+            s(T, {
               options: [
                 { name: `XNGP`, description: `智能辅助驾驶系统` },
                 { name: `Xmart OS 4.0`, description: `车载智能系统` },
@@ -664,7 +664,7 @@ var D = [
     }),
     [[`__scopeId`, `data-v-e1d13f45`]],
   ),
-  ve = [
+  ot = [
     {
       title: `城市NGP智能导航辅助驾驶`,
       description: `深度视觉网络定位 | 障碍物规避 | 智能路线规划 | 自动识别红绿灯 | 行人避让`,
@@ -681,7 +681,7 @@ var D = [
       src: `https://vd.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p11-3-1.mp4`,
     },
   ],
-  ye = [
+  st = [
     {
       title: `感知能力更强，算力冗余更大`,
       description: `31个智驾传感器<sup>3</sup>，
@@ -699,7 +699,7 @@ var D = [
       src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p10-2-1.jpg`,
     },
   ],
-  be = [
+  ct = [
     {
       title: `可见即可说`,
       subtitle: `全系统均支持可见即可说，包括第三方应用`,
@@ -721,181 +721,189 @@ var D = [
       iconUrl: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/voice-icon4.svg`,
     },
   ],
-  $ = d({
+  $ = i({
     __name: `Smart2`,
     setup(e) {
-      return (e, r) => (
-        t(),
-        a(
-          c,
+      return (e, n) => (
+        r(),
+        u(
+          a,
           null,
           [
-            l(y, { title: `XNGP全场景智能辅助驾驶` }),
-            l(C, { options: n(ve), style: { "padding-top": `0` } }, null, 8, [`options`]),
+            s(S, { title: `XNGP全场景智能辅助驾驶` }),
+            s(v, { options: t(ot), style: { "padding-top": `0` } }, null, 8, [`options`]),
           ],
           64,
         )
       );
     },
   }),
-  xe = d({
+  lt = i({
     __name: `Smart3`,
     setup(e) {
-      return (e, r) => (t(), o(w, { options: n(ye) }, null, 8, [`options`]));
+      return (e, n) => (r(), o(y, { options: t(st) }, null, 8, [`options`]));
     },
   }),
-  Se = d({
+  ut = i({
     __name: `Smart4`,
     setup(e) {
-      return (e, r) => (
-        t(),
-        a(`div`, null, [
-          l(_, {
+      return (e, n) => (
+        r(),
+        u(`div`, null, [
+          s(b, {
             title: `Xmart OS 4.0 车载智能系统`,
             src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p12-new.jpg`,
             static: ``,
             style: { height: `132.6rem`, "min-height": `120vh` },
           }),
-          l(E, { options: n(be), style: { bottom: `6.4rem` } }, null, 8, [`options`]),
+          s(E, { options: t(ct), style: { bottom: `6.4rem` } }, null, 8, [`options`]),
         ])
       );
     },
   }),
-  Ce = {},
-  we = { class: `container` },
-  Te = { class: `content` },
-  Ee = { class: `case` },
-  De = { class: `case-steps` };
-function Oe(e, n) {
-  return (
-    t(),
-    a(`div`, we, [
-      i(`div`, Te, [
-        (n[3] ||= i(`div`, { class: `title` }, `智慧多场景座舱`, -1)),
-        (n[4] ||= i(
-          `div`,
-          { class: `subtitle` },
-          [
-            r(` 可根据用户多场景化的需求，将时间、地点、温度等环境感知设置为 `),
-            i(`br`),
-            r(` 触发条件，实施车辆功能的自定义组合，如： `),
-          ],
-          -1,
-        )),
-        i(`div`, Ee, [
-          (n[2] ||= i(`div`, { class: `case-title` }, `上班场景 | 早8:00，车内温度35℃`, -1)),
-          i(`div`, De, [
-            (t(),
-            a(
-              c,
+  dt = {},
+  en = { class: `container` },
+  tn = { class: `content` },
+  nn = { class: `case` },
+  rn = { class: `case-steps` },
+  an = d(dt, [
+    [
+      `render`,
+      function (t, i) {
+        return (
+          r(),
+          u(`div`, en, [
+            f(`div`, tn, [
+              (i[3] ||= f(`div`, { class: `title` }, `智慧多场景座舱`, -1)),
+              (i[4] ||= f(
+                `div`,
+                { class: `subtitle` },
+                [
+                  c(` 可根据用户多场景化的需求，将时间、地点、温度等环境感知设置为 `),
+                  f(`br`),
+                  c(` 触发条件，实施车辆功能的自定义组合，如： `),
+                ],
+                -1,
+              )),
+              f(`div`, nn, [
+                (i[2] ||= f(`div`, { class: `case-title` }, `上班场景 | 早8:00，车内温度35℃`, -1)),
+                f(`div`, rn, [
+                  (r(),
+                  u(
+                    a,
+                    null,
+                    e(
+                      [
+                        `自动开启空调`,
+                        `自动导航到公司`,
+                        `播放新闻&音乐`,
+                        `抵达公司提醒打卡`,
+                        `...`,
+                      ],
+                      (e) =>
+                        f(`div`, { class: `step-item`, key: e }, [
+                          (i[0] ||= f(`b`, null, null, -1)),
+                          c(` ` + n(e) + ` `, 1),
+                          (i[1] ||= f(`i`, null, null, -1)),
+                        ]),
+                    ),
+                    64,
+                  )),
+                ]),
+              ]),
+            ]),
+            (i[5] ||= f(
+              `video`,
+              {
+                src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p12-new-1.mp4`,
+                autoplay: ``,
+                muted: ``,
+                loop: ``,
+              },
               null,
-              u(
-                [`自动开启空调`, `自动导航到公司`, `播放新闻&音乐`, `抵达公司提醒打卡`, `...`],
-                (e) =>
-                  i(`div`, { class: `step-item`, key: e }, [
-                    (n[0] ||= i(`b`, null, null, -1)),
-                    r(` ` + f(e) + ` `, 1),
-                    (n[1] ||= i(`i`, null, null, -1)),
-                  ]),
-              ),
-              64,
+              -1,
             )),
-          ]),
-        ]),
-      ]),
-      (n[5] ||= i(
-        `video`,
-        {
-          src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p12-new-1.mp4`,
-          autoplay: ``,
-          muted: ``,
-          loop: ``,
-        },
-        null,
-        -1,
-      )),
-    ])
-  );
-}
-var ke = s(Ce, [
-    [`render`, Oe],
+          ])
+        );
+      },
+    ],
     [`__scopeId`, `data-v-0f7489b9`],
   ]),
-  Ae = d({
+  on = i({
     __name: `SectionSmart`,
     setup(e) {
-      return (e, n) => (t(), a(c, null, [l(_e), l($), l(xe), l(Se), l(ke)], 64));
+      return (e, t) => (r(), u(a, null, [s(at), s($), s(lt), s(ut), s(an)], 64));
     },
   }),
-  je = d({
+  sn = i({
     __name: `G6`,
     setup(e) {
-      return (e, r) => (
-        t(),
-        a(
-          c,
+      return (e, n) => (
+        r(),
+        u(
+          a,
           null,
           [
-            l(x, { id: `g6`, name: `小鹏G6`, price: `209900` }),
-            l(ee, {
+            s(g, { id: `g6`, name: `小鹏G6`, price: `209900` }),
+            s(ee, {
               id: `g6`,
               title: `小鹏<span class='en'>G6</span`,
               subtitle: `超智驾轿跑SUV`,
               src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p1-2.12.0.jpg`,
             }),
-            l(_, {
+            s(b, {
               title: `科技流动美学`,
               subtitle: `由科技带来的曲线流动、智能流动、情感流动，塑造广阔的想象空间`,
               src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p3-1.jpg`,
             }),
-            l(M),
-            l(
-              m,
-              { options: n(D), style: { "background-color": `var(--color-background)` } },
+            s(M),
+            s(
+              p,
+              { options: t(D), style: { "background-color": `var(--color-background)` } },
               null,
               8,
               [`options`],
             ),
-            l(
-              b,
+            s(
+              h,
               {
                 id: `g6`,
                 name: `G6`,
                 title: `点亮全新色彩，探索不同`,
                 subtitle: `色彩灵感来源富有探索精神的宽广宇宙和自然景观`,
                 "name-icon-url": `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/g6-logo.svg`,
-                options: n(O),
+                options: t(O),
               },
               null,
               8,
               [`options`],
             ),
-            l(R),
-            l(_, {
+            s(R),
+            s(b, {
               title: `装下一家人的快乐`,
               subtitle: `2890mm长轴距，带上爱的一切满载出发`,
               src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p8-new.jpg`,
               static: ``,
             }),
-            l(C, { options: n(k) }, null, 8, [`options`]),
-            l(Ae),
-            l(J),
-            l(X),
-            l(m, { options: n(A) }, null, 8, [`options`]),
-            l(K),
-            l(ie),
-            l(ge),
-            l(_, {
+            s(v, { options: t(k) }, null, 8, [`options`]),
+            s(on),
+            s(J),
+            s(X),
+            s(p, { options: t(A) }, null, 8, [`options`]),
+            s(K),
+            s(ie),
+            s(it),
+            s(b, {
               title: `SEPA2.0扶摇技术架构 首款战略车型`,
               subtitle: `中型智能纯电SUV新标杆`,
               src: `https://s.xiaopeng.com/xp-fe/mainsite/2023/g6/v1_5/p2.jpg`,
               static: ``,
             }),
-            l(Y),
+            s(Y),
           ],
           64,
         )
       );
     },
   });
-export { je as default };
+export { sn as default };

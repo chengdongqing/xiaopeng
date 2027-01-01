@@ -11,7 +11,8 @@ const props = withDefaults(defineProps<SwiperProps>(), {
   scale: 0.6,
   pauseOnHover: true,
 });
-const duration = `${props.duration}ms`;
+const duration = computed(() => `${props.duration}ms`);
+const cardDuration = computed(() => `${props.cardDuration ?? 300}ms`);
 
 // 当前元素索引
 const current = ref(0);
@@ -95,7 +96,7 @@ defineExpose({
   .swiper-container {
     height: 100%;
     display: flex;
-    transition: v-bind(duration);
+    transition: transform v-bind(duration) ease;
   }
 }
 
@@ -108,13 +109,21 @@ defineExpose({
     border-radius: 0.4rem;
     overflow: hidden;
     cursor: pointer;
-    transition: 0.3s;
+    transition:
+      opacity v-bind(cardDuration) ease,
+      transform v-bind(cardDuration) ease;
 
     &.active {
       opacity: 1;
       transform: scale(1);
       cursor: default;
     }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .swiper .swiper-container,
+  .swiper-item.card {
+    transition: none;
   }
 }
 </style>

@@ -32,7 +32,7 @@
   z-index: 1;
   cursor: pointer;
   background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAQAAACQ9RH5AAAAwElEQVR42u2Xuw2EMBBEJ6AFu07KoByntAFuhsgXXIB0EodZ70enm5d7nrQSyw5ACCGE/BYzCpLoZULBLBcXNFSBOqOiocjFCVWglr0aDlHRPg9S0z4LU9X2B6pr+0JNtPfBZtrv4abaa4G59txJq7f2LVqx+GvhP2Rq/1mbMcVoD2weX/HnkCds9mO/Wpk7GnbvTW2uvvstGql7DgEDde/po6wOOvaCztuggz6swkhLWxotbfKamsdqKiGEEBLBC56YmYHcBMx1AAAAAElFTkSuQmCC)
-    50% / contain no-repeat;
+    50%/contain no-repeat;
   width: 30px;
   height: 30px;
   transition: all 0.2s;
@@ -74,7 +74,7 @@
   display: flex;
 }
 .content-wrapper .labels .label[data-v-8017d317] {
-  background: 50% / contain no-repeat;
+  background: 50%/contain no-repeat;
   width: 6.4rem;
   height: 2.5rem;
   margin-right: 0.4rem;
@@ -99,7 +99,7 @@
 .container [data-v-3611c006] .map-marker-cluster {
   text-align: center;
   color: #fff;
-  background: url(https://xps01.xiaopeng.com/www/public/img/map-icon.85f503ad.png) 50% / cover
+  background: url(https://xps01.xiaopeng.com/www/public/img/map-icon.85f503ad.png) 50%/cover
     no-repeat;
   width: 4.4rem;
   height: 5.2rem;
@@ -107,7 +107,7 @@
   line-height: 4.4rem;
 }
 .container [data-v-3611c006] .map-marker {
-  background: url(https://xps01.xiaopeng.com/www/public/img/store-icon.3b0ff808.png) 50% / cover
+  background: url(https://xps01.xiaopeng.com/www/public/img/store-icon.3b0ff808.png) 50%/cover
     no-repeat;
   width: 4.2rem;
   height: 4.2rem;
